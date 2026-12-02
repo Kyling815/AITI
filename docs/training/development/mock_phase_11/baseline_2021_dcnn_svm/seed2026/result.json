@@ -1,0 +1,1062 @@
+{
+  "method": "2021_PAPER_INSPIRED_DCNN_SVM_BASELINE",
+  "seed": 2026,
+  "exact_reproduction": false,
+  "config": {
+    "patch_size": 32,
+    "patch_stride": 32,
+    "channels": [
+      6,
+      36,
+      216
+    ],
+    "kernel": 3,
+    "padding": 1,
+    "pooling": 2,
+    "feature_dimension": 3456,
+    "epochs": 30,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "normalization": "grayscale luminance [0,1], no ImageNet normalization; TRAIN-only StandardScaler on learned features",
+    "patch_positive": "any TRAIN GT foreground pixel; no fake masks",
+    "selection": "all positive TRAIN patches plus max(n_positive,n_train_images) negatives; one negative per image then SHA256 order; same pool for all seeds",
+    "seeds": [
+      42,
+      1337,
+      2026
+    ],
+    "augmentation": false,
+    "scheduler": null,
+    "amp": false,
+    "fp16": false,
+    "tf32": false,
+    "cnn_objective": "unweighted binary CE on fixed approximately balanced TRAIN patch pool",
+    "checkpoint": "FINAL epoch30 ONLY; no validation selection",
+    "svm": {
+      "C": 1.0,
+      "dual": false,
+      "tol": 0.0001,
+      "max_iter": 10000,
+      "class_weight": null
+    },
+    "decision_threshold": 0.0,
+    "rasterization": "nonoverlap 32x32 SVM patch decisions repeated to pixels; coarse localization, NOT pixel-trained segmentation"
+  },
+  "metrics": {
+    "pixel_binary": {
+      "tn": 4731455,
+      "fp": 2709047,
+      "fn": 14785,
+      "tp": 15817,
+      "precision": 0.005804693371852687,
+      "recall": 0.5168616430298674,
+      "f1": 0.011480453759908487,
+      "dice": 0.011480453759908487,
+      "iou": 0.0057733673182221515
+    },
+    "image_binary": {
+      "tn": 0,
+      "fp": 15,
+      "fn": 0,
+      "tp": 23,
+      "precision": 0.6052631578947368,
+      "recall": 1.0,
+      "f1": 0.7540983606557377,
+      "dice": 0.7540983606557377,
+      "iou": 0.6052631578947368
+    },
+    "per_image": [
+      {
+        "sample_id": "fabric_001_0316d7c0c554c66a5e36",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.5104166666666666,
+        "score_maximum": 6.101320618648301,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 95516,
+          "fp": 99254,
+          "fn": 740,
+          "tp": 1098,
+          "precision": 0.010941485969387755,
+          "recall": 0.5973884657236126,
+          "f1": 0.021489382522751736,
+          "dice": 0.021489382522751736,
+          "iou": 0.010861393582083647
+        }
+      },
+      {
+        "sample_id": "fabric_001_26f21f0ca094861574c5",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.46875,
+        "score_maximum": 7.694453942600544,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 103723,
+          "fp": 91843,
+          "fn": 725,
+          "tp": 317,
+          "precision": 0.003439670138888889,
+          "recall": 0.30422264875239924,
+          "f1": 0.006802429132422051,
+          "dice": 0.006802429132422051,
+          "iou": 0.0034128223071540078
+        }
+      },
+      {
+        "sample_id": "fabric_001_29d624b13bb6124a7d3d",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.484375,
+        "score_maximum": 24.044272822202906,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 101362,
+          "fp": 94653,
+          "fn": 14,
+          "tp": 579,
+          "precision": 0.006079889112903226,
+          "recall": 0.9763912310286678,
+          "f1": 0.012084529089486042,
+          "dice": 0.012084529089486042,
+          "iou": 0.0060789954433782
+        }
+      },
+      {
+        "sample_id": "fabric_001_306b5b7dfdf22556bba2",
+        "fabric_id": "fabric_001",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.4791666666666667,
+        "score_maximum": 7.471729923703687,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 102400,
+          "fp": 94208,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_001_3a3eed722eaa71e35c37",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.4635416666666667,
+        "score_maximum": 7.4853368467394565,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 104512,
+          "fp": 89792,
+          "fn": 960,
+          "tp": 1344,
+          "precision": 0.014747191011235955,
+          "recall": 0.5833333333333334,
+          "f1": 0.028767123287671233,
+          "dice": 0.028767123287671233,
+          "iou": 0.014593467685892982
+        }
+      },
+      {
+        "sample_id": "fabric_001_3b59c3d5f6ef58da6000",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.40625,
+        "score_maximum": 5.740681232098588,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 113470,
+          "fp": 77892,
+          "fn": 3266,
+          "tp": 1980,
+          "precision": 0.02478966346153846,
+          "recall": 0.3774304231795654,
+          "f1": 0.046523649521840266,
+          "dice": 0.046523649521840266,
+          "iou": 0.02381582429214078
+        }
+      },
+      {
+        "sample_id": "fabric_001_5488e8db57a6fb25eaf5",
+        "fabric_id": "fabric_001",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.40625,
+        "score_maximum": 5.740681232098588,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 116736,
+          "fp": 79872,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_001_5df4555159783e614948",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.5052083333333334,
+        "score_maximum": 7.564211697087035,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 96689,
+          "fp": 99328,
+          "fn": 591,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_001_60613438899b4befb3e6",
+        "fabric_id": "fabric_001",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.4739583333333333,
+        "score_maximum": 7.694453942600544,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 103424,
+          "fp": 93184,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_001_617d600aeb9b7d3be79f",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.46875,
+        "score_maximum": 7.4853368467394565,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 104141,
+          "fp": 92113,
+          "fn": 307,
+          "tp": 47,
+          "precision": 0.0005099826388888889,
+          "recall": 0.1327683615819209,
+          "f1": 0.0010160624337938041,
+          "dice": 0.0010160624337938041,
+          "iou": 0.0005082894438015724
+        }
+      },
+      {
+        "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.484375,
+        "score_maximum": 7.471729923703687,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 101261,
+          "fp": 95031,
+          "fn": 115,
+          "tp": 201,
+          "precision": 0.002110635080645161,
+          "recall": 0.6360759493670886,
+          "f1": 0.0042073094151630595,
+          "dice": 0.0042073094151630595,
+          "iou": 0.0021080893997713615
+        }
+      },
+      {
+        "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.40625,
+        "score_maximum": 5.740681232098588,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 116631,
+          "fp": 79817,
+          "fn": 105,
+          "tp": 55,
+          "precision": 0.0006886017628205129,
+          "recall": 0.34375,
+          "f1": 0.0013744502199120351,
+          "dice": 0.0013744502199120351,
+          "iou": 0.0006876977130925141
+        }
+      },
+      {
+        "sample_id": "fabric_001_a83a5ac14c625b9582e7",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.4010416666666667,
+        "score_maximum": 10.067703585941988,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 117663,
+          "fp": 78783,
+          "fn": 97,
+          "tp": 65,
+          "precision": 0.0008243709415584415,
+          "recall": 0.4012345679012346,
+          "f1": 0.0016453613466649792,
+          "dice": 0.0016453613466649792,
+          "iou": 0.0008233580340743556
+        }
+      },
+      {
+        "sample_id": "fabric_001_b6f7f65717feff39ba28",
+        "fabric_id": "fabric_001",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.46875,
+        "score_maximum": 7.4853368467394565,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 104448,
+          "fp": 92160,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_001_ba30fbd53e98ad17e9bd",
+        "fabric_id": "fabric_001",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.40625,
+        "score_maximum": 10.067703585941988,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 115579,
+          "fp": 78847,
+          "fn": 1157,
+          "tp": 1025,
+          "precision": 0.012833032852564102,
+          "recall": 0.4697525206232814,
+          "f1": 0.024983547419991713,
+          "dice": 0.024983547419991713,
+          "iou": 0.012649792049759962
+        }
+      },
+      {
+        "sample_id": "fabric_001_bba7e17511bf1f88649c",
+        "fabric_id": "fabric_001",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.5052083333333334,
+        "score_maximum": 7.564211697087035,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 97280,
+          "fp": 99328,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_001_d2d3427c6bf3f5dd334f",
+        "fabric_id": "fabric_001",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.515625,
+        "score_maximum": 6.101320618648301,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 95232,
+          "fp": 101376,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_001_d4b29beccf9f3af5d15d",
+        "fabric_id": "fabric_001",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.4010416666666667,
+        "score_maximum": 10.067703585941988,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 117760,
+          "fp": 78848,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_04c354b471c589b58b9a",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.3489583333333333,
+        "score_maximum": 3.3386272281145493,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 128000,
+          "fp": 68608,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_06cbb32d5ada23fa9b78",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.3333333333333333,
+        "score_maximum": 2.918225512116295,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 130943,
+          "fp": 65503,
+          "fn": 129,
+          "tp": 33,
+          "precision": 0.0005035400390625,
+          "recall": 0.2037037037037037,
+          "f1": 0.001004596791378733,
+          "dice": 0.001004596791378733,
+          "iou": 0.0005025508261631005
+        }
+      },
+      {
+        "sample_id": "fabric_002_3ecd5649021883a107fb",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.21354166666666666,
+        "score_maximum": 4.324721845889343,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 154436,
+          "fp": 41856,
+          "fn": 188,
+          "tp": 128,
+          "precision": 0.003048780487804878,
+          "recall": 0.4050632911392405,
+          "f1": 0.006052009456264776,
+          "dice": 0.006052009456264776,
+          "iou": 0.003035189225078251
+        }
+      },
+      {
+        "sample_id": "fabric_002_5156a09d74bc86d727cd",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.19791666666666666,
+        "score_maximum": 10.477469644357207,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 157317,
+          "fp": 38700,
+          "fn": 379,
+          "tp": 212,
+          "precision": 0.005448190789473684,
+          "recall": 0.3587140439932318,
+          "f1": 0.010733362023137483,
+          "dice": 0.010733362023137483,
+          "iou": 0.005395637677839709
+        }
+      },
+      {
+        "sample_id": "fabric_002_617626f8097c09e4e8cd",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.34375,
+        "score_maximum": 13.56659135625583,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 129022,
+          "fp": 66560,
+          "fn": 2,
+          "tp": 1024,
+          "precision": 0.015151515151515152,
+          "recall": 0.9980506822612085,
+          "f1": 0.02984987611135403,
+          "dice": 0.02984987611135403,
+          "iou": 0.015151066788979966
+        }
+      },
+      {
+        "sample_id": "fabric_002_6ebc5a33aadf5c983a79",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.2708333333333333,
+        "score_maximum": 25.617191346261308,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 143346,
+          "fp": 52669,
+          "fn": 14,
+          "tp": 579,
+          "precision": 0.010873647836538462,
+          "recall": 0.9763912310286678,
+          "f1": 0.021507772886833455,
+          "dice": 0.021507772886833455,
+          "iou": 0.010870789681198603
+        }
+      },
+      {
+        "sample_id": "fabric_002_7d0589b14e00db5e1cab",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.2708333333333333,
+        "score_maximum": 3.945029296600674,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 143360,
+          "fp": 53248,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_8557c9efcc41cd0a670f",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.3333333333333333,
+        "score_maximum": 3.4506513113042616,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 130964,
+          "fp": 65484,
+          "fn": 108,
+          "tp": 52,
+          "precision": 0.00079345703125,
+          "recall": 0.325,
+          "f1": 0.0015830491962981004,
+          "dice": 0.0015830491962981004,
+          "iou": 0.0007921516056303699
+        }
+      },
+      {
+        "sample_id": "fabric_002_8a73e6991683844a8683",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.24479166666666666,
+        "score_maximum": 2.9403832039587665,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 148480,
+          "fp": 48128,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_8c29a03dadaa0c2f9589",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.19791666666666666,
+        "score_maximum": 4.532362451978284,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 157696,
+          "fp": 38912,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_969bf333950d721aeefc",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.328125,
+        "score_maximum": 2.918225512116295,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 132096,
+          "fp": 64512,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_a20aeed5e7f2d7ad49a1",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.3333333333333333,
+        "score_maximum": 10.908750668146759,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 130863,
+          "fp": 63563,
+          "fn": 209,
+          "tp": 1973,
+          "precision": 0.0301055908203125,
+          "recall": 0.9042163153070577,
+          "f1": 0.0582710653002156,
+          "dice": 0.0582710653002156,
+          "iou": 0.030009886683397977
+        }
+      },
+      {
+        "sample_id": "fabric_002_acb2b97d1653e8738792",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.375,
+        "score_maximum": 7.21027465838599,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 122688,
+          "fp": 71616,
+          "fn": 192,
+          "tp": 2112,
+          "precision": 0.028645833333333332,
+          "recall": 0.9166666666666666,
+          "f1": 0.05555555555555555,
+          "dice": 0.05555555555555555,
+          "iou": 0.02857142857142857
+        }
+      },
+      {
+        "sample_id": "fabric_002_b8474450bc4c93e7ee3d",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.2916666666666667,
+        "score_maximum": 3.945029296600674,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 138524,
+          "fp": 56246,
+          "fn": 740,
+          "tp": 1098,
+          "precision": 0.019147600446428572,
+          "recall": 0.5973884657236126,
+          "f1": 0.03710587678686087,
+          "dice": 0.03710587678686087,
+          "iou": 0.01890365677294952
+        }
+      },
+      {
+        "sample_id": "fabric_002_c108d562ffa824d20fa0",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.23958333333333334,
+        "score_maximum": 2.9403832039587665,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 148675,
+          "fp": 46891,
+          "fn": 829,
+          "tp": 213,
+          "precision": 0.004521908967391304,
+          "recall": 0.20441458733205375,
+          "f1": 0.00884808706849998,
+          "dice": 0.00884808706849998,
+          "iou": 0.0044437026683078465
+        }
+      },
+      {
+        "sample_id": "fabric_002_c24189158778d152c3b9",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.328125,
+        "score_maximum": 3.4506513113042616,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 132096,
+          "fp": 64512,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_cd7a659915d4ee256e18",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.21875,
+        "score_maximum": 4.20010393486935,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 153584,
+          "fp": 42670,
+          "fn": 16,
+          "tp": 338,
+          "precision": 0.007859002976190476,
+          "recall": 0.9548022598870056,
+          "f1": 0.015589686822563535,
+          "dice": 0.015589686822563535,
+          "iou": 0.007856080327259204
+        }
+      },
+      {
+        "sample_id": "fabric_002_f2da675c8671ecf34535",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.2604166666666667,
+        "score_maximum": 3.097989755996821,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 145408,
+          "fp": 51200,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_f36c0b3a536d3f7e0237",
+        "fabric_id": "fabric_002",
+        "is_good": true,
+        "true_defect": false,
+        "predicted_defect": true,
+        "foreground_fraction": 0.20833333333333334,
+        "score_maximum": 2.6813948494713937,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 155648,
+          "fp": 40960,
+          "fn": 0,
+          "tp": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      {
+        "sample_id": "fabric_002_f3963eea9402fc6e0019",
+        "fabric_id": "fabric_002",
+        "is_good": false,
+        "true_defect": true,
+        "predicted_defect": true,
+        "foreground_fraction": 0.265625,
+        "score_maximum": 3.097989755996821,
+        "threshold": 0.0,
+        "pixel_binary": {
+          "tn": 140482,
+          "fp": 50880,
+          "fn": 3902,
+          "tp": 1344,
+          "precision": 0.025735294117647058,
+          "recall": 0.2561951963400686,
+          "f1": 0.04677222898903776,
+          "dice": 0.04677222898903776,
+          "iou": 0.02394612122723871
+        }
+      }
+    ],
+    "good_foreground_fraction": {
+      "mean": 0.36250000000000004,
+      "median": 0.3489583333333333,
+      "p95": 0.5083333333333333,
+      "maximum": 0.515625
+    },
+    "macro_8class": null,
+    "per_class_8class": null,
+    "unsupported_reason": "Binary method has no eight-class taxonomy",
+    "post_test_development": true,
+    "mock_only": true,
+    "production_eligible": false,
+    "registered": false,
+    "test_evaluated": false
+  },
+  "cnn_training": {
+    "seed": 2026,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.7020099572837353
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6933021768927574
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.6928712502121925
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.6920538879930973
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.6899749524891376
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.6864259578287601
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.670030739158392
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.6561357527971268
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.632974311709404
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.6139552667737007
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.6188987195491791
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.597539559006691
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.5992368124425411
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.5938527658581734
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.5857019945979118
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.5818238370120525
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.5846935715526342
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.5794241297990084
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.5791408754885197
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.5706786457449198
+      },
+      {
+        "epoch": 21,
+        "train_loss": 0.5805059000849724
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.5797988325357437
+      },
+      {
+        "epoch": 23,
+        "train_loss": 0.570332333445549
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.5705240480601788
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.5628011487424374
+      },
+      {
+        "epoch": 26,
+        "train_loss": 0.5528079830110073
+      },
+      {
+        "epoch": 27,
+        "train_loss": 0.5473009794950485
+      },
+      {
+        "epoch": 28,
+        "train_loss": 0.5505151860415936
+      },
+      {
+        "epoch": 29,
+        "train_loss": 0.5446518659591675
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.5296893771737814
+      }
+    ],
+    "optimizer_steps": 480,
+    "epochs": 30,
+    "train_seconds": 4.482637600001908,
+    "feature_seconds": 0.352009199999884,
+    "initial_state_sha256": "07b5cd47f269379c9b7b53949ebccb16fe551a0dd66129bf481879486d677c31",
+    "parameter_count": 79154,
+    "inference_feature_parameters": 72240,
+    "memory": {
+      "allocated_bytes": 68385792,
+      "reserved_bytes": 144703488,
+      "peak_allocated_bytes": 99907584,
+      "peak_reserved_bytes": 144703488
+    },
+    "environment": {
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "executable": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv-gpu\\Scripts\\python.exe",
+      "torch": "2.8.0+cu129",
+      "torchvision": "0.23.0+cu129",
+      "numpy": "2.2.1",
+      "cuda_runtime": "12.9",
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "compute_capability": [
+        8,
+        6
+      ],
+      "driver": "610.62",
+      "fp32": true,
+      "amp": false,
+      "tf32": false
+    },
+    "normalization": "grayscale[0,1], independent from proposed/anomaly; no pretrained weights",
+    "protocol_sha256": "c727527f3c4e59983d87bbb1e62c48c7fa47553933a21373e8b1a4281416f538",
+    "post_test_development": true,
+    "mock_only": true,
+    "production_eligible": false,
+    "registered": false,
+    "test_evaluated": false
+  },
+  "svm_fit_seconds": 92.60398650000207,
+  "svm_evaluation_seconds": 0.5422173000006296,
+  "svm_iterations": 8733,
+  "svm_parameter_count": 3457,
+  "svm_environment": {
+    "sklearn": "1.6.0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "device": "CPU"
+  },
+  "timing_limit": "CNN GPU feature times and SVM CPU times are separate, NOT exact cross-method latency/SLA",
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

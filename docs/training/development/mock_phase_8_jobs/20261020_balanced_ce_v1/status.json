@@ -1,0 +1,14 @@
+{
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "test_evaluated": false,
+  "version": "20261020_balanced_ce_v1",
+  "pid": 4220,
+  "started_utc": "2026-10-20T15:37:18.179962+00:00",
+  "automatic_retries": 0,
+  "stage": "AWAITING_EVIDENCE_REVIEW",
+  "training_returncode": 0,
+  "regression_returncode": 0,
+  "finished_utc": "2026-10-20T18:23:12.577168+00:00"
+}

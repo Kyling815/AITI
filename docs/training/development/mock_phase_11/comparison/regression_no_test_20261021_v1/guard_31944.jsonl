@@ -1,0 +1,2 @@
+{"event": "GUARD_INSTALLED", "pid": 31944, "time_ns": 1792601585511335300, "policy_sha256": "00c0e3503ec9176e7e734b21df05e72e343b9b85eab115f17a84821f8e7c52cd", "denied_paths": 78}
+{"event": "GUARD_ENTRY_POINTS_READY", "pid": 31944, "time_ns": 1792601585707604800, "numpy_fromfile": true, "opencv_readers": true}

@@ -1,0 +1,912 @@
+{
+  "epoch": 75,
+  "sample_id": "fabric_001_0ca688aa0f42449a856c",
+  "mask_geometry": {
+    "hw": [
+      256,
+      256
+    ],
+    "foreground_area": 85,
+    "connected_components_8": 1,
+    "components": [
+      {
+        "id": 1,
+        "area": 85,
+        "bbox_xyxy_exclusive": [
+          106,
+          134,
+          153,
+          151
+        ]
+      }
+    ],
+    "component_size_distribution": {
+      "count": 1,
+      "mean": 85.0,
+      "std": 0.0,
+      "min": 85.0,
+      "median": 85.0,
+      "p05": 85.0,
+      "p95": 85.0,
+      "max": 85.0
+    },
+    "skeleton_pixels": 46,
+    "approximate_skeleton_graph_length_pixels": 51.21320343559643,
+    "skeleton_endpoint_count": 2,
+    "inside_edt": {
+      "count": 85,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "median": 1.0,
+      "p05": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "approximate_thickness_2edt": {
+      "count": 85,
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "median": 2.0,
+      "p05": 2.0,
+      "p95": 2.0,
+      "max": 2.0
+    },
+    "raster_width_proxy_2edt_minus1": {
+      "count": 85,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "median": 1.0,
+      "p05": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "skeleton_thickness_2edt": {
+      "count": 46,
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "median": 2.0,
+      "p05": 2.0,
+      "p95": 2.0,
+      "max": 2.0
+    },
+    "method": {
+      "replay_float_atol": 1e-06,
+      "replay_float_rtol": 1e-05,
+      "raw_logits_atol": 1e-06,
+      "raw_logits_rtol": 1e-05,
+      "counts_ids_nulls_bools_sampler": "EXACT",
+      "all_epoch_rows": 101,
+      "standard_epochs": [
+        0,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "retrospective_epoch": 86,
+      "primary_epoch": 100,
+      "connectivity": "8-neighbor for GT/prediction components",
+      "boundary": "Inner GT boundary: GT minus 4-neighbor erosion; pixel-center distance; boundary distance=0",
+      "skeleton": "Deterministic two-subiteration Zhang-Suen raster thinning; 8-neighbor graph edge length approximation",
+      "thickness": "2*inside Euclidean EDT (pixel-center convention); also report max(1,2*EDT-1) raster width proxy",
+      "thin_region": "Inside EDT <= 1.5 pixels, predeclared descriptive bin, not an acceptance threshold",
+      "endpoint_region": "Distance <=2 training pixels from skeleton degree<=1 endpoints",
+      "fp_distance_bins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        10,
+        1000000
+      ],
+      "multiscale": "Fractional area coverage>0 conservatively intersects GT/TP/FN. Weighted centroids by area coverage. Pure non-GT excludes every GT-intersecting cell. TP/FN may overlap; report mixed cells. Not a receptive-field attribution.",
+      "gradient": "Exact first-order original loss dL/dlogits detached, output-region chain rule partition; no new training loss, backward or optimizer updates.",
+      "gradient_targets": [
+        "prehead_identity",
+        "decoder.4",
+        "decoder.3",
+        "encoder.layer4.1",
+        "head.weight",
+        "head.bias"
+      ],
+      "empty_policy": "Empty region: count 0 and null statistics/gradient. No perfect metric or invented separation.",
+      "interpolation": "Observe unchanged bilinear align_corners=False; geometric GT coverage proxy is NOT prediction/post-processing or causal proof.",
+      "no_second_intervention": true,
+      "phase6_started": false
+    }
+  },
+  "regions": {
+    "TP": {
+      "pixels": 82,
+      "distance_to_gt_boundary": {
+        "count": 82,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "distance_to_gt_skeleton": {
+        "count": 82,
+        "mean": 0.45121951219512196,
+        "std": 0.49761477470983334,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "inside_edt": {
+        "count": 82,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "endpoint_distance": {
+        "count": 82,
+        "mean": 11.728167124226353,
+        "std": 6.623045376000199,
+        "min": 0.0,
+        "median": 11.553227080855503,
+        "p05": 2.0,
+        "p95": 22.135943621178654,
+        "max": 23.40939982143925
+      },
+      "near_endpoint_fraction": 0.07317073170731707
+    },
+    "FN": {
+      "pixels": 3,
+      "distance_to_gt_boundary": {
+        "count": 3,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "distance_to_gt_skeleton": {
+        "count": 3,
+        "mean": 0.8047378541243649,
+        "std": 0.5936303446921427,
+        "min": 0.0,
+        "median": 1.0,
+        "p05": 0.1,
+        "p95": 1.3727922061357856,
+        "max": 1.4142135623730951
+      },
+      "inside_edt": {
+        "count": 3,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "endpoint_distance": {
+        "count": 3,
+        "mean": 0.8047378541243649,
+        "std": 0.5936303446921427,
+        "min": 0.0,
+        "median": 1.0,
+        "p05": 0.1,
+        "p95": 1.3727922061357856,
+        "max": 1.4142135623730951
+      },
+      "near_endpoint_fraction": 1.0
+    },
+    "FP": {
+      "pixels": 32,
+      "distance_to_gt_boundary": {
+        "count": 32,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "distance_to_gt_skeleton": {
+        "count": 32,
+        "mean": 1.0258883476483185,
+        "std": 0.10026513930276529,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.1863961030678924,
+        "max": 1.4142135623730951
+      },
+      "inside_edt": null,
+      "endpoint_distance": {
+        "count": 32,
+        "mean": 13.0759821206547,
+        "std": 6.6346583619896045,
+        "min": 1.4142135623730951,
+        "median": 13.170832032063167,
+        "p05": 2.619449304573087,
+        "p95": 22.124673591722757,
+        "max": 22.80350850198276
+      },
+      "near_endpoint_fraction": 0.0625
+    },
+    "TN": {
+      "pixels": 49035,
+      "distance_to_gt_boundary": {
+        "count": 49035,
+        "mean": 72.3238894135119,
+        "std": 31.986903328007134,
+        "min": 1.0,
+        "median": 74.2024258363566,
+        "p05": 16.55294535724685,
+        "p95": 121.93850909372314,
+        "max": 155.87815754620658
+      },
+      "distance_to_gt_skeleton": {
+        "count": 49035,
+        "mean": 72.7684254489518,
+        "std": 31.95752320491041,
+        "min": 1.0,
+        "median": 74.65252842335616,
+        "p05": 17.08800749063506,
+        "p95": 122.3315167894194,
+        "max": 156.54072952429985
+      },
+      "inside_edt": null,
+      "endpoint_distance": {
+        "count": 49035,
+        "mean": 73.35880774276278,
+        "std": 31.308586884152497,
+        "min": 1.0,
+        "median": 75.0,
+        "p05": 20.12461179749811,
+        "p95": 122.3315167894194,
+        "max": 156.54072952429985
+      },
+      "near_endpoint_fraction": 0.0003059039461609055
+    }
+  },
+  "strata": {
+    "boundary": {
+      "gt_pixels": 85,
+      "tp": 82,
+      "fn": 3,
+      "tp_rate": 0.9647058823529412,
+      "fn_rate": 0.03529411764705882
+    },
+    "interior": {
+      "gt_pixels": 0,
+      "tp": 0,
+      "fn": 0,
+      "tp_rate": null,
+      "fn_rate": null
+    },
+    "thin_edt_le_1p5": {
+      "gt_pixels": 85,
+      "tp": 82,
+      "fn": 3,
+      "tp_rate": 0.9647058823529412,
+      "fn_rate": 0.03529411764705882
+    },
+    "thicker_edt_gt_1p5": {
+      "gt_pixels": 0,
+      "tp": 0,
+      "fn": 0,
+      "tp_rate": null,
+      "fn_rate": null
+    },
+    "endpoint_within_2px": {
+      "gt_pixels": 9,
+      "tp": 6,
+      "fn": 3,
+      "tp_rate": 0.6666666666666666,
+      "fn_rate": 0.3333333333333333
+    }
+  },
+  "prediction_components": [
+    {
+      "id": 1,
+      "area": 114,
+      "bbox_xyxy_exclusive": [
+        107,
+        134,
+        152,
+        151
+      ],
+      "gt_overlap_pixels": 82,
+      "fp_pixels": 32,
+      "minimum_distance_to_gt": 0.0
+    }
+  ],
+  "gt_component_detection": [
+    {
+      "id": 1,
+      "area": 85,
+      "bbox_xyxy_exclusive": [
+        106,
+        134,
+        153,
+        151
+      ],
+      "tp": 82,
+      "fn": 3,
+      "recall": 0.9647058823529412
+    }
+  ],
+  "fp_distance_to_gt_histogram": [
+    {
+      "distance_gt_gt": 0,
+      "distance_gt_le": 1,
+      "pixels": 32
+    },
+    {
+      "distance_gt_gt": 1,
+      "distance_gt_le": 2,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 2,
+      "distance_gt_le": 3,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 3,
+      "distance_gt_le": 5,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 5,
+      "distance_gt_le": 10,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 10,
+      "distance_gt_le": 1000000,
+      "pixels": 0
+    }
+  ],
+  "fp_within_1px_fraction": 1.0,
+  "fp_within_2px_fraction": 1.0,
+  "no_prediction_postprocessing": true,
+  "source_component_training_detection": [
+    {
+      "source_component": 1,
+      "pixels": 85,
+      "tp": 82,
+      "fn": 3
+    }
+  ],
+  "last_interpolation_geometric_support_proxy": {
+    "TP": {
+      "count": 82,
+      "mean": 0.5558307926829268,
+      "std": 0.09830858306655925,
+      "min": 0.296875,
+      "median": 0.5625,
+      "p05": 0.40625,
+      "p95": 0.703125,
+      "max": 0.71875
+    },
+    "FN": {
+      "count": 3,
+      "mean": 0.28125,
+      "std": 0.01275775907699572,
+      "min": 0.265625,
+      "median": 0.28125,
+      "p05": 0.2671875,
+      "p95": 0.2953125,
+      "max": 0.296875
+    },
+    "FP": {
+      "count": 32,
+      "mean": 0.3828125,
+      "std": 0.10647666539405477,
+      "min": 0.1875,
+      "median": 0.34375,
+      "p05": 0.23046875,
+      "p95": 0.515625,
+      "max": 0.515625
+    },
+    "TN": {
+      "count": 49035,
+      "mean": 0.0005369251555011726,
+      "std": 0.011091630212377772,
+      "min": 0.0,
+      "median": 0.0,
+      "p05": 0.0,
+      "p95": 0.0,
+      "max": 0.46875
+    }
+  },
+  "tp_fn_fp_coordinates_yx": {
+    "TP": [
+      [
+        134,
+        107
+      ],
+      [
+        134,
+        108
+      ],
+      [
+        134,
+        109
+      ],
+      [
+        135,
+        108
+      ],
+      [
+        135,
+        109
+      ],
+      [
+        135,
+        110
+      ],
+      [
+        135,
+        111
+      ],
+      [
+        135,
+        112
+      ],
+      [
+        136,
+        110
+      ],
+      [
+        136,
+        111
+      ],
+      [
+        136,
+        112
+      ],
+      [
+        136,
+        113
+      ],
+      [
+        136,
+        114
+      ],
+      [
+        136,
+        115
+      ],
+      [
+        137,
+        113
+      ],
+      [
+        137,
+        114
+      ],
+      [
+        137,
+        115
+      ],
+      [
+        137,
+        116
+      ],
+      [
+        137,
+        117
+      ],
+      [
+        137,
+        118
+      ],
+      [
+        138,
+        116
+      ],
+      [
+        138,
+        117
+      ],
+      [
+        138,
+        118
+      ],
+      [
+        138,
+        119
+      ],
+      [
+        138,
+        120
+      ],
+      [
+        139,
+        119
+      ],
+      [
+        139,
+        120
+      ],
+      [
+        139,
+        121
+      ],
+      [
+        139,
+        122
+      ],
+      [
+        139,
+        123
+      ],
+      [
+        140,
+        122
+      ],
+      [
+        140,
+        123
+      ],
+      [
+        140,
+        124
+      ],
+      [
+        140,
+        125
+      ],
+      [
+        140,
+        126
+      ],
+      [
+        141,
+        125
+      ],
+      [
+        141,
+        126
+      ],
+      [
+        141,
+        127
+      ],
+      [
+        141,
+        128
+      ],
+      [
+        141,
+        129
+      ],
+      [
+        142,
+        128
+      ],
+      [
+        142,
+        129
+      ],
+      [
+        142,
+        130
+      ],
+      [
+        142,
+        131
+      ],
+      [
+        142,
+        132
+      ],
+      [
+        143,
+        131
+      ],
+      [
+        143,
+        132
+      ],
+      [
+        143,
+        133
+      ],
+      [
+        143,
+        134
+      ],
+      [
+        143,
+        135
+      ],
+      [
+        144,
+        134
+      ],
+      [
+        144,
+        135
+      ],
+      [
+        144,
+        136
+      ],
+      [
+        144,
+        137
+      ],
+      [
+        144,
+        138
+      ],
+      [
+        145,
+        136
+      ],
+      [
+        145,
+        137
+      ],
+      [
+        145,
+        138
+      ],
+      [
+        145,
+        139
+      ],
+      [
+        145,
+        140
+      ],
+      [
+        145,
+        141
+      ],
+      [
+        146,
+        139
+      ],
+      [
+        146,
+        140
+      ],
+      [
+        146,
+        141
+      ],
+      [
+        146,
+        142
+      ],
+      [
+        146,
+        143
+      ],
+      [
+        146,
+        144
+      ],
+      [
+        147,
+        142
+      ],
+      [
+        147,
+        143
+      ],
+      [
+        147,
+        144
+      ],
+      [
+        147,
+        145
+      ],
+      [
+        147,
+        146
+      ],
+      [
+        148,
+        145
+      ],
+      [
+        148,
+        146
+      ],
+      [
+        148,
+        147
+      ],
+      [
+        148,
+        148
+      ],
+      [
+        148,
+        149
+      ],
+      [
+        149,
+        148
+      ],
+      [
+        149,
+        149
+      ],
+      [
+        149,
+        150
+      ],
+      [
+        149,
+        151
+      ],
+      [
+        150,
+        151
+      ]
+    ],
+    "FN": [
+      [
+        134,
+        106
+      ],
+      [
+        149,
+        152
+      ],
+      [
+        150,
+        152
+      ]
+    ],
+    "FP": [
+      [
+        135,
+        107
+      ],
+      [
+        135,
+        113
+      ],
+      [
+        136,
+        109
+      ],
+      [
+        136,
+        116
+      ],
+      [
+        137,
+        112
+      ],
+      [
+        138,
+        115
+      ],
+      [
+        138,
+        121
+      ],
+      [
+        139,
+        118
+      ],
+      [
+        139,
+        124
+      ],
+      [
+        140,
+        121
+      ],
+      [
+        140,
+        127
+      ],
+      [
+        141,
+        123
+      ],
+      [
+        141,
+        124
+      ],
+      [
+        142,
+        126
+      ],
+      [
+        142,
+        127
+      ],
+      [
+        142,
+        133
+      ],
+      [
+        143,
+        129
+      ],
+      [
+        143,
+        130
+      ],
+      [
+        143,
+        136
+      ],
+      [
+        144,
+        132
+      ],
+      [
+        144,
+        133
+      ],
+      [
+        144,
+        139
+      ],
+      [
+        145,
+        135
+      ],
+      [
+        146,
+        138
+      ],
+      [
+        147,
+        140
+      ],
+      [
+        147,
+        141
+      ],
+      [
+        147,
+        147
+      ],
+      [
+        148,
+        143
+      ],
+      [
+        148,
+        144
+      ],
+      [
+        149,
+        146
+      ],
+      [
+        149,
+        147
+      ],
+      [
+        150,
+        150
+      ]
+    ]
+  }
+}

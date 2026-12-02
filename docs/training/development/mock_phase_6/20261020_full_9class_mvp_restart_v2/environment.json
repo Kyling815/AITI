@@ -1,0 +1,21 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "numpy": "2.2.1",
+  "cuda_runtime": "12.9",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "compute_capability": [
+    8,
+    6
+  ],
+  "gpu_memory_bytes": 4294443008,
+  "torch_cpu_threads": 2,
+  "nvidia_smi": "NVIDIA GeForce RTX 3050 Laptop GPU, 610.62, 4096 MiB",
+  "deterministic_algorithms": true,
+  "cudnn_deterministic": true,
+  "tf32": false,
+  "amp": false,
+  "fp16": false
+}

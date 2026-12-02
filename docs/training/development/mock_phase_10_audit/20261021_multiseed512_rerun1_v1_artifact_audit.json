@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "seeds": {
+    "1337": {
+      "files": 146,
+      "manifest_sha256": "c4419f18f59e4c1e65ef22b75eb14f15b0c6de236c53547c88f1bda453368947",
+      "best_epoch": 100,
+      "epochs": 100,
+      "optimizer_steps": 17200,
+      "native_validation_gt_matches_seed42": true
+    },
+    "2026": {
+      "files": 146,
+      "manifest_sha256": "c150280b1617903c37a0c5dd6e1216a154d45760bdcec124cb9401b1035ff94a",
+      "best_epoch": 99,
+      "epochs": 100,
+      "optimizer_steps": 17200,
+      "native_validation_gt_matches_seed42": true
+    }
+  },
+  "seed42_rerun": false,
+  "best_seed_selected": false,
+  "phase10_test_prediction_count": 0,
+  "phase10_test_quality_metrics": null,
+  "all_artifacts_post_test_development": true,
+  "no_checkpoint_inference_in_audit": true,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

@@ -1,0 +1,60 @@
+{
+  "dedicated": {
+    "passed": 71,
+    "duration_seconds": 39.08,
+    "actual_windows_file_lock_release": true,
+    "eager_cuda_fp32_actual_loader": true,
+    "cuda_adamw_rng_next_step_bitwise_equal": true,
+    "recovery_fork_parent_immutable": true
+  },
+  "frozen_sources": [
+    {
+      "path": "backend/app/ai/mock_mvp_training.py",
+      "sha256": "d7a6a5a50d39b1fbdd5da1416bb72e8898600aa9d19529e6af2e7401ee7b3732"
+    },
+    {
+      "path": "backend/app/ai/mock_checkpoint_io.py",
+      "sha256": "1836d0c4f2b78b4bac347b0da8a34781548fa52857da102af4be10de913f2b02"
+    },
+    {
+      "path": "scripts/run_mock_mvp_training.py",
+      "sha256": "418e61bbe51542910570362ad19a3015918feb8067ba94f6c3d89533b41db1d6"
+    },
+    {
+      "path": "scripts/mock_mvp_artifacts.py",
+      "sha256": "463770397aa665bd1afbf9fe33b16ddbc7ff000b597c06b4f24e5f2ef057e37b"
+    },
+    {
+      "path": "scripts/mock_mvp_recovery.py",
+      "sha256": "2fb5563fad93e132568300a556e6ed5665e15c943eb5cf70953154420390bb72"
+    },
+    {
+      "path": "scripts/supervise_mock_phase6.py",
+      "sha256": "7066fff12cc3fb445111e809dc24dd8942abf5124c47c0dc5dccb9522ab8aac0"
+    },
+    {
+      "path": "tests/test_mock_mvp_training.py",
+      "sha256": "f234f8ecfbe30d6cf53ecc543b1f06b238a77a63ead6ac68ae714551b6444ee3"
+    },
+    {
+      "path": "tests/test_mock_mvp_training_integration.py",
+      "sha256": "362a4f586a3df8798f1fd28a53304ffd76ebc427384b4179078407ed677dc187"
+    },
+    {
+      "path": "tests/test_mock_mvp_recovery.py",
+      "sha256": "efdefdfaa2f8640f9e625535c7a30b340a050260729e5a254cab5c7dbe107074"
+    },
+    {
+      "path": "tests/test_mock_checkpoint_io.py",
+      "sha256": "d045785b42de8f5d10b62b597979fc3305d91c75f2428c16dc1c7a96cde1fb9e"
+    },
+    {
+      "path": "tests/test_mock_phase6_supervisor.py",
+      "sha256": "87ae1975cf1fb639a1ee268eb41b4faad0552e1c9882094fb46b08a479d4d88e"
+    }
+  ],
+  "checkpoint_io_policy": "Unique temporaries, fsync, atomic replacement; at most8 attempts for Windows WinError5/32/33 with7 bounded waits totaling3.15s; no training retry/no permission or AV changes",
+  "test_evaluated": false,
+  "phase7_started": false,
+  "production_eligible": false
+}

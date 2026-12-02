@@ -1,0 +1,31 @@
+{"event": "PHASE6_JOB", "stage": "TRAINING"}
+{"event": "PREDECLARED", "version": "20261020_full_9class_mvp_restart_v2", "counts": {"train": 172, "validation": 38, "test_not_loaded_or_evaluated": 40}, "selection": "Strict lexicographic VALIDATION macro foreground Dice, macro foreground F1, lower total loss. Exact ties retain first encountered epoch. Eligible epochs1..100; epoch0 is monitoring only. NO TEST/visual/final-epoch preference.", "architecture": "research_mock_resnet18_unet9_identity_v1"}
+{"event": "INITIAL_VALIDATION", "macro_dice": 0.0, "loss": 0.9542942313771499}
+{"event": "BATCH", "epoch": 1, "partition": "train", "done": 32}
+{"event": "BATCH", "epoch": 1, "partition": "train", "done": 64}
+{"event": "BATCH", "epoch": 1, "partition": "train", "done": 96}
+{"event": "BATCH", "epoch": 1, "partition": "train", "done": 128}
+{"event": "BATCH", "epoch": 1, "partition": "train", "done": 160}
+{"event": "BATCH", "epoch": 1, "partition": "validation", "done": 32}
+{"event": "EPOCH_COMPLETE", "epoch": 1, "train_loss": 0.3802797383693762, "validation_loss": 0.36482470217896135, "macro_dice": 0.025198938992042442, "macro_iou": 0.014011799410029498, "macro_f1": 0.025198938992042442, "collapse": ["SINGLE_CLASS_COLLAPSE"], "good_fg_mean": 0.0, "new_best": true, "best_epoch": 1, "duration_seconds": 44.747796900000026}
+{"event": "BATCH", "epoch": 2, "partition": "train", "done": 32}
+{"event": "BATCH", "epoch": 2, "partition": "train", "done": 64}
+{"event": "BATCH", "epoch": 2, "partition": "train", "done": 96}
+{"event": "BATCH", "epoch": 2, "partition": "train", "done": 128}
+{"event": "BATCH", "epoch": 2, "partition": "train", "done": 160}
+{"event": "BATCH", "epoch": 2, "partition": "validation", "done": 32}
+{"event": "EPOCH_COMPLETE", "epoch": 2, "train_loss": 0.26243020505319503, "validation_loss": 0.3261854495166948, "macro_dice": 0.026436781609195402, "macro_iou": 0.014781491002570694, "macro_f1": 0.026436781609195402, "collapse": ["SINGLE_CLASS_COLLAPSE"], "good_fg_mean": 0.0, "new_best": true, "best_epoch": 2, "duration_seconds": 45.25142100000005}
+{"event": "BATCH", "epoch": 3, "partition": "train", "done": 32}
+{"event": "BATCH", "epoch": 3, "partition": "train", "done": 64}
+{"event": "BATCH", "epoch": 3, "partition": "train", "done": 96}
+{"event": "BATCH", "epoch": 3, "partition": "train", "done": 128}
+{"event": "BATCH", "epoch": 3, "partition": "train", "done": 160}
+{"event": "BATCH", "epoch": 3, "partition": "validation", "done": 32}
+{"event": "EPOCH_COMPLETE", "epoch": 3, "train_loss": 0.23687953990342658, "validation_loss": 0.31383255930421383, "macro_dice": 0.0010570824524312897, "macro_iou": 0.0005307855626326964, "macro_f1": 0.0010570824524312897, "collapse": ["SINGLE_CLASS_COLLAPSE"], "good_fg_mean": 0.0, "new_best": false, "best_epoch": 2, "duration_seconds": 46.991065200000094}
+{"event": "BATCH", "epoch": 4, "partition": "train", "done": 32}
+{"event": "BATCH", "epoch": 4, "partition": "train", "done": 64}
+{"event": "BATCH", "epoch": 4, "partition": "train", "done": 96}
+{"event": "BATCH", "epoch": 4, "partition": "train", "done": 128}
+{"event": "BATCH", "epoch": 4, "partition": "train", "done": 160}
+{"event": "BATCH", "epoch": 4, "partition": "validation", "done": 32}
+{"event": "PHASE6_JOB", "stage": "TRAINING_FAILED", "training_returncode": 1}

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "files": 152,
+  "counts": {
+    "json": 21,
+    "jsonl_rows": 101,
+    "png": 113,
+    "probability_npz": 11,
+    "representation_npz": 2,
+    "csv_rows": 18,
+    "pt": 3
+  },
+  "epochs": 100,
+  "optimizer_steps": 17200,
+  "all_epoch_membership_train_validation_only": true,
+  "all_native512_validation_gt_counts_match_resolution_audit": true,
+  "phase9_test_prediction_count": 0,
+  "phase9_test_quality_metrics": null,
+  "representation_images": 2,
+  "all_artifacts_post_test_development_flag_verified": true,
+  "checkpoint_finite_state_verified_no_inference": true,
+  "manifest_sha256": "3170cf03b43bfdeebf86df19ecb56c4d3270304e7f4e7257fe73a21b129e618a",
+  "manifest_self_excluded": true,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

@@ -1,0 +1,465 @@
+{
+  "rows": [
+    {
+      "sample_id": "fabric_001_0316d7c0c554c66a5e36",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_26f21f0ca094861574c5",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_29d624b13bb6124a7d3d",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_306b5b7dfdf22556bba2",
+      "fabric_id": "fabric_001",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_3a3eed722eaa71e35c37",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_3b59c3d5f6ef58da6000",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_5488e8db57a6fb25eaf5",
+      "fabric_id": "fabric_001",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_5df4555159783e614948",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_60613438899b4befb3e6",
+      "fabric_id": "fabric_001",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_617d600aeb9b7d3be79f",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_a83a5ac14c625b9582e7",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_b6f7f65717feff39ba28",
+      "fabric_id": "fabric_001",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_ba30fbd53e98ad17e9bd",
+      "fabric_id": "fabric_001",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_bba7e17511bf1f88649c",
+      "fabric_id": "fabric_001",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_d2d3427c6bf3f5dd334f",
+      "fabric_id": "fabric_001",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_001_d4b29beccf9f3af5d15d",
+      "fabric_id": "fabric_001",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_04c354b471c589b58b9a",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_06cbb32d5ada23fa9b78",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_3ecd5649021883a107fb",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_5156a09d74bc86d727cd",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_617626f8097c09e4e8cd",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_6ebc5a33aadf5c983a79",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_7d0589b14e00db5e1cab",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_8557c9efcc41cd0a670f",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_8a73e6991683844a8683",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_8c29a03dadaa0c2f9589",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_969bf333950d721aeefc",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_a20aeed5e7f2d7ad49a1",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_acb2b97d1653e8738792",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_b8474450bc4c93e7ee3d",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_c108d562ffa824d20fa0",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_c24189158778d152c3b9",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_cd7a659915d4ee256e18",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_f2da675c8671ecf34535",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_f36c0b3a536d3f7e0237",
+      "fabric_id": "fabric_002",
+      "is_good": true,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    },
+    {
+      "sample_id": "fabric_002_f3963eea9402fc6e0019",
+      "fabric_id": "fabric_002",
+      "is_good": false,
+      "partition": "validation",
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    }
+  ],
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

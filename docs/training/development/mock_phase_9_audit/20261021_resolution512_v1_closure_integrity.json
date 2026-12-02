@@ -1,0 +1,40 @@
+{
+  "protected_count": 3104,
+  "preexisting_python_count": 359,
+  "changed_protected_files": [],
+  "changed_preexisting_code": [],
+  "environments_unchanged": true,
+  "pip_checks": {
+    ".venv": {
+      "returncode": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    },
+    ".venv-gpu": {
+      "returncode": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    },
+    ".venv-tensorrt": {
+      "returncode": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    }
+  },
+  "fabric_references": {
+    "fabric_001": {
+      "status": "INACTIVE",
+      "active_reference": null
+    },
+    "fabric_002": {
+      "status": "INACTIVE",
+      "active_reference": null
+    }
+  },
+  "passed": true,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

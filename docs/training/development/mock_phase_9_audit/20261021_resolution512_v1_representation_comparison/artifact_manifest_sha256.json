@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "path": "comparison.json",
+      "bytes": 38968,
+      "sha256": "af76c4b44db3ac90d46d79f7d8def8674622f6e77a014056a5c1616f020a438f",
+      "post_test_development": true
+    },
+    {
+      "path": "fabric_001_688c12ea21b85b5a8ae3_phase6.npz",
+      "bytes": 5646286,
+      "sha256": "1e9649fe98bc6d3cb4562e493f64db167fbfb19f46b6be998a69d68211aa295a",
+      "post_test_development": true
+    },
+    {
+      "path": "fabric_001_9f1efc3be9dcb6eb3808_phase6.npz",
+      "bytes": 5646655,
+      "sha256": "82258957e8d997e210721f327bcf5398a57d804023e87d1354a417975ac1c3df",
+      "post_test_development": true
+    },
+    {
+      "path": "phase6_capture.json",
+      "bytes": 1122,
+      "sha256": "bb2eaa72ab24d3206e44c6a2384084b36df351d3a298b11231afe635c22c93fb",
+      "post_test_development": true
+    },
+    {
+      "path": "plan.json",
+      "bytes": 1518,
+      "sha256": "e8e8ad4b5bbab1ce8c2ad79ed73f51ef35b1747e548e849677b28618afc6849f",
+      "post_test_development": true
+    }
+  ],
+  "self_excluded": true,
+  "self_exclusion_reason": "Avoid recursive self-checksum; report hashes manifest separately",
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

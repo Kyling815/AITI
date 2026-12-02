@@ -1,0 +1,17 @@
+{
+  "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+  "roles": [
+    "first_class_1"
+  ],
+  "partition": "validation",
+  "is_good": false,
+  "valid_pixels": 49152,
+  "mismatched_pixels": 67,
+  "predicted_foreground_pixels": 27,
+  "class_probability_maps": [
+    1
+  ],
+  "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+  "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+  "directory": "visualizations/fabric_001_9f1efc3be9dcb6eb3808"
+}

@@ -1,0 +1,431 @@
+{
+  "root": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP",
+  "data_root": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\Data",
+  "evidence_dir": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\docs\\training\\development\\mock_phase_11\\comparison\\regression_no_test_20261021_v1",
+  "created_utc": "2026-10-21T16:43:22.706150+00:00",
+  "deny_physical_paths": [
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_a_warp_knit_mesh\\original\\20260812_215425_515358.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_a_warp_knit_mesh\\original\\20260812_215850_081412.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_a_warp_knit_mesh\\original\\20260812_215853_515247.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_a_warp_knit_mesh\\original\\20260812_215859_689021.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_a_warp_knit_mesh\\original\\20260812_215904_753361.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_b_brushed_pile_velour_like\\original\\20260810_222804_009.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_b_brushed_pile_velour_like\\original\\20260810_222821_226.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_b_brushed_pile_velour_like\\original\\20260810_222836_628.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabric_synthetic_testset\\fabric_b_brushed_pile_velour_like\\original\\20260810_222840_925.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\broken_or_loose_yarn\\fabric_001_locked_broken_or_loose_yarn_002.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\crease_or_pressure_line\\fabric_001_locked_crease_or_pressure_line_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\foreign_fiber\\fabric_001_locked_foreign_fiber_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\hole_or_cut\\fabric_001_locked_hole_or_cut_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\hole_or_cut\\fabric_001_locked_hole_or_cut_003.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\missing_structure_or_loop\\fabric_001_locked_missing_structure_or_loop_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\scratch_or_abrasion\\fabric_001_locked_scratch_or_abrasion_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\scratch_or_abrasion\\fabric_001_locked_scratch_or_abrasion_003.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\stain_or_oil\\fabric_001_locked_stain_or_oil_002.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\defect\\texture_distortion\\fabric_001_locked_texture_distortion_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_003.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_005.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_007.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_009.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_011.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_013.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_015.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_017.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\images\\good\\lot_003\\fabric_001_locked_good_019.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\broken_or_loose_yarn\\fabric_001_locked_broken_or_loose_yarn_002_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\crease_or_pressure_line\\fabric_001_locked_crease_or_pressure_line_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\foreign_fiber\\fabric_001_locked_foreign_fiber_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\hole_or_cut\\fabric_001_locked_hole_or_cut_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\hole_or_cut\\fabric_001_locked_hole_or_cut_003_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\missing_structure_or_loop\\fabric_001_locked_missing_structure_or_loop_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\scratch_or_abrasion\\fabric_001_locked_scratch_or_abrasion_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\scratch_or_abrasion\\fabric_001_locked_scratch_or_abrasion_003_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\stain_or_oil\\fabric_001_locked_stain_or_oil_002_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_001\\masks\\defect\\texture_distortion\\fabric_001_locked_texture_distortion_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\broken_or_loose_yarn\\fabric_002_locked_broken_or_loose_yarn_002.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\crease_or_pressure_line\\fabric_002_locked_crease_or_pressure_line_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\foreign_fiber\\fabric_002_locked_foreign_fiber_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\hole_or_cut\\fabric_002_locked_hole_or_cut_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\hole_or_cut\\fabric_002_locked_hole_or_cut_003.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\missing_structure_or_loop\\fabric_002_locked_missing_structure_or_loop_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\scratch_or_abrasion\\fabric_002_locked_scratch_or_abrasion_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\scratch_or_abrasion\\fabric_002_locked_scratch_or_abrasion_003.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\stain_or_oil\\fabric_002_locked_stain_or_oil_002.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\defect\\texture_distortion\\fabric_002_locked_texture_distortion_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_001.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_003.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_005.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_007.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_009.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_011.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_013.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_015.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_017.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\images\\good\\lot_003\\fabric_002_locked_good_019.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\broken_or_loose_yarn\\fabric_002_locked_broken_or_loose_yarn_002_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\crease_or_pressure_line\\fabric_002_locked_crease_or_pressure_line_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\foreign_fiber\\fabric_002_locked_foreign_fiber_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\hole_or_cut\\fabric_002_locked_hole_or_cut_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\hole_or_cut\\fabric_002_locked_hole_or_cut_003_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\missing_structure_or_loop\\fabric_002_locked_missing_structure_or_loop_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\scratch_or_abrasion\\fabric_002_locked_scratch_or_abrasion_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\scratch_or_abrasion\\fabric_002_locked_scratch_or_abrasion_003_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\stain_or_oil\\fabric_002_locked_stain_or_oil_002_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\mock_data\\fabrics\\fabric_002\\masks\\defect\\texture_distortion\\fabric_002_locked_texture_distortion_001_mask.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_a_warp_knit_mesh\\good\\20260812_215425_515358.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_a_warp_knit_mesh\\good\\20260812_215850_081412.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_a_warp_knit_mesh\\good\\20260812_215853_515247.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_a_warp_knit_mesh\\good\\20260812_215859_689021.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_a_warp_knit_mesh\\good\\20260812_215904_753361.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_b_brushed_pile_velour_like\\good\\20260810_222804_009.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_b_brushed_pile_velour_like\\good\\20260810_222821_226.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_b_brushed_pile_velour_like\\good\\20260810_222836_628.png",
+    "c:\\users\\admin\\desktop\\ai fabric detect mvp\\data\\real_wanek_data\\fabric_b_brushed_pile_velour_like\\good\\20260810_222840_925.png"
+  ],
+  "deny_file_identities": [
+    [
+      2348892030,
+      6473924465116125
+    ],
+    [
+      2348892030,
+      12103423999327706
+    ],
+    [
+      2348892030,
+      7318349395206708
+    ],
+    [
+      2348892030,
+      14918173766365568
+    ],
+    [
+      2348892030,
+      4503599628141169
+    ],
+    [
+      2348892030,
+      4785074604909800
+    ],
+    [
+      2348892030,
+      5348024558331336
+    ],
+    [
+      2348892030,
+      9288674232280467
+    ],
+    [
+      2348892030,
+      6755399441884569
+    ],
+    [
+      2348892030,
+      36028797019091139
+    ],
+    [
+      2348892030,
+      3940649674076571
+    ],
+    [
+      2348892030,
+      18014398509609924
+    ],
+    [
+      2348892030,
+      48132221017651195
+    ],
+    [
+      2348892030,
+      51791395714889763
+    ],
+    [
+      2348892030,
+      46161896180676796
+    ],
+    [
+      2348892030,
+      44754521297123735
+    ],
+    [
+      2348892030,
+      116530640358341066
+    ],
+    [
+      2348892030,
+      173951535607315154
+    ],
+    [
+      2348892030,
+      9007199254871022
+    ],
+    [
+      2348892030,
+      141018963332169803
+    ],
+    [
+      2348892030,
+      26458647810932839
+    ],
+    [
+      2348892030,
+      20266198323298431
+    ],
+    [
+      2348892030,
+      28710447624618174
+    ],
+    [
+      2348892030,
+      42784196460151027
+    ],
+    [
+      2348892030,
+      68116944364110083
+    ],
+    [
+      2348892030,
+      6755399441187104
+    ],
+    [
+      2348892030,
+      18577348463034715
+    ],
+    [
+      2348892030,
+      48132221017653639
+    ],
+    [
+      2348892030,
+      5910974511055305
+    ],
+    [
+      2348892030,
+      20829148276720435
+    ],
+    [
+      2348892030,
+      58546795155948415
+    ],
+    [
+      2348892030,
+      275282527223153961
+    ],
+    [
+      2348892030,
+      94857067151623783
+    ],
+    [
+      2348892030,
+      20547673300010705
+    ],
+    [
+      2348892030,
+      61361544923055930
+    ],
+    [
+      2348892030,
+      19140298416457701
+    ],
+    [
+      2348892030,
+      37154696925939708
+    ],
+    [
+      2348892030,
+      96827391988598946
+    ],
+    [
+      2348892030,
+      59954170039503292
+    ],
+    [
+      2348892030,
+      12947848928824007
+    ],
+    [
+      2348892030,
+      24206847997250503
+    ],
+    [
+      2348892030,
+      19703248369880241
+    ],
+    [
+      2348892030,
+      19140298416460083
+    ],
+    [
+      2348892030,
+      85005442966753631
+    ],
+    [
+      2348892030,
+      10696049115140692
+    ],
+    [
+      2348892030,
+      68398419340825307
+    ],
+    [
+      2348892030,
+      5348024557638377
+    ],
+    [
+      2348892030,
+      55169095435424839
+    ],
+    [
+      2348892030,
+      29273397578044595
+    ],
+    [
+      2348892030,
+      16607023626069285
+    ],
+    [
+      2348892030,
+      18295873486333245
+    ],
+    [
+      2348892030,
+      20829148276729237
+    ],
+    [
+      2348892030,
+      10133099161724335
+    ],
+    [
+      2348892030,
+      4222124650800573
+    ],
+    [
+      2348892030,
+      2533274790536657
+    ],
+    [
+      2348892030,
+      2814749767247320
+    ],
+    [
+      2348892030,
+      3096224743957981
+    ],
+    [
+      2348892030,
+      18014398509622814
+    ],
+    [
+      2348892030,
+      48413695994373783
+    ],
+    [
+      2348892030,
+      23643898043844458
+    ],
+    [
+      2348892030,
+      54887620458727729
+    ],
+    [
+      2348892030,
+      39969446693063321
+    ],
+    [
+      2348892030,
+      90353467524270958
+    ],
+    [
+      2348892030,
+      21110623253449843
+    ],
+    [
+      2348892030,
+      22799473113714026
+    ],
+    [
+      2348892030,
+      4222124650810950
+    ],
+    [
+      2348892030,
+      5629499534364249
+    ],
+    [
+      2348892030,
+      3659174697389682
+    ],
+    [
+      2348892030,
+      7036874417917618
+    ],
+    [
+      2348892030,
+      5066549581633755
+    ],
+    [
+      2348892030,
+      1970324837816541
+    ],
+    [
+      2348892030,
+      2251799814527273
+    ],
+    [
+      2348892030,
+      3096224744659278
+    ],
+    [
+      2348892030,
+      2814749767948633
+    ],
+    [
+      2348892030,
+      3377699721524036
+    ],
+    [
+      2348892030,
+      3377699721524038
+    ],
+    [
+      2348892030,
+      4222124651656011
+    ],
+    [
+      2348892030,
+      3377699721524045
+    ]
+  ],
+  "canonical_test_samples": 40,
+  "allowed_partitions": [
+    "synthetic temporary fixtures",
+    "canonical TRAIN172",
+    "canonical VALIDATION38"
+  ],
+  "metadata_only_inputs": {
+    "manifest_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+    "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb"
+  },
+  "canonical_test_payloads_opened_during_prepare": 0,
+  "metadata_only": true,
+  "original_evidence_copies": [
+    {
+      "source": "docs/training/mock_phase_11_research_benchmark_report.md",
+      "snapshot": "docs/training/development/mock_phase_11/comparison/regression_no_test_20261021_v1/original_evidence/mock_phase_11_research_benchmark_report.md",
+      "sha256": "c3fa453f8718ad3641e84c4dd2c5a7232380ab889b8e09b94f8bef18decc7f55"
+    },
+    {
+      "source": "docs/training/mock_phase_11_research_benchmark_report.json",
+      "snapshot": "docs/training/development/mock_phase_11/comparison/regression_no_test_20261021_v1/original_evidence/mock_phase_11_research_benchmark_report.json",
+      "sha256": "4c2ed25ce35db2c98545569cc842cb31262125512eba32f452f42cdd67010d9a"
+    },
+    {
+      "source": "docs/training/development/mock_phase_11/artifact_manifest_sha256.json",
+      "snapshot": "docs/training/development/mock_phase_11/comparison/regression_no_test_20261021_v1/original_evidence/artifact_manifest_sha256.json",
+      "sha256": "14b957cb410dcfb8a471dffb30d70a87f70434c47060608d694fdb8722718658"
+    }
+  ],
+  "preflight_path": "docs/training/development/mock_phase_11/comparison/preflight_20261021T155646.json",
+  "scientific_caution": "Canonical TEST was consumed at Phase7; freezing now does not restore an untouched holdout. A fresh untouched dataset is required for unbiased final evidence."
+}

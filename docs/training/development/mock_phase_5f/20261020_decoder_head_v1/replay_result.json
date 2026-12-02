@@ -1,0 +1,456 @@
+{
+  "initial": {
+    "total": 0.6127098007127643,
+    "cross_entropy": 0.226119015365839,
+    "foreground_dice_loss": 0.7415733933448792,
+    "metrics": {
+      "confusion_matrix": [
+        [
+          195446,
+          0
+        ],
+        [
+          1162,
+          0
+        ]
+      ],
+      "valid_pixels": 196608,
+      "foreground_dice": 0.0,
+      "foreground_iou": 0.0,
+      "foreground_recall": 0.0,
+      "per_class": {
+        "background": {
+          "target_pixels": 195446,
+          "predicted_pixels": 196608,
+          "precision": 0.9940897623697916,
+          "recall": 1.0,
+          "dice": 0.9970361225749514,
+          "iou": 0.9940897623697916
+        },
+        "defect": {
+          "target_pixels": 1162,
+          "predicted_pixels": 0,
+          "precision": null,
+          "recall": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      "aggregation": "Pooled binary foreground counts over valid pixels; NOT background average or mean image Dice",
+      "absent_policy": "Absent in GT AND prediction: null, never perfect; FP-only Dice/IoU=0, recall=null"
+    },
+    "per_image": [
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "max_foreground_probability": 0.4643378257751465,
+        "derived_probability_margin_inside_gt": null,
+        "derived_probability_margin_max": -0.07132434844970703,
+        "epoch": 0,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "fabric_id": "fabric_001",
+        "source_class_id": 0,
+        "is_good": true,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 0,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": null,
+        "iou": null,
+        "recall": null,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            49152,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "total": 0.05304012820124626,
+        "cross_entropy": 0.21216051280498505,
+        "foreground_dice_loss": 0.0,
+        "foreground_probability_inside_gt": null,
+        "foreground_probability_outside_gt": 0.188893124461174,
+        "finite_logits": true
+      },
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 85,
+        "max_foreground_probability": 0.48220571875572205,
+        "derived_probability_margin_inside_gt": -0.6527087688446045,
+        "derived_probability_margin_max": -0.03558856248855591,
+        "epoch": 0,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "fabric_id": "fabric_001",
+        "source_class_id": 1,
+        "is_good": false,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 85,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": 0.0,
+        "iou": 0.0,
+        "recall": 0.0,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            49067,
+            0
+          ],
+          [
+            85,
+            0
+          ]
+        ],
+        "total": 0.801511287689209,
+        "cross_entropy": 0.2154732197523117,
+        "foreground_dice_loss": 0.9968572854995728,
+        "foreground_probability_inside_gt": 0.17364560067653656,
+        "foreground_probability_outside_gt": 0.1894008070230484,
+        "finite_logits": true
+      },
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1024,
+        "max_foreground_probability": 0.45524469017982483,
+        "derived_probability_margin_inside_gt": -0.7053792476654053,
+        "derived_probability_margin_max": -0.08951061964035034,
+        "epoch": 0,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "fabric_id": "fabric_002",
+        "source_class_id": 2,
+        "is_good": false,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 1024,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": 0.0,
+        "iou": 0.0,
+        "recall": 0.0,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            48128,
+            0
+          ],
+          [
+            1024,
+            0
+          ]
+        ],
+        "total": 0.7938019633293152,
+        "cross_entropy": 0.26006707549095154,
+        "foreground_dice_loss": 0.9717136025428772,
+        "foreground_probability_inside_gt": 0.14731040596961975,
+        "foreground_probability_outside_gt": 0.1971985399723053,
+        "finite_logits": true
+      },
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 53,
+        "max_foreground_probability": 0.47460415959358215,
+        "derived_probability_margin_inside_gt": -0.5937161445617676,
+        "derived_probability_margin_max": -0.05079168081283569,
+        "epoch": 0,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "fabric_id": "fabric_001",
+        "source_class_id": 3,
+        "is_good": false,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 53,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": 0.0,
+        "iou": 0.0,
+        "recall": 0.0,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            49099,
+            0
+          ],
+          [
+            53,
+            0
+          ]
+        ],
+        "total": 0.8024858236312866,
+        "cross_entropy": 0.21677525341510773,
+        "foreground_dice_loss": 0.9977226853370667,
+        "foreground_probability_inside_gt": 0.2031419426202774,
+        "foreground_probability_outside_gt": 0.19127894937992096,
+        "finite_logits": true
+      }
+    ]
+  },
+  "final": {
+    "total": 0.395043072217959,
+    "cross_entropy": 0.009463191905524582,
+    "foreground_dice_loss": 0.5235696882009506,
+    "metrics": {
+      "confusion_matrix": [
+        [
+          195446,
+          0
+        ],
+        [
+          1162,
+          0
+        ]
+      ],
+      "valid_pixels": 196608,
+      "foreground_dice": 0.0,
+      "foreground_iou": 0.0,
+      "foreground_recall": 0.0,
+      "per_class": {
+        "background": {
+          "target_pixels": 195446,
+          "predicted_pixels": 196608,
+          "precision": 0.9940897623697916,
+          "recall": 1.0,
+          "dice": 0.9970361225749514,
+          "iou": 0.9940897623697916
+        },
+        "defect": {
+          "target_pixels": 1162,
+          "predicted_pixels": 0,
+          "precision": null,
+          "recall": 0.0,
+          "dice": 0.0,
+          "iou": 0.0
+        }
+      },
+      "aggregation": "Pooled binary foreground counts over valid pixels; NOT background average or mean image Dice",
+      "absent_policy": "Absent in GT AND prediction: null, never perfect; FP-only Dice/IoU=0, recall=null"
+    },
+    "per_image": [
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "max_foreground_probability": 0.17182397842407227,
+        "derived_probability_margin_inside_gt": null,
+        "derived_probability_margin_max": -0.6563520431518555,
+        "epoch": 100,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "fabric_id": "fabric_001",
+        "source_class_id": 0,
+        "is_good": true,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 0,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": null,
+        "iou": null,
+        "recall": null,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            49152,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "total": 0.0009214465389959514,
+        "cross_entropy": 0.0036857861559838057,
+        "foreground_dice_loss": 0.0,
+        "foreground_probability_inside_gt": null,
+        "foreground_probability_outside_gt": 0.003664294956251979,
+        "finite_logits": true
+      },
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 85,
+        "max_foreground_probability": 0.45520269870758057,
+        "derived_probability_margin_inside_gt": -0.08959461003541946,
+        "derived_probability_margin_max": -0.08959460258483887,
+        "epoch": 100,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "fabric_id": "fabric_001",
+        "source_class_id": 1,
+        "is_good": false,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 85,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": 0.0,
+        "iou": 0.0,
+        "recall": 0.0,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            49067,
+            0
+          ],
+          [
+            85,
+            0
+          ]
+        ],
+        "total": 0.5920356512069702,
+        "cross_entropy": 0.00671714311465621,
+        "foreground_dice_loss": 0.7871417999267578,
+        "foreground_probability_inside_gt": 0.45520272850990295,
+        "foreground_probability_outside_gt": 0.0048883589915931225,
+        "finite_logits": true
+      },
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1024,
+        "max_foreground_probability": 0.45520269870758057,
+        "derived_probability_margin_inside_gt": -0.08992312848567963,
+        "derived_probability_margin_max": -0.08959460258483887,
+        "epoch": 100,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "fabric_id": "fabric_002",
+        "source_class_id": 2,
+        "is_good": false,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 1024,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": 0.0,
+        "iou": 0.0,
+        "recall": 0.0,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            48128,
+            0
+          ],
+          [
+            1024,
+            0
+          ]
+        ],
+        "total": 0.3316756784915924,
+        "cross_entropy": 0.019700393080711365,
+        "foreground_dice_loss": 0.4356674551963806,
+        "foreground_probability_inside_gt": 0.4550384283065796,
+        "foreground_probability_outside_gt": 0.003353662556037307,
+        "finite_logits": true
+      },
+      {
+        "tp": 0,
+        "fp": 0,
+        "fn": 53,
+        "max_foreground_probability": 0.45520269870758057,
+        "derived_probability_margin_inside_gt": -0.08959461003541946,
+        "derived_probability_margin_max": -0.08959460258483887,
+        "epoch": 100,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "fabric_id": "fabric_001",
+        "source_class_id": 3,
+        "is_good": false,
+        "valid_pixels": 49152,
+        "gt_foreground_pixels": 53,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dice": 0.0,
+        "iou": 0.0,
+        "recall": 0.0,
+        "precision": null,
+        "confusion_matrix": [
+          [
+            49099,
+            0
+          ],
+          [
+            53,
+            0
+          ]
+        ],
+        "total": 0.6555395126342773,
+        "cross_entropy": 0.007749445270746946,
+        "foreground_dice_loss": 0.8714694976806641,
+        "foreground_probability_inside_gt": 0.45520272850990295,
+        "foreground_probability_outside_gt": 0.006075134035199881,
+        "finite_logits": true
+      }
+    ]
+  },
+  "fidelity": {
+    "status": "PASS",
+    "epochs_verified": 101,
+    "optimizer_steps": 400,
+    "snapshot_maps": [
+      {
+        "epoch": 0,
+        "max_abs_error": 0.0,
+        "bitwise_equal": true,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 1e-05
+      },
+      {
+        "epoch": 10,
+        "max_abs_error": 0.0,
+        "bitwise_equal": true,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 1e-05
+      },
+      {
+        "epoch": 25,
+        "max_abs_error": 0.0,
+        "bitwise_equal": true,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 1e-05
+      },
+      {
+        "epoch": 50,
+        "max_abs_error": 0.0,
+        "bitwise_equal": true,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 1e-05
+      },
+      {
+        "epoch": 75,
+        "max_abs_error": 0.0,
+        "bitwise_equal": true,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 1e-05
+      },
+      {
+        "epoch": 100,
+        "max_abs_error": 0.0,
+        "bitwise_equal": true,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 1e-05
+      }
+    ],
+    "final_summary_matches": true,
+    "absolute_tolerance": 1e-06,
+    "relative_tolerance": 1e-05,
+    "all_epoch_summaries_bitwise_equal": true,
+    "frozen_batchnorm_unchanged": true,
+    "gradient_diagnostics_performed_before_pass": false
+  },
+  "duration_seconds_replay_train_eval_logging_snapshots": 210.40955789999998,
+  "vram_warm_baseline": {
+    "allocated_bytes": 33554432,
+    "reserved_bytes": 33554432,
+    "peak_allocated_bytes": 33556480,
+    "peak_reserved_bytes": 35651584,
+    "device_free_bytes": 3386585908,
+    "device_total_bytes": 4294443008
+  },
+  "vram_replay": {
+    "allocated_bytes": 185919488,
+    "reserved_bytes": 352321536,
+    "peak_allocated_bytes": 287102464,
+    "peak_reserved_bytes": 352321536,
+    "device_free_bytes": 3061527348,
+    "device_total_bytes": 4294443008
+  }
+}

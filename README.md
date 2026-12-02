@@ -1,5 +1,12 @@
 # AI Fabric Detect MVP
 
+## Current dataset sources (2026-10-17)
+
+- `Data/Mock_Data/`: existing `fabric_synthetic_testset/` and `fabrics/` trees.
+- `Data/Real_Wanek_Data/`: existing `real/` tree, retaining all images/subfolders.
+
+Legacy `Data/raw/Company/...` paths remain compatibility junctions on this machine, not duplicate data. Folder grouping does not change annotation origin or release eligibility. See [dataset layout and verification](docs/data_layout.md). Older workflow examples below are historical; legacy automatic activation remains disabled.
+
 AI Fabric Detect MVP is a local-first computer vision web application for fabric defect inspection. The MVP uses lightweight CNN / vision embeddings, patch comparison, and a normal-reference library to detect suspicious texture anomalies in close-up fabric images.
 
 The core defect detection pipeline is not an LLM. It is designed around pretrained computer vision encoders, patch embeddings, FAISS or cosine similarity search, anomaly scoring, and rule-based Good / Acceptable / Bad classification.

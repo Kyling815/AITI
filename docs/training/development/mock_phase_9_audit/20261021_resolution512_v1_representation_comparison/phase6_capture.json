@@ -1,0 +1,32 @@
+{
+  "samples": [
+    {
+      "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+      "class_id": 1,
+      "class_name": "broken_or_loose_yarn",
+      "path": "fabric_001_9f1efc3be9dcb6eb3808_phase6.npz",
+      "sha256": "82258957e8d997e210721f327bcf5398a57d804023e87d1354a417975ac1c3df"
+    },
+    {
+      "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+      "class_id": 3,
+      "class_name": "foreign_fiber",
+      "path": "fabric_001_688c12ea21b85b5a8ae3_phase6.npz",
+      "sha256": "1e9649fe98bc6d3cb4562e493f64db167fbfb19f46b6be998a69d68211aa295a"
+    }
+  ],
+  "epoch": 74,
+  "checkpoint_sha256": "d3c72c8f7219642cdb8265c33eb5bb92a652ecaeb40fa587fbd48ecc22fdbfc8",
+  "model_state_unchanged": true,
+  "optimizer_updates": 0,
+  "backward_calls": 0,
+  "test_inference_count": 0,
+  "phase9_trained_weights_loaded": false,
+  "extraction_source_sha256": "e3df56c116b4639a2f1a458588c25eaaf11d464cc90d11f7df22386af36e8f92",
+  "allocated_after_cleanup": 0,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

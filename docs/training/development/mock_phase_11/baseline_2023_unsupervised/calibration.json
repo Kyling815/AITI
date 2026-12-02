@@ -1,0 +1,490 @@
+{
+  "thresholds": {
+    "fabric_001": 1.0418270826339722,
+    "fabric_002": 1.082284688949585
+  },
+  "procedure": "per-fabric MAX dense score on all TRAIN Good images after fitting; strict >; self-reference optimism disclosed",
+  "train_good_samples": [
+    {
+      "sample_id": "fabric_001_01c8405588fe8435ecc0",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.984215497970581
+    },
+    {
+      "sample_id": "fabric_001_08440427ab91b03812b2",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9209691286087036
+    },
+    {
+      "sample_id": "fabric_001_093fdb22b8d61a06435d",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9200164079666138
+    },
+    {
+      "sample_id": "fabric_001_0b8c98704cd563430e15",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9325001239776611
+    },
+    {
+      "sample_id": "fabric_001_0faaace1478fce4dea9b",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9525542855262756
+    },
+    {
+      "sample_id": "fabric_001_15619f907198fdba19d2",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9693264961242676
+    },
+    {
+      "sample_id": "fabric_001_1f2a67b41c1804b826b4",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9903159737586975
+    },
+    {
+      "sample_id": "fabric_001_1f338d9651271e34dc43",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9629029631614685
+    },
+    {
+      "sample_id": "fabric_001_20f80401f5e971b46920",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9681415557861328
+    },
+    {
+      "sample_id": "fabric_001_275364767a4e9565a43b",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9475727081298828
+    },
+    {
+      "sample_id": "fabric_001_2a2336ca851ef79f45da",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9345213174819946
+    },
+    {
+      "sample_id": "fabric_001_2e390bb067436729389f",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9889603853225708
+    },
+    {
+      "sample_id": "fabric_001_3398aa6f08890bb8dc6b",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9160805940628052
+    },
+    {
+      "sample_id": "fabric_001_3c4834019ac63d91d1ad",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9969643950462341
+    },
+    {
+      "sample_id": "fabric_001_3cf0c8df2977c19fe211",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9592330455780029
+    },
+    {
+      "sample_id": "fabric_001_4f0467312dfaf4f19c8f",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9867525696754456
+    },
+    {
+      "sample_id": "fabric_001_540bb3126992311da417",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9779572486877441
+    },
+    {
+      "sample_id": "fabric_001_5718e8b8225c0fa13855",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9190021753311157
+    },
+    {
+      "sample_id": "fabric_001_5c8e84ff610e1eb0c4eb",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9496496915817261
+    },
+    {
+      "sample_id": "fabric_001_6797252b13bcbe44e907",
+      "fabric_id": "fabric_001",
+      "maximum_score": 1.0032963752746582
+    },
+    {
+      "sample_id": "fabric_001_6b23c722a1dbed52b9f5",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9343459010124207
+    },
+    {
+      "sample_id": "fabric_001_70087cadc03de7c4e9be",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9116742014884949
+    },
+    {
+      "sample_id": "fabric_001_71dbcdb850c331e47129",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9609001278877258
+    },
+    {
+      "sample_id": "fabric_001_7d6126372af88852ec32",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9475192427635193
+    },
+    {
+      "sample_id": "fabric_001_8263074b39281eed93b4",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9482243061065674
+    },
+    {
+      "sample_id": "fabric_001_88cb182bf854612deab2",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9664400815963745
+    },
+    {
+      "sample_id": "fabric_001_898ff0467e01fd4a2fde",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9502349495887756
+    },
+    {
+      "sample_id": "fabric_001_93493d4eaae008e0eea7",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9618480801582336
+    },
+    {
+      "sample_id": "fabric_001_964cf8e119966837d83e",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9357458353042603
+    },
+    {
+      "sample_id": "fabric_001_9ad8c6d2ab71d84f92bc",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.954780638217926
+    },
+    {
+      "sample_id": "fabric_001_9b5135c796a8959f115b",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.920176088809967
+    },
+    {
+      "sample_id": "fabric_001_a059693b31265d2cfd97",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9017865657806396
+    },
+    {
+      "sample_id": "fabric_001_a7849b1f3ff6468cad39",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9552240967750549
+    },
+    {
+      "sample_id": "fabric_001_aa01a0c43f6c408fd4b4",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9537243843078613
+    },
+    {
+      "sample_id": "fabric_001_b297b650be152e37a9b4",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9675326347351074
+    },
+    {
+      "sample_id": "fabric_001_b7077fab6d294183656c",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9199139475822449
+    },
+    {
+      "sample_id": "fabric_001_b79624ec0c2fe050490c",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.910523533821106
+    },
+    {
+      "sample_id": "fabric_001_b86a5a3b8423739c734f",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9136694073677063
+    },
+    {
+      "sample_id": "fabric_001_b8e1c24857d05ea30916",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9394868612289429
+    },
+    {
+      "sample_id": "fabric_001_cd18dc87eb5c1cde7bd7",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9801239967346191
+    },
+    {
+      "sample_id": "fabric_001_d4dc1faf0760605e792e",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9288150668144226
+    },
+    {
+      "sample_id": "fabric_001_e91856e94d73e4e6e591",
+      "fabric_id": "fabric_001",
+      "maximum_score": 1.0418270826339722
+    },
+    {
+      "sample_id": "fabric_001_f3c738054852548b1b40",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9454692602157593
+    },
+    {
+      "sample_id": "fabric_001_f5f214b9bd45d98fe032",
+      "fabric_id": "fabric_001",
+      "maximum_score": 0.9459234476089478
+    },
+    {
+      "sample_id": "fabric_002_060540d8f051911c7248",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9473004937171936
+    },
+    {
+      "sample_id": "fabric_002_0781785652a0c70de99d",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0151301622390747
+    },
+    {
+      "sample_id": "fabric_002_07cdd9c059e75c96f29f",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9775432348251343
+    },
+    {
+      "sample_id": "fabric_002_09e59a16becd1845740c",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9907535314559937
+    },
+    {
+      "sample_id": "fabric_002_11a8712b182713565eaa",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9808367490768433
+    },
+    {
+      "sample_id": "fabric_002_15e7a8ee560384369864",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9925470948219299
+    },
+    {
+      "sample_id": "fabric_002_19f2bf3f5cac31642476",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0023564100265503
+    },
+    {
+      "sample_id": "fabric_002_36334fa013e60d3294ca",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9686194658279419
+    },
+    {
+      "sample_id": "fabric_002_3b80c5c5ca3ef025bdd5",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9569455981254578
+    },
+    {
+      "sample_id": "fabric_002_40dd93c434f63834a60f",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9622406363487244
+    },
+    {
+      "sample_id": "fabric_002_45c1e9fe4b20dde534cd",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0338647365570068
+    },
+    {
+      "sample_id": "fabric_002_48fa6fb2d2e83c19ef02",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9678253531455994
+    },
+    {
+      "sample_id": "fabric_002_4d7b7f9ec787d1a9310f",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9962793588638306
+    },
+    {
+      "sample_id": "fabric_002_4f0298cb09d3b7ec4801",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9971616864204407
+    },
+    {
+      "sample_id": "fabric_002_5086a187845c51d049eb",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9847959876060486
+    },
+    {
+      "sample_id": "fabric_002_5775f44b9da8ca545f20",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0035953521728516
+    },
+    {
+      "sample_id": "fabric_002_58112a0fa15ce936fe12",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0055932998657227
+    },
+    {
+      "sample_id": "fabric_002_5e830c808cb6c3761120",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9879056215286255
+    },
+    {
+      "sample_id": "fabric_002_5edaa0cb72d84c899ac4",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0152499675750732
+    },
+    {
+      "sample_id": "fabric_002_5ef38c04041d5d566f36",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0490556955337524
+    },
+    {
+      "sample_id": "fabric_002_633db16750322e0e7dfd",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9277107119560242
+    },
+    {
+      "sample_id": "fabric_002_64d557a2f0152b7bd278",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9922295808792114
+    },
+    {
+      "sample_id": "fabric_002_65a25b7671bd05bd3742",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0108470916748047
+    },
+    {
+      "sample_id": "fabric_002_6a38cbda2c54ff3aad2a",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0343326330184937
+    },
+    {
+      "sample_id": "fabric_002_7376c7511598c38be877",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9386633634567261
+    },
+    {
+      "sample_id": "fabric_002_7a20e9596dcaa4d64625",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9503450393676758
+    },
+    {
+      "sample_id": "fabric_002_7a28caa480fe03685e48",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0233116149902344
+    },
+    {
+      "sample_id": "fabric_002_818f9ca6273c3dd7edb7",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.009645700454712
+    },
+    {
+      "sample_id": "fabric_002_8250579d01fa47ab7685",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9633751511573792
+    },
+    {
+      "sample_id": "fabric_002_82e0e7afd9eccb67063b",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0152513980865479
+    },
+    {
+      "sample_id": "fabric_002_841476797d0bbeb65e0a",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9712765216827393
+    },
+    {
+      "sample_id": "fabric_002_93ce7857c1fa78a50339",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9968345761299133
+    },
+    {
+      "sample_id": "fabric_002_94ac82a467578f0dce1b",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9479305744171143
+    },
+    {
+      "sample_id": "fabric_002_98f127db5cca133e4923",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0087475776672363
+    },
+    {
+      "sample_id": "fabric_002_99652769ff53f09f1769",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9772170186042786
+    },
+    {
+      "sample_id": "fabric_002_9bc62db4b76c7b086978",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0323257446289062
+    },
+    {
+      "sample_id": "fabric_002_9cb006a36b8c905b8c0c",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9453320503234863
+    },
+    {
+      "sample_id": "fabric_002_a3e63d52143658b869df",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9904853701591492
+    },
+    {
+      "sample_id": "fabric_002_a64e41204e3fe3f8a7df",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0394905805587769
+    },
+    {
+      "sample_id": "fabric_002_ae46c7dbd4b92282e620",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0346736907958984
+    },
+    {
+      "sample_id": "fabric_002_b31b93879e412ee71ba8",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9638146758079529
+    },
+    {
+      "sample_id": "fabric_002_b3a32f7f28d6f9ada064",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9727506637573242
+    },
+    {
+      "sample_id": "fabric_002_b93bae376eb1664c73b5",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9771859049797058
+    },
+    {
+      "sample_id": "fabric_002_c4cbf3fc1cb456e98e91",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.0614590644836426
+    },
+    {
+      "sample_id": "fabric_002_c94fab0e569ad361fc1e",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9694101214408875
+    },
+    {
+      "sample_id": "fabric_002_d119bb67b2518194b3b3",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9659748077392578
+    },
+    {
+      "sample_id": "fabric_002_d154f897ee0c432c826a",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9789305329322815
+    },
+    {
+      "sample_id": "fabric_002_e8c119c20edeb39c53b5",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9806460738182068
+    },
+    {
+      "sample_id": "fabric_002_fa7f9e43f4e0211b2d25",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9849686622619629
+    },
+    {
+      "sample_id": "fabric_002_fc52877e8ba5f2f0b0dc",
+      "fabric_id": "fabric_002",
+      "maximum_score": 0.9917401671409607
+    },
+    {
+      "sample_id": "fabric_002_ff4ad27b216d30aa8044",
+      "fabric_id": "fabric_002",
+      "maximum_score": 1.082284688949585
+    }
+  ],
+  "validation_used": false,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

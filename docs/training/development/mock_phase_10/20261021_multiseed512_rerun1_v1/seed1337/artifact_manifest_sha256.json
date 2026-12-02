@@ -1,0 +1,887 @@
+{
+  "files": [
+    {
+      "path": "best_checkpoint.pt",
+      "bytes": 49937995,
+      "sha256": "9620ff47385884d8e64fafb803fd1258ba8ee3ef482094b984926775de6784f6",
+      "post_test_development": true
+    },
+    {
+      "path": "best_metrics.json",
+      "bytes": 18269,
+      "sha256": "0a2817b587394029355e164cb209fc1d01643333144256f4bcfeb45711fd93b4",
+      "post_test_development": true
+    },
+    {
+      "path": "confusion_matrix_validation.png",
+      "bytes": 40808,
+      "sha256": "0f5416120a8f6e91b662c8223a897fdc5ba4fe957cf29cb9b36a4eb09d295ca2",
+      "post_test_development": true
+    },
+    {
+      "path": "curves.png",
+      "bytes": 83484,
+      "sha256": "c6830b9e9494983049b72d33b3f7b6ab70ea8df97a76fb68bcb33ed1ec0efd8d",
+      "post_test_development": true
+    },
+    {
+      "path": "environment.json",
+      "bytes": 675,
+      "sha256": "c4b8a5ec90de2b8e98fdb1680406c4addd1e1f219fb05a6dff472e5e01a2dcc2",
+      "post_test_development": true
+    },
+    {
+      "path": "epochs.jsonl",
+      "bytes": 5455454,
+      "sha256": "f0d1a29f7fe46ba2aa6a8df56adcf43572931f0a7c2325c69dc0885082d8ef7a",
+      "post_test_development": true
+    },
+    {
+      "path": "final_checkpoint.pt",
+      "bytes": 49937995,
+      "sha256": "97865f99507a83b334bbded60f428142aaf9d169394892faa36dfb63e308402b",
+      "post_test_development": true
+    },
+    {
+      "path": "final_metrics.json",
+      "bytes": 18269,
+      "sha256": "0a2817b587394029355e164cb209fc1d01643333144256f4bcfeb45711fd93b4",
+      "post_test_development": true
+    },
+    {
+      "path": "last_training_state.pt",
+      "bytes": 201375851,
+      "sha256": "3e58a9e55233aad152c0027072eb2d05ab3046f4d6e1db4c12d40ef89fb38100",
+      "post_test_development": true
+    },
+    {
+      "path": "per_class_metrics.csv",
+      "bytes": 3191,
+      "sha256": "8dfa8a66ec69c26888e107bd341a8d93c6dbf8c30a119697a5cf56f113d043fd",
+      "post_test_development": true
+    },
+    {
+      "path": "result.json",
+      "bytes": 72089,
+      "sha256": "9dfe9f4d10230cd32adb44d559d21e059f41560fb1af3b7027d537842246b515",
+      "post_test_development": true
+    },
+    {
+      "path": "run_config.json",
+      "bytes": 21440,
+      "sha256": "70f5e16acf138a41c2546b709a667933638f5dabba73093a580375d3e540c026",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/contact_sheet.png",
+      "bytes": 953675,
+      "sha256": "0c8325dcbb79deab909b8716c35b2c58c97ef728430335bc1feac29ef5ad59af",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/class_probability_6.png",
+      "bytes": 744,
+      "sha256": "db113eb0689b826966811e67e441bd1667d1574a4b2a487559a82e3b2c6643fc",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/error_map.png",
+      "bytes": 1110,
+      "sha256": "3bf9b537692945d95f3e6a8a17cde719ed1b9c3b9618d3a6f2f75453fe2ddb7d",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/example.json",
+      "bytes": 541,
+      "sha256": "e09e7f162be9f24e3b771f017180497f2f9e537ae8c87421b65ccb0a4100b73c",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/foreground_probability_sum.png",
+      "bytes": 777,
+      "sha256": "a2bca7e6c9727d82204d1e7cbfc44634595a4559e66bb9cfa8048dfadd109951",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/gt_color.png",
+      "bytes": 1388,
+      "sha256": "a3efe82a1e9dec0b318a38c4aab92e588291523f77d06571ee7bdeb51ab10bfc",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/gt_mask.png",
+      "bytes": 604,
+      "sha256": "8433a43754185d58b8a4f87b3d703ea6940d3d05f87610cdfd34af541e728952",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/input.png",
+      "bytes": 219485,
+      "sha256": "bb1bd620d23814d4d47808c60aa3e32358f816eb15637e30ffdb91a4236b77de",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/overlay.png",
+      "bytes": 219580,
+      "sha256": "8ea93172e3d88e146233179d3905aa286082c92cfe5ccb71bcd66a413bf3f276",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/predicted_color.png",
+      "bytes": 1271,
+      "sha256": "25ec54ff14973eb687e1fbad96101d73f250d9d2f309e119f65fa7d4b92d15f0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/predicted_mask.png",
+      "bytes": 492,
+      "sha256": "fed210ab1c9f0f94f28500c0102075df8601140b93b0eddcff6056c6ccc7383f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/probabilities.npz",
+      "bytes": 5711693,
+      "sha256": "1cf49702d3ef1ac006eb8ef4c9cdc3700cf80d2ab1dd1bf993d55677febfb3c0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/class_probability_7.png",
+      "bytes": 748,
+      "sha256": "01c3b05ef3b039c0cfa20340033d63db59ae5c3176027d43a5a1c08f5b40f8df",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/error_map.png",
+      "bytes": 1263,
+      "sha256": "0ac94780a05b820e034c37c813b2e18000c35093e208aeb6322aa371a1cc496a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/example.json",
+      "bytes": 542,
+      "sha256": "c72ae0dd3056e732121bc8c6ebfdd82343d47ab4ca1badabfbbe5a34fca137f9",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/foreground_probability_sum.png",
+      "bytes": 1032,
+      "sha256": "39e7aa08f270921495852fda26bb93018502968a5b2ebd391f8fd4cc4bee1f36",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/gt_color.png",
+      "bytes": 1505,
+      "sha256": "38d1fd3f0dc71a88706db041ca77eb6a43c53fa699820652b7890e556ba1cd92",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/gt_mask.png",
+      "bytes": 706,
+      "sha256": "dd52bf9c9f453a4f8c4b03b2b1e611616cd718de1183f6f1ab0dc6009b0871a5",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/input.png",
+      "bytes": 207704,
+      "sha256": "40fd89e158c2835a9a10c04a04c0062c5c69cda325ed808cec60aec5f217ddce",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/overlay.png",
+      "bytes": 208308,
+      "sha256": "837c4dc24c93adfc1b4af64595db03431b23a10369d378b35fe90b3a8df5b365",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/predicted_color.png",
+      "bytes": 1349,
+      "sha256": "80c7368f8c2f280030305ba6f517ac2728c73a3f8202f4cc887af29134dbb9f0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/predicted_mask.png",
+      "bytes": 540,
+      "sha256": "0ec952008d64bd8bee1f910034e2d9984f0b1a1c8715a199e3fc149320163a19",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/probabilities.npz",
+      "bytes": 5680966,
+      "sha256": "945d70640e11a1ebda9a5b0205051d8b612f9294cf109cc826fdb5ad18227d09",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/class_probability_4.png",
+      "bytes": 1087,
+      "sha256": "f1139d46a063b1ec98a752229c3d61ecab018b6f4da3cf0ddb0a657d3f33188b",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/error_map.png",
+      "bytes": 1215,
+      "sha256": "baddae9c6a5f3aa2095906909b354ba429a0a7b624a82b867c846db71007a659",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/example.json",
+      "bytes": 542,
+      "sha256": "b384c450b67033cee77190e73c256cc1eb0b5194bbe736c5a0b161cf0690ae7e",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/foreground_probability_sum.png",
+      "bytes": 1689,
+      "sha256": "867e8a57caae36723100768006537f56f15aad3080a91953726a17d0febbf3a0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/gt_color.png",
+      "bytes": 1424,
+      "sha256": "4b4863a0f94729c7c4ebea7e1bcf8619afe59ace1cdee26be3f9aac232ccc17b",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/gt_mask.png",
+      "bytes": 632,
+      "sha256": "506c0e1cb459f27d8284607fd960b77685b457f0977d575d6d76701f9f7a3572",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/input.png",
+      "bytes": 216900,
+      "sha256": "e5389e485698bbb670d23a119dd6a3dbe95c2b5e533bf808224c7dc706ab9f34",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/overlay.png",
+      "bytes": 217560,
+      "sha256": "1e49cbc77640d2df6bd698a7ddf625ac8ac88919f06b12f2b9dc06fff0f536a4",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/predicted_color.png",
+      "bytes": 1641,
+      "sha256": "77789783769cd5118053e7938c43c136e697b0962a0ace13b204982f932523d5",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/predicted_mask.png",
+      "bytes": 753,
+      "sha256": "f43f3d98c30f620ed6159ce96012268cfb9df59b97d5fa3e61704962ffdd6730",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/probabilities.npz",
+      "bytes": 5777349,
+      "sha256": "3a30ac0b5a1ac354fa70f2d708efa0aca59b0c0d029ae3e48dabce3f4eca0418",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/class_probability_0.png",
+      "bytes": 1795,
+      "sha256": "9efb41633c35a67b4347f747c4a088363e9ac8a7d9f98fe8bedc8b950a21d154",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/error_map.png",
+      "bytes": 1021,
+      "sha256": "dec900535baa54201005d5a7da55dc8d87465cbdcd7ce0949e174caf43c9d3d4",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/example.json",
+      "bytes": 514,
+      "sha256": "619beb6ec477baf18f2d986cbffa55dfd5997b3ee9de7c55aed1dcba58cb42df",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/foreground_probability_sum.png",
+      "bytes": 1083,
+      "sha256": "5c0739f6a9cb1b1d4a4d2510338e7ae132ff0230c513ccf76f93901086adbfe5",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/gt_color.png",
+      "bytes": 1271,
+      "sha256": "25ec54ff14973eb687e1fbad96101d73f250d9d2f309e119f65fa7d4b92d15f0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/gt_mask.png",
+      "bytes": 492,
+      "sha256": "fed210ab1c9f0f94f28500c0102075df8601140b93b0eddcff6056c6ccc7383f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/input.png",
+      "bytes": 216793,
+      "sha256": "70c5f2e8ab69cfd814a78ffa3e7ee60beee4b86a2a575bb97ee1c85277824ac7",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/overlay.png",
+      "bytes": 216814,
+      "sha256": "11724c8b157ae9e3c85e40e918ad2108eee1aa6a76ab9077786020530a5f9245",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/predicted_color.png",
+      "bytes": 1298,
+      "sha256": "34a887fada5e38f7c26589f12d456e42633233d09238c4de0730e78500b58e26",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/predicted_mask.png",
+      "bytes": 516,
+      "sha256": "31b21e36fd069db792b7e19d5cab05e3f4754ff4105ac7d0d65c41cb15f3a99a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/probabilities.npz",
+      "bytes": 5703796,
+      "sha256": "7c8b3a4fb9ed12176253d3ad916aa6e608fca11ac939bbae4679cdcc9b1c1ff9",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/class_probability_2.png",
+      "bytes": 4574,
+      "sha256": "bcac2ee262c6f71541aefc273a5f6de558719e00e99acf3f4155e6b68c8fdc97",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/error_map.png",
+      "bytes": 1899,
+      "sha256": "5d0a2d365a07694c2335a605a7dca11763ed881a53787a93303500b9ad8ae07f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/example.json",
+      "bytes": 517,
+      "sha256": "ccefe288395f17d523d8739155f34155585eceb02fd9a38791fa0bcf6e31a86b",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/foreground_probability_sum.png",
+      "bytes": 4568,
+      "sha256": "bce95b5a6d7257559950cd842e76a7404a06a6fe6fb0141adb0e609fa4904e2c",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/gt_color.png",
+      "bytes": 2063,
+      "sha256": "cddb8aa86a57835b2549b4b7ebedcb3da80c45ab349381d535ce144d38e2dc9a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/gt_mask.png",
+      "bytes": 1232,
+      "sha256": "0404762a711b2ac367899784ba7646381e7363d78bfdde5209b6aa915cb7ec9c",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/input.png",
+      "bytes": 196524,
+      "sha256": "3bebe82d8ff4a4a600c2b0f9f598f39ef9699b3ab5e2e7ff9df6fbf683eff25a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/overlay.png",
+      "bytes": 198887,
+      "sha256": "9111f38c0c6156fdc087b2c142afe8e0f5dd884331d3c646080c6d5b95be7594",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/predicted_color.png",
+      "bytes": 2439,
+      "sha256": "ff96e106b8e8c7f73cbe2c27f6f2a8efed84de5ed29782e7b1f84f1b1c196826",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/predicted_mask.png",
+      "bytes": 1551,
+      "sha256": "30021f328da452d6d87cda483619ad9d3fe970e35a50132279bbd9c609c94d4c",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/probabilities.npz",
+      "bytes": 5747213,
+      "sha256": "87f92528c2b6fc1d18afb7a5a5cdaafefe2d8b24ad12595e8c9e0852b0852f97",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/class_probability_8.png",
+      "bytes": 2497,
+      "sha256": "07a20d59de22e1740eefbb356473896a2a9b17b644c44473bd8b4f369fe3bd2e",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/error_map.png",
+      "bytes": 1302,
+      "sha256": "2797c4388bd7699de3c1df25b5e4207af04d5243331103021d6f8bf8ef7e2938",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/example.json",
+      "bytes": 517,
+      "sha256": "501fbd4bae8ca0feaf467e5ad916f6369a5af2f593484d44a840b2ea9b49e7c2",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/foreground_probability_sum.png",
+      "bytes": 2629,
+      "sha256": "748542f5ae42d0d4126f8c4349eb1db8191f6da9a06f24fba637a09c1fd6782a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/gt_color.png",
+      "bytes": 1416,
+      "sha256": "e08aa3af52ff294484f2f873a575a6f8ce71c7f03b5e3fd73b7fbd9deeb98ed0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/gt_mask.png",
+      "bytes": 629,
+      "sha256": "267379fd985d64eb08be619824838f7b70470abeadc440fc06262089517ec3f7",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/input.png",
+      "bytes": 220368,
+      "sha256": "70ccedd37e3ab8ea6e18eb54d32c0f5a39ca77078afeb2947994e7e535ff0bac",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/overlay.png",
+      "bytes": 221810,
+      "sha256": "0f1c9cabc02810c2c5c49323f7abd2bfc805a5fa73b7fbb3b68031b64f96e43e",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/predicted_color.png",
+      "bytes": 1622,
+      "sha256": "9c230deb3a7fa03a336a9936a3039fd3775e66c64f5171864982a75d257cf156",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/predicted_mask.png",
+      "bytes": 813,
+      "sha256": "9d5ac6c51fe77df7a217885f270e30c8669004964337e429f63c56bd8eaeb05f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/probabilities.npz",
+      "bytes": 5784944,
+      "sha256": "3e7c17fbbe0a6194af73350f4bc8ab3acccdbaa03e88fe0874ff3ee58b8369fe",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/class_probability_0.png",
+      "bytes": 1716,
+      "sha256": "ab81ac940e0314a9daee1f2e20393d02615f72043097ee7bc75d39808a1229bc",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/error_map.png",
+      "bytes": 1020,
+      "sha256": "cc75e0ebf4cbbf64f858a3056e8003d1ff3869bc540bc37841f6c3c67f6e4add",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/example.json",
+      "bytes": 512,
+      "sha256": "05eb3222378aaaaeb99944a4eb71598ad72b63d36a0da42b22a082b7f54fc85b",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/foreground_probability_sum.png",
+      "bytes": 1037,
+      "sha256": "871a21b2d7f9fe26d487a4647929b9f2a8b006a38d48082d9e5963cdc03fe043",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/gt_color.png",
+      "bytes": 1271,
+      "sha256": "25ec54ff14973eb687e1fbad96101d73f250d9d2f309e119f65fa7d4b92d15f0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/gt_mask.png",
+      "bytes": 492,
+      "sha256": "fed210ab1c9f0f94f28500c0102075df8601140b93b0eddcff6056c6ccc7383f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/input.png",
+      "bytes": 221404,
+      "sha256": "7fb423c9d4b5c44ce9b5aa4686af02ebb99a9a8658d754fe3db8d37ad716d08d",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/overlay.png",
+      "bytes": 221427,
+      "sha256": "5017e00c2b8be57c73b8b8feeb37fe7a93a5c96320c96fba78929149364bca3e",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/predicted_color.png",
+      "bytes": 1299,
+      "sha256": "563db8e43e836c13ea879e5f3961e972cd99d2d76e9f55fb3abaa0000340782f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/predicted_mask.png",
+      "bytes": 510,
+      "sha256": "5ef0209923ba7c7fe18da29b1c84a69feb28ee8c1314122c5266d200644ddd8a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/probabilities.npz",
+      "bytes": 5717947,
+      "sha256": "b55631f5833fd90aea2d6d6be0f515c6a12bc1d08c8aba42f64e1f6f75f1b85e",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/class_probability_0.png",
+      "bytes": 1739,
+      "sha256": "4b4b723d6d7a8e74ba2592bed3522c9401c1fc4dccfe5b2cb542ff3ec8f985d6",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/error_map.png",
+      "bytes": 1052,
+      "sha256": "f817495cd5ab4e60edaf9b5af0894519520832e2829e31a8c69357c27b442d44",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/example.json",
+      "bytes": 514,
+      "sha256": "b24d01eb93b139810fa6ef9abb6d6b15ceee5f2017127dd35d1d80dd8b98f92f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/foreground_probability_sum.png",
+      "bytes": 1034,
+      "sha256": "2465dfc381787c25d06bd6f59c8bd0f49826ed9f9f830de341235f55e3043393",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/gt_color.png",
+      "bytes": 1271,
+      "sha256": "25ec54ff14973eb687e1fbad96101d73f250d9d2f309e119f65fa7d4b92d15f0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/gt_mask.png",
+      "bytes": 492,
+      "sha256": "fed210ab1c9f0f94f28500c0102075df8601140b93b0eddcff6056c6ccc7383f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/input.png",
+      "bytes": 207630,
+      "sha256": "2aa48ed4bbf5bb3a2aadd67232f5f4ed9955affe671fd8d19e4caec3c1c42d21",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/overlay.png",
+      "bytes": 207768,
+      "sha256": "359068278b49ac129bf0e1a8d0eb046947dfc2968b997dfed60b22b844be107b",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/predicted_color.png",
+      "bytes": 1354,
+      "sha256": "e4cb08f89ae69daaa9c8fe55ba7317beaf7066f63acf07241b251bd4be6bc803",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/predicted_mask.png",
+      "bytes": 545,
+      "sha256": "ab82b176fc9d303946d80457f482bdeeaa41d580423506209028d3ee8c29e286",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/probabilities.npz",
+      "bytes": 5679928,
+      "sha256": "74394fef1577a5133081e63914dbff3ee68738e5c08ac994cc826ec4fc2de378",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/class_probability_3.png",
+      "bytes": 1040,
+      "sha256": "42079914c90ce043eb42bd884f548648ab27bdcb2498fc756b84703f221283e5",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/error_map.png",
+      "bytes": 1170,
+      "sha256": "4577159205891f5fa2bb638b5a619434eab8bd94561128cac6cb109dcbb718d6",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/example.json",
+      "bytes": 516,
+      "sha256": "dd37f2c4af738b5499266de38bdc12e84be82aebf9ba2af5a7ac497658c1b6d3",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/foreground_probability_sum.png",
+      "bytes": 1494,
+      "sha256": "6df616e491cc994128ad7edcf3ef2d6b1e524f3447e4752ce0475d8c08999257",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/gt_color.png",
+      "bytes": 1378,
+      "sha256": "3abec35b2180bb095cc7b5209708ba36315f30513c7ffdce721728920553b973",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/gt_mask.png",
+      "bytes": 581,
+      "sha256": "2dab3f76affa92bfa07931fa86d5f207f1e01a8af1e1eb10955e464f668b4f3f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/input.png",
+      "bytes": 216917,
+      "sha256": "bdddf270eecdf4f5d791f929afcacdeeaccf47455cac888261d3ff49011803a5",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/overlay.png",
+      "bytes": 217207,
+      "sha256": "9346385e1576238b074c8da80f779ef90597b22eac0979ccfc621b83efa15bae",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/predicted_color.png",
+      "bytes": 1488,
+      "sha256": "0ce6380eeb2bd2a93678792cd59ac60433bc433a1ce4fbe886eb5a7bea65cd23",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/predicted_mask.png",
+      "bytes": 631,
+      "sha256": "c30a0499d3f317778d8673066baecf55523598fe905d19e7cb83408f8b7adff7",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/probabilities.npz",
+      "bytes": 5725732,
+      "sha256": "5eb6bcf3d0aada8454c20f065eb0f68a51c2a3867d668565028cd150ea584189",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/class_probability_1.png",
+      "bytes": 744,
+      "sha256": "db113eb0689b826966811e67e441bd1667d1574a4b2a487559a82e3b2c6643fc",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/error_map.png",
+      "bytes": 1156,
+      "sha256": "8ea31d00db0841912f63f0c02db55f881c2ae4c44e66276ccd1ca8ee1dcb5cce",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/example.json",
+      "bytes": 514,
+      "sha256": "2a0d125ebba15cd701475dfee1bb9f9f89df4e490d755e66b76ca59d595069c1",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/foreground_probability_sum.png",
+      "bytes": 1056,
+      "sha256": "0b51575ad7df7195a6d7ea17048f088b66fb31088247f26153a566799aae8689",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/gt_color.png",
+      "bytes": 1420,
+      "sha256": "a9347f0d91e9b16cf4d080e91b951915490f1488605bdba0574ada2d3fc4a4d9",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/gt_mask.png",
+      "bytes": 624,
+      "sha256": "99293989f70f9036b2c704d1981208801abbd5efd72dcf9a5067aa747f7f9748",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/input.png",
+      "bytes": 221419,
+      "sha256": "168382c02b5b68e3ed6d5f27c301dd86589fd611ee1c49b2c331cc48915a8f12",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/overlay.png",
+      "bytes": 221965,
+      "sha256": "fbacd07a1a71636608bbe3baceedbc1e6d013124318a5946a7601f47cf1c45ea",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/predicted_color.png",
+      "bytes": 1299,
+      "sha256": "563db8e43e836c13ea879e5f3961e972cd99d2d76e9f55fb3abaa0000340782f",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/predicted_mask.png",
+      "bytes": 510,
+      "sha256": "5ef0209923ba7c7fe18da29b1c84a69feb28ee8c1314122c5266d200644ddd8a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/probabilities.npz",
+      "bytes": 5719248,
+      "sha256": "9127737e81d7147baeaaab984a4ce1ba82bb08a378b9d33714e4d9d899dbf869",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/class_probability_5.png",
+      "bytes": 2441,
+      "sha256": "81a001e7e877e96ead6d5a5e4a2873f602d44e4341fe263ad63b3345d7b68435",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/error_map.png",
+      "bytes": 1514,
+      "sha256": "59d67c25dcca5a66a95ced088e8f6593356e2e470e1e11a717eafbd129f232c0",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/example.json",
+      "bytes": 518,
+      "sha256": "e74a0b213c2555b3c4dff3a30294d067c9d281a932426909bd7782223ea78609",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/foreground_probability_sum.png",
+      "bytes": 2727,
+      "sha256": "d4efc062cafba254865904cdcf6075800fa2b9b23adbb1debc82d4d474c68178",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/gt_color.png",
+      "bytes": 1587,
+      "sha256": "9f1d4926c14a31354941d3a36613e4ff91e6478fa3ae4b22bf130ce443968daa",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/gt_mask.png",
+      "bytes": 758,
+      "sha256": "4f6451770d511b1227ed97057b49c925ee5af30dd3e82e8901b7908059fb396c",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/input.png",
+      "bytes": 209264,
+      "sha256": "6c922dccb342febb0a0a030da4749bf7775f266efce3392ec81d602fc69e667b",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/overlay.png",
+      "bytes": 211227,
+      "sha256": "285ddc798f702fef1708b7b5a93e7ad85bf9ccf3b4644ca4c17f663dab69c953",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/predicted_color.png",
+      "bytes": 2207,
+      "sha256": "c6e6f5f418e4bb6b9854102137f0f94cb76b59ac4c749e10b52f6fe4d25881fa",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/predicted_mask.png",
+      "bytes": 1150,
+      "sha256": "dfa587d272c22600353f9644f804db35993487897fbe50b1446726b6e2d1681a",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/probabilities.npz",
+      "bytes": 5786519,
+      "sha256": "d36f35bb854f9a328f51d3f77cc25f2c622faef0c512e2d7cc76ba19335a6433",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/valid_pixels.png",
+      "bytes": 1224,
+      "sha256": "0a770bbdd7e37e0311138312826fc7c4cc8e4517eb11cbb87ab014781f085704",
+      "post_test_development": true
+    },
+    {
+      "path": "visualizations/representative_examples.json",
+      "bytes": 7785,
+      "sha256": "f4a6a537b534ef857e3192a8624a85d69b0f407a07279f871746670a580a3763",
+      "post_test_development": true
+    }
+  ],
+  "self_excluded": true,
+  "self_exclusion_reason": "Avoid recursive self-checksum; report hashes manifest separately",
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

@@ -1,0 +1,55 @@
+{
+  "run_version": "20261020_full_9class_mvp_restart_v2",
+  "phase": "MOCK MVP PHASE6 RESTART",
+  "frozen_sources": [
+    {
+      "path": "backend/app/ai/mock_mvp_training.py",
+      "sha256": "d563a78e561b5fd63f3c87d5657bf123c644095642289087826c7b7e0e63072b"
+    },
+    {
+      "path": "scripts/run_mock_mvp_training.py",
+      "sha256": "a73b6fd3bc0f8e77b1e3d38f24853110e2030e2432eacb29904b7f704ea4be25"
+    },
+    {
+      "path": "scripts/mock_mvp_artifacts.py",
+      "sha256": "463770397aa665bd1afbf9fe33b16ddbc7ff000b597c06b4f24e5f2ef057e37b"
+    },
+    {
+      "path": "scripts/mock_mvp_recovery.py",
+      "sha256": "b0a4a42d13254b80d00ff2a80dbc4fb18f91ab85c92250b7357762feb5ba6a28"
+    },
+    {
+      "path": "scripts/supervise_mock_phase6.py",
+      "sha256": "b09ac986c3485bd45a4e5247d0518bc6caa9574c24167333808053566df90bb1"
+    },
+    {
+      "path": "tests/test_mock_mvp_training.py",
+      "sha256": "f234f8ecfbe30d6cf53ecc543b1f06b238a77a63ead6ac68ae714551b6444ee3"
+    },
+    {
+      "path": "tests/test_mock_mvp_training_integration.py",
+      "sha256": "362a4f586a3df8798f1fd28a53304ffd76ebc427384b4179078407ed677dc187"
+    },
+    {
+      "path": "tests/test_mock_mvp_recovery.py",
+      "sha256": "fcf4060070413d06619e1dde8fb8c15929ecca523f2e1f4374afe028bc6b2f55"
+    },
+    {
+      "path": "tests/test_mock_phase6_supervisor.py",
+      "sha256": "801aea39539bf245735d3096d7ba3990a06b8783d098af2f26a725a28fe771aa"
+    }
+  ],
+  "preflight_protected_files": 1860,
+  "dedicated_tests_passed": 61,
+  "first_epoch_recovery_verified": {
+    "epoch": 1,
+    "optimizer_state_parameter_tensors": 92,
+    "cuda_rng_devices": 1,
+    "optimizer_steps": 172
+  },
+  "first_epoch_train_validation_records_exactly_equal_original_run": true,
+  "state": "RUNNING; not a completed Phase6 report",
+  "test_evaluated": false,
+  "production_eligible": false,
+  "phase7_started": false
+}

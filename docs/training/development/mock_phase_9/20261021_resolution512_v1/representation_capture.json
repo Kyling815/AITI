@@ -1,0 +1,44 @@
+{
+  "protocol": {
+    "selection": "First canonical VALIDATION sample_id for each of GT classes1 and3; at most2 images; never performance ranked",
+    "pixel_cap_per_group": 4096,
+    "pixel_selection": "All if <=4096; else evenly spaced sorted raster indices using integer linspace; no random/performance sampling",
+    "groups": "GT=valid target==class; near_BG=valid target0 with Euclidean distance to GT<=4 pixels; general_BG=valid target0 with distance>4",
+    "boundary_distance_pixels": 4,
+    "boundary_radius_at_phase6_256_equivalent": 2,
+    "feature": "Actual final decoder16-D pre-head, no transformation/refit; channel population variance ddof0",
+    "margins": "correct-class competitive margin=z_c-max(z_other8); background competitive margin=z_0-max(z_1..8); pairwise margin=z_c-z_0 also recorded",
+    "empty": "count0 and null statistics; cosine null when zero centroid norm",
+    "comparison": "Within-model descriptive separation only. Phase5H binary tiny TRAIN and Phase6 256 whole-VAL do NOT have matched saved 16-D feature groups; no fabricated delta or separability proof."
+  },
+  "samples": [
+    {
+      "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+      "class_id": 3,
+      "path": "representation/fabric_001_688c12ea21b85b5a8ae3.npz",
+      "sha256": "457694f18cc9fcd896e4d49e6ebf03a5cdf8e263adb79f4412f9f0d9b7c6aa8e",
+      "post_test_development": true,
+      "mock_only": true,
+      "production_eligible": false,
+      "registered": false,
+      "test_evaluated": false
+    },
+    {
+      "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+      "class_id": 1,
+      "path": "representation/fabric_001_9f1efc3be9dcb6eb3808.npz",
+      "sha256": "3260fe8bd6af5bbd6dbfe145d7b4ac4bdd67475697b5b567cb04668303513ef8",
+      "post_test_development": true,
+      "mock_only": true,
+      "production_eligible": false,
+      "registered": false,
+      "test_evaluated": false
+    }
+  ],
+  "best_checkpoint_sha256": "1c060ea40a5f3000a8ff1f56303f492a6865f409fdc77808182ad88f7d4dcd5b",
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "max_foreground_probability": 0.43431147933006287,
+    "derived_probability_margin_inside_gt": null,
+    "derived_probability_margin_max": -0.13137704133987427,
+    "epoch": 10,
+    "sample_id": "fabric_001_01c8405588fe8435ecc0",
+    "fabric_id": "fabric_001",
+    "source_class_id": 0,
+    "is_good": true,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 0,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": null,
+    "iou": null,
+    "recall": null,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49152,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "total": 0.005464993882924318,
+    "cross_entropy": 0.021859975531697273,
+    "foreground_dice_loss": 0.0,
+    "foreground_probability_inside_gt": null,
+    "foreground_probability_outside_gt": 0.020929113030433655,
+    "finite_logits": true
+  },
+  {
+    "tp": 0,
+    "fp": 0,
+    "fn": 85,
+    "max_foreground_probability": 0.43411797285079956,
+    "derived_probability_margin_inside_gt": -0.9492390751838684,
+    "derived_probability_margin_max": -0.13176405429840088,
+    "epoch": 10,
+    "sample_id": "fabric_001_0ca688aa0f42449a856c",
+    "fabric_id": "fabric_001",
+    "source_class_id": 1,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 85,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": 0.0,
+    "iou": 0.0,
+    "recall": 0.0,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49067,
+        0
+      ],
+      [
+        85,
+        0
+      ]
+    ],
+    "total": 0.7540881037712097,
+    "cross_entropy": 0.028043394908308983,
+    "foreground_dice_loss": 0.9961029291152954,
+    "foreground_probability_inside_gt": 0.025380482897162437,
+    "foreground_probability_outside_gt": 0.020788131281733513,
+    "finite_logits": true
+  },
+  {
+    "tp": 12,
+    "fp": 3,
+    "fn": 1012,
+    "max_foreground_probability": 0.5094990730285645,
+    "derived_probability_margin_inside_gt": -0.11484012007713318,
+    "derived_probability_margin_max": 0.018998146057128906,
+    "epoch": 10,
+    "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+    "fabric_id": "fabric_002",
+    "source_class_id": 2,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 1024,
+    "predicted_foreground_pixels": 15,
+    "predicted_foreground_fraction": 0.00030517578125,
+    "dice": 0.023099133782483156,
+    "iou": 0.011684518013631937,
+    "recall": 0.01171875,
+    "precision": 0.8,
+    "confusion_matrix": [
+      [
+        48125,
+        3
+      ],
+      [
+        1012,
+        12
+      ]
+    ],
+    "total": 0.5535798072814941,
+    "cross_entropy": 0.056266557425260544,
+    "foreground_dice_loss": 0.7193508744239807,
+    "foreground_probability_inside_gt": 0.4425799548625946,
+    "foreground_probability_outside_gt": 0.03641263395547867,
+    "finite_logits": true
+  },
+  {
+    "tp": 0,
+    "fp": 0,
+    "fn": 53,
+    "max_foreground_probability": 0.43414926528930664,
+    "derived_probability_margin_inside_gt": -0.9690609574317932,
+    "derived_probability_margin_max": -0.13170146942138672,
+    "epoch": 10,
+    "sample_id": "fabric_001_53791037d53d03429a13",
+    "fabric_id": "fabric_001",
+    "source_class_id": 3,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 53,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": 0.0,
+    "iou": 0.0,
+    "recall": 0.0,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49099,
+        0
+      ],
+      [
+        53,
+        0
+      ]
+    ],
+    "total": 0.7555146813392639,
+    "cross_entropy": 0.02657669596374035,
+    "foreground_dice_loss": 0.9984939694404602,
+    "foreground_probability_inside_gt": 0.015469565987586975,
+    "foreground_probability_outside_gt": 0.02107950486242771,
+    "finite_logits": true
+  }
+]

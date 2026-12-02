@@ -1,0 +1,8 @@
+{
+  "classification": "D. MOCK MVP TRAINING FAILURE",
+  "reason": "[WinError 5] Access is denied: 'C:\\\\Users\\\\Admin\\\\Desktop\\\\AI Fabric Detect MVP\\\\docs\\\\training\\\\development\\\\mock_phase_6\\\\20261020_full_9class_mvp_restart_v2\\\\best_checkpoint.pt.tmp' -> 'C:\\\\Users\\\\Admin\\\\Desktop\\\\AI Fabric Detect MVP\\\\docs\\\\training\\\\development\\\\mock_phase_6\\\\20261020_full_9class_mvp_restart_v2\\\\best_checkpoint.pt'",
+  "last_completed_epoch": 3,
+  "manual_restart_performed": false,
+  "test_evaluated": false,
+  "phase7_started": false
+}

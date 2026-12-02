@@ -1,0 +1,15 @@
+{
+  "version": "20261021_resolution512_v1",
+  "pid": 17192,
+  "started_utc": "2026-10-21T03:42:28.821708+00:00",
+  "automatic_retries": 0,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "test_evaluated": false,
+  "phase10_started": false,
+  "stage": "AWAITING_EVIDENCE_REVIEW",
+  "training_returncode": 0,
+  "regression_returncode": 0,
+  "finished_utc": "2026-10-21T06:26:51.983677+00:00"
+}

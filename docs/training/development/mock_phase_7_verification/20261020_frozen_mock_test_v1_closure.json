@@ -1,0 +1,80 @@
+{
+  "regression": {
+    "command": ".venv/Scripts/python.exe scripts/check_phase0_baseline.py --regression --frontend",
+    "pytest": {
+      "passed": 2563,
+      "failed": 0,
+      "warnings": 1,
+      "duration_seconds": 1141.33,
+      "warning": "FAISS loader uses deprecated NumPy private numpy.core._multiarray_umath import"
+    },
+    "frontend_build": "PASS",
+    "api_smoke": "PASS",
+    "anomaly_faiss_smoke": "PASS",
+    "existing_references_verified": 10,
+    "isolated_temporary_storage_database": true,
+    "exit_code": 0,
+    "software_evidence_only": true,
+    "log": "docs/training/development/mock_phase_7_verification/20261020_frozen_mock_test_v1_regression.log"
+  },
+  "integrity": {
+    "protected": {
+      "protected_file_count": 2047,
+      "changed": []
+    },
+    "python_sources": {
+      "python_file_count": 348,
+      "changed": []
+    },
+    "environments": {
+      "unchanged": true,
+      "changed": [],
+      "counts": {
+        ".venv": 54,
+        ".venv-gpu": 17,
+        ".venv-tensorrt": 25
+      },
+      "checked_after_full_regression": true
+    },
+    "pip_check": {
+      ".venv": "PASS",
+      ".venv-gpu": "PASS",
+      ".venv-tensorrt": "PASS"
+    },
+    "artifacts": {
+      "manifest_files": 168,
+      "total_files": 169,
+      "manifest_bytes": 33561869,
+      "errors": [],
+      "manifest_sha256": "cf5ca9700c4ffe716ffc73caf116dad3310d33de0cb6217987e03317dfcc4fa6",
+      "best_checkpoint_sha256": "d3c72c8f7219642cdb8265c33eb5bb92a652ecaeb40fa587fbd48ecc22fdbfc8"
+    },
+    "checkpoint_sha256": "d3c72c8f7219642cdb8265c33eb5bb92a652ecaeb40fa587fbd48ecc22fdbfc8",
+    "model_state_before_sha256": "af5512b5958b9f90da14017dc8d7848855f154001d8d555d8704b7504eb9bb6f",
+    "model_state_after_sha256": "af5512b5958b9f90da14017dc8d7848855f154001d8d555d8704b7504eb9bb6f",
+    "model_state_unchanged": true,
+    "canonical_test_passes": 1,
+    "canonical_test_images": 40,
+    "canonical_order_matches_consumption_ledger": true,
+    "consumption_ledger_sha256": "de18a2910a4068c563a09ce5d25c70ef396af8ed92ef111f35d6b21ddf255a80",
+    "consumption_ledger_unchanged": true,
+    "new_trained_checkpoints": 0,
+    "registry": {
+      "fabric_001": {
+        "status": "INACTIVE",
+        "active_reference": null,
+        "references": 5
+      },
+      "fabric_002": {
+        "status": "INACTIVE",
+        "active_reference": null,
+        "references": 5
+      }
+    },
+    "verified_after_full_regression": true
+  },
+  "verdict": "B. MOCK MVP RUNS PARTIALLY WELL ON HELD-OUT MOCK DATA",
+  "test_consumed": true,
+  "no_retraining_or_test_time_tuning": true,
+  "production_eligible": false
+}

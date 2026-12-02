@@ -1,0 +1,143 @@
+{
+  "phase": "MOCK MVP PHASE6",
+  "version": "20261020_full_9class_mvp_v1",
+  "purpose": "RESEARCH/MVP FEASIBILITY ONLY, NOT production/Wanek/factory/SLA evidence",
+  "phase5_diagnostic_workstream": "CLOSED",
+  "phase5i_created": false,
+  "phase5h_loss_proposal_used": false,
+  "architecture_version": "research_mock_resnet18_unet9_identity_v1",
+  "encoder": "Independent ResNet18 ImageNet1K_V1",
+  "pretrained_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "decoder_widths": [
+    128,
+    64,
+    32,
+    16,
+    16
+  ],
+  "final_activation": "Identity",
+  "only_architecture_correction": "decoder.4.layers.5 ReLU -> Identity",
+  "head": "Conv1x1 16->9 raw logits",
+  "taxonomy": [
+    "background",
+    "broken_or_loose_yarn",
+    "crease_or_pressure_line",
+    "foreign_fiber",
+    "hole_or_cut",
+    "missing_structure_or_loop",
+    "scratch_or_abrasion",
+    "stain_or_oil",
+    "texture_distortion"
+  ],
+  "seed": 42,
+  "input_size": 256,
+  "batch_size": 1,
+  "precision": "FP32",
+  "optimizer": "AdamW",
+  "encoder_lr": 3e-05,
+  "decoder_head_lr": 0.0003,
+  "weight_decay": 0.01,
+  "optimizer_defaults": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null,
+    "decoupled_weight_decay": true
+  },
+  "loss": "0.5 unweighted CrossEntropy +0.5 GT-present foreground Dice classes1..8; Good-only graph-connected0",
+  "class_weights": null,
+  "balanced_ce": false,
+  "focal": false,
+  "scheduler": null,
+  "amp": false,
+  "fp16": false,
+  "tf32": false,
+  "max_epochs": 100,
+  "early_stopping": false,
+  "manual_restarts_or_hyperparameter_search": false,
+  "bn_running_stats_frozen": true,
+  "train_preprocessing": {
+    "image_size": 256,
+    "seed": 42,
+    "train_augmentation": true,
+    "horizontal_flip_probability": 0.5,
+    "rotation_degrees": 3.0,
+    "max_scale": 1.05,
+    "brightness_delta": 0.08,
+    "contrast_delta": 0.08,
+    "noise_std": 0.01,
+    "min_foreground_retention": 0.9
+  },
+  "validation_preprocessing": {
+    "image_size": 256,
+    "seed": 42,
+    "train_augmentation": false,
+    "horizontal_flip_probability": 0.5,
+    "rotation_degrees": 3.0,
+    "max_scale": 1.05,
+    "brightness_delta": 0.08,
+    "contrast_delta": 0.08,
+    "noise_std": 0.01,
+    "min_foreground_retention": 0.9
+  },
+  "normalization": "RGBfloat32[0,1]; ImageNet mean/std exactly once inside model",
+  "manifest_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+  "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+  "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+  "counts": {
+    "train": 172,
+    "validation": 38,
+    "test_not_loaded_or_evaluated": 40
+  },
+  "sampler": "TRAIN generator seed42+epoch AFTER set_epoch; same approved per-image deterministic augmentation; validation sorted/no augmentation",
+  "validation_baseline_epoch0": true,
+  "eligible_checkpoint_epochs": "1..100 only;0 is diagnostic before training",
+  "checkpoint_selection": "Strict lexicographic VALIDATION macro foreground Dice, macro foreground F1, lower total loss. Exact ties retain first encountered epoch. Eligible epochs1..100; epoch0 is monitoring only. NO TEST/visual/final-epoch preference.",
+  "dice_f1_tie_break_caveat": "Multiclass per-class F1=Dice here, so the F1 tie-break is mathematically redundant, not independent evidence.",
+  "visual_selection": "For each GT-supported foreground class: first canonical VALIDATION sample by sample_id. First3 canonical Good. Additionally first3 exact-pixel-mismatch VALIDATION samples by sample_id (no worst/best ranking). Deduplicate; NEVER checkpoint selection.",
+  "classification_labels": [
+    "A. STRONG MOCK MVP LEARNING EVIDENCE",
+    "B. PARTIAL MOCK MVP LEARNING EVIDENCE",
+    "C. WEAK MOCK MVP LEARNING EVIDENCE",
+    "D. MOCK MVP TRAINING FAILURE"
+  ],
+  "classification_policy": "Qualitative research classification justified from COMPLETE validation curves/classes/collapse/Good behavior; no fixed production thresholds or statistical-significance claim from one run.",
+  "source_adapter": "Frozen SHA metadata-only adapter; no full Phase0 pixel re-audit/resplit, no TEST dataset/canonical TEST pixel load in Phase6 pipeline.",
+  "initialization_control": {
+    "all_initial_state_tensors_bitwise_equal_approved9class": true,
+    "only_module_difference": [
+      [
+        "decoder.4.layers.5",
+        "ReLU",
+        "Identity"
+      ]
+    ],
+    "parameter_count": 12461017,
+    "independent_baseline_and_anomaly_storage": true,
+    "head_initialization_unchanged": true
+  },
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "wanek_validated": false,
+  "test_evaluated": false,
+  "phase7_started": false,
+  "source_sha256": {
+    "backend/app/ai/mock_mvp_training.py": "d563a78e561b5fd63f3c87d5657bf123c644095642289087826c7b7e0e63072b",
+    "scripts/run_mock_mvp_training.py": "07655c55751d658f2fff593bb5b2ff16ec2051793ff6c235c3c3e3fb3fc061fd",
+    "scripts/mock_mvp_artifacts.py": "463770397aa665bd1afbf9fe33b16ddbc7ff000b597c06b4f24e5f2ef057e37b"
+  },
+  "closed_phase5h_anchor": {
+    "path": "docs/training/mock_phase_5h_foreign_failure_diagnostics.json",
+    "sha256": "69d1d4c6796cee52a573fe0dd47b08d33f114e1eb1d0b96aab08c13e104527af"
+  }
+}

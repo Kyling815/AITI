@@ -1,0 +1,287 @@
+{
+  "phase": 2,
+  "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+  "disclaimer": "NOT PRODUCTION EVIDENCE",
+  "status": "LOADER_SOFTWARE_CHECK_ONLY",
+  "preprocessing_version": "mock_aspect_letterbox_paired_mild_v1",
+  "normalization": "rgb_float_0_1_imagenet_mean_std_in_model_v1",
+  "config": {
+    "image_size": 256,
+    "seed": 42,
+    "train_augmentation": true,
+    "horizontal_flip_probability": 0.5,
+    "rotation_degrees": 3,
+    "max_scale": 1.05,
+    "brightness_delta": 0.08,
+    "contrast_delta": 0.08,
+    "noise_std": 0.01,
+    "min_foreground_retention": 0.9
+  },
+  "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+  "partitions": {
+    "train": {
+      "images": 172,
+      "good": 95,
+      "defect": 77,
+      "class_counts": {
+        "background": 95,
+        "missing_structure_or_loop": 7,
+        "broken_or_loose_yarn": 12,
+        "scratch_or_abrasion": 12,
+        "hole_or_cut": 10,
+        "stain_or_oil": 12,
+        "foreign_fiber": 8,
+        "texture_distortion": 8,
+        "crease_or_pressure_line": 8
+      },
+      "fabrics": {
+        "fabric_002": 89,
+        "fabric_001": 83
+      },
+      "observed_mask_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry_fallbacks_epoch_0": 0,
+      "valid_pixels_after_transform": 8674936,
+      "augmentation_enabled": true
+    },
+    "validation": {
+      "images": 38,
+      "good": 15,
+      "defect": 23,
+      "class_counts": {
+        "scratch_or_abrasion": 2,
+        "stain_or_oil": 4,
+        "hole_or_cut": 4,
+        "background": 15,
+        "crease_or_pressure_line": 2,
+        "texture_distortion": 2,
+        "foreign_fiber": 2,
+        "broken_or_loose_yarn": 4,
+        "missing_structure_or_loop": 3
+      },
+      "fabrics": {
+        "fabric_001": 18,
+        "fabric_002": 20
+      },
+      "observed_mask_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry_fallbacks_epoch_0": 0,
+      "valid_pixels_after_transform": 1867776,
+      "augmentation_enabled": false
+    },
+    "test": {
+      "images": 40,
+      "good": 20,
+      "defect": 20,
+      "class_counts": {
+        "missing_structure_or_loop": 2,
+        "background": 20,
+        "texture_distortion": 2,
+        "hole_or_cut": 4,
+        "foreign_fiber": 2,
+        "scratch_or_abrasion": 4,
+        "broken_or_loose_yarn": 2,
+        "stain_or_oil": 2,
+        "crease_or_pressure_line": 2
+      },
+      "fabrics": {
+        "fabric_001": 20,
+        "fabric_002": 20
+      },
+      "observed_mask_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry_fallbacks_epoch_0": 0,
+      "valid_pixels_after_transform": 1966080,
+      "augmentation_enabled": false
+    }
+  },
+  "masks_written": false,
+  "training_started": false,
+  "production_approved": false,
+  "next_phase_started": false,
+  "model_metrics": {
+    "recall": null,
+    "precision": null,
+    "f1": null,
+    "iou": null,
+    "dice": null
+  },
+  "report_date": "2026-10-18",
+  "timezone": "Asia/Bangkok",
+  "review_status": "WAITING_FOR_USER_REVIEW",
+  "scope": "Data/Mock_Data ONLY",
+  "mock_data": true,
+  "synthetic_development": true,
+  "preprocessing_only": true,
+  "model_instantiated_for_workstream": false,
+  "candidate_created": false,
+  "registry_modified": false,
+  "registry_fabric_statuses": {
+    "fabric_001": "INACTIVE",
+    "fabric_002": "INACTIVE"
+  },
+  "active_references": {
+    "fabric_001": null,
+    "fabric_002": null
+  },
+  "fp16_status": "REJECTED_NO_FALLBACK",
+  "release_status": "BLOCKED BY DATA / TRAINED CANDIDATE",
+  "files_created": [
+    "backend/app/core/mock_segmentation_data.py",
+    "backend/app/ai/mock_segmentation_dataset.py",
+    "scripts/check_mock_dataloader.py",
+    "tests/test_mock_segmentation_dataset.py",
+    "tests/test_mock_segmentation_dataset_integration.py",
+    "docs/training/mock_phase_2_dataloader_report.md",
+    "docs/training/mock_phase_2_dataloader_report.json"
+  ],
+  "files_modified": [],
+  "inventory": {
+    "physical_files": 565,
+    "source_files": 563,
+    "generated_metadata_files": 2,
+    "canonical_images": 250,
+    "canonical_good": 130,
+    "canonical_defects": 120,
+    "canonical_masks": 120,
+    "canonical_source_groups": 62,
+    "connected_components": 8
+  },
+  "manifest_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+  "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+  "input_output_contract": {
+    "image": "float32 RGB [B,3,H,W], finite [0,1]",
+    "mask": "int64 [B,H,W], IDs 0..8",
+    "valid_pixels": "bool [B,H,W], exclude synthetic padding/fill from future loss/metrics",
+    "normalization": "divide by 255 here; ImageNet mean/std in existing model only, no double normalization",
+    "mask_mapping": "binary 0/255 -> 0/canonical class_id, background-only Good RAM mask",
+    "size_256": {
+      "resized_hw": [
+        192,
+        256
+      ],
+      "padding_ltrb": [
+        0,
+        32,
+        0,
+        32
+      ]
+    },
+    "size_512": {
+      "resized_hw": [
+        384,
+        512
+      ],
+      "padding_ltrb": [
+        0,
+        64,
+        0,
+        64
+      ]
+    }
+  },
+  "tests": {
+    "unit": {
+      "passed": 49,
+      "failed": 0,
+      "seconds": 2.36
+    },
+    "integration": {
+      "passed": 17,
+      "failed": 0,
+      "seconds": 111.54
+    },
+    "repository_cli": {
+      "status": "PASS",
+      "samples": 250,
+      "size": 256,
+      "batch_size": 1,
+      "training_started": false
+    },
+    "optional_512": "Analytical geometry tests and one repository validation + one test sample; no full 250-image/model run",
+    "worker_spawn": "PASS: Windows workers=1 identical to workers=0 at epoch 2",
+    "code_frozen_before_final_tests": true,
+    "full_regression": {
+      "passed": 2081,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 513.92,
+      "frontend": {
+        "modules": 22,
+        "vite_build_ms": 403,
+        "status": "PASS"
+      },
+      "command": ".\\.venv\\Scripts\\python.exe scripts/check_phase0_baseline.py --regression --frontend",
+      "exit_code": 0,
+      "warning": "FAISS loader uses deprecated numpy.core._multiarray_umath"
+    },
+    "api_faiss_existing_runtime_smoke": "PASS_TEMP_DB_STORAGE_FIXTURES"
+  },
+  "assumptions": [
+    "Approved split v1 is immutable; no new split is created or tuned.",
+    "Only mock explicitly labeled Good can create an in-memory background mask; no file is written.",
+    "All mapped labels come from audited canonical manifest/binary mask, never filenames alone or generated defect labels.",
+    "Legacy lot role names are not acquisition IDs; roll/lot/camera remain null.",
+    "Mild augmentation bounds and 90% area-retention guard are initial transform safeguards, not optimal values or customer/model acceptance thresholds.",
+    "Existing model applies ImageNet normalization internally; later model phase must verify the contract."
+  ],
+  "limitations": [
+    "256 resolution may remove fine morphology even when a foreground class remains.",
+    "Transform guard preserves class presence/most class area, not every defect instance.",
+    "Dataset is synthetic/derived, small, and capture provenance is incomplete.",
+    "Validation and test each have only one known connected component.",
+    "No CNN training/inference/evaluation for this workstream, no GPU VRAM evidence.",
+    "No loader/valid-region integration with trainer or metrics yet.",
+    "Worker=2 supported but not separately exercised; optional 512 only partly repository-smoked."
+  ],
+  "metrics_scope": {
+    "MOCK_SYNTHETIC": "Inventory, loader data contract and epoch-0 geometry fallback count only",
+    "REAL": "NOT EVALUATED",
+    "NOT_MEASURED": [
+      "trained_model_quality",
+      "pixel_class_weight_optimization",
+      "latency",
+      "throughput",
+      "vram",
+      "production_acceptance"
+    ]
+  },
+  "integrity_verification": {
+    "baseline_files": 1000,
+    "final_files": 1000,
+    "mock_files": 565,
+    "real_wanek_files": 78,
+    "storage_files": 357,
+    "missing": [],
+    "modified": [],
+    "added": [],
+    "pass": true
+  }
+}

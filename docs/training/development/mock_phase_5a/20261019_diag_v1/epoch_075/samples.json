@@ -1,0 +1,1414 @@
+[
+  {
+    "class_id": 0,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 0,
+    "predicted_foreground_pixels": 0,
+    "predicted_class_histogram": [
+      49152,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "total_loss": 0.10175862163305283,
+    "ce_loss": 0.20351724326610565,
+    "foreground_dice_loss": -0.0,
+    "weighted_ce_contribution": 0.10175862163305283,
+    "weighted_dice_contribution": -0.0,
+    "mean_probability_inside_gt": {
+      "per_class": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "correct_class": null,
+      "background": null,
+      "strongest_wrong_foreground_class_id": 3,
+      "strongest_wrong_foreground_class": null,
+      "strongest_wrong_any_class_id": 3,
+      "strongest_wrong_any_class": null
+    },
+    "mean_probability_outside_gt": {
+      "per_class": [
+        0.8160638809204102,
+        0.010651635006070137,
+        0.015671348199248314,
+        0.041479628533124924,
+        0.027348538860678673,
+        0.018798289820551872,
+        0.039924055337905884,
+        0.008745541796088219,
+        0.02131706103682518
+      ],
+      "background": 0.8160638809204102,
+      "gt_class": null
+    },
+    "logits_by_class_valid_only": {
+      "0": {
+        "mean": 2.391784906387329,
+        "std_population": 0.08038515597581863,
+        "min": 1.3050810098648071,
+        "max": 2.909311294555664
+      },
+      "1": {
+        "mean": -1.9542239904403687,
+        "std_population": 0.06456752121448517,
+        "min": -2.568641185760498,
+        "max": -1.1803946495056152
+      },
+      "2": {
+        "mean": -1.567313551902771,
+        "std_population": 0.05993746221065521,
+        "min": -2.1238205432891846,
+        "max": -0.5941524505615234
+      },
+      "3": {
+        "mean": -0.5900102257728577,
+        "std_population": 0.04692266508936882,
+        "min": -1.2997596263885498,
+        "max": -0.2666417956352234
+      },
+      "4": {
+        "mean": -1.0082104206085205,
+        "std_population": 0.04124152660369873,
+        "min": -1.1960759162902832,
+        "max": -0.4731559753417969
+      },
+      "5": {
+        "mean": -1.383591651916504,
+        "std_population": 0.04660170152783394,
+        "min": -1.685644507408142,
+        "max": -0.6354115605354309
+      },
+      "6": {
+        "mean": -0.6281719207763672,
+        "std_population": 0.04084627702832222,
+        "min": -1.1947625875473022,
+        "max": -0.2793031334877014
+      },
+      "7": {
+        "mean": -2.15299654006958,
+        "std_population": 0.07401398569345474,
+        "min": -2.7946903705596924,
+        "max": -1.0890984535217285
+      },
+      "8": {
+        "mean": -1.2588841915130615,
+        "std_population": 0.052139218896627426,
+        "min": -1.711236596107483,
+        "max": -0.6339670419692993
+      }
+    },
+    "soft_dice_components": {
+      "1": {
+        "numerator": 0.0,
+        "denominator": 523.549072265625,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 523.549072265625,
+        "active_in_approved_dice_loss": false
+      },
+      "2": {
+        "numerator": 0.0,
+        "denominator": 770.278076171875,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 770.278076171875,
+        "active_in_approved_dice_loss": false
+      },
+      "3": {
+        "numerator": 0.0,
+        "denominator": 2038.806640625,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 2038.806640625,
+        "active_in_approved_dice_loss": false
+      }
+    },
+    "hard_foreground_dice": null,
+    "hard_foreground_iou": null,
+    "hard_gt_class": null,
+    "per_class_hard": {
+      "background": {
+        "iou": 1.0,
+        "dice": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "target_pixels": 49152,
+        "predicted_pixels": 49152,
+        "f1": 1.0
+      },
+      "broken_or_loose_yarn": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "crease_or_pressure_line": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "foreign_fiber": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "hole_or_cut": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "missing_structure_or_loop": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "scratch_or_abrasion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "stain_or_oil": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "texture_distortion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      }
+    },
+    "confusion_matrix": [
+      [
+        49152,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_1_2_3": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "good_region_policy": "Good has no GT defect region; inside means null, outside covers all valid pixels",
+    "wrong_class_map_policy": "strongest wrong FOREGROUND class by mean in GT region; Good uses all valid pixels; background separately reported",
+    "epoch": 75,
+    "sample_id": "fabric_001_01c8405588fe8435ecc0",
+    "fabric_id": "fabric_001"
+  },
+  {
+    "class_id": 1,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 85,
+    "predicted_foreground_pixels": 123,
+    "predicted_class_histogram": [
+      49029,
+      0,
+      123,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "total_loss": 0.5914146900177002,
+    "ce_loss": 0.21108853816986084,
+    "foreground_dice_loss": 0.9717409014701843,
+    "weighted_ce_contribution": 0.10554426908493042,
+    "weighted_dice_contribution": 0.48587045073509216,
+    "mean_probability_inside_gt": {
+      "per_class": [
+        0.14104871451854706,
+        0.10445022583007812,
+        0.13926802575588226,
+        0.10353086143732071,
+        0.09998833388090134,
+        0.08648916333913803,
+        0.09892899543046951,
+        0.12837731838226318,
+        0.09791839122772217
+      ],
+      "correct_class": 0.10445022583007812,
+      "background": 0.14104871451854706,
+      "strongest_wrong_foreground_class_id": 2,
+      "strongest_wrong_foreground_class": 0.13926802575588226,
+      "strongest_wrong_any_class_id": 0,
+      "strongest_wrong_any_class": 0.14104871451854706
+    },
+    "mean_probability_outside_gt": {
+      "per_class": [
+        0.8150507211685181,
+        0.010892648249864578,
+        0.016015322878956795,
+        0.04146769642829895,
+        0.027315853163599968,
+        0.01895327679812908,
+        0.03977476805448532,
+        0.009047572501003742,
+        0.021482151001691818
+      ],
+      "background": 0.8150507211685181,
+      "gt_class": 0.010892648249864578
+    },
+    "logits_by_class_valid_only": {
+      "0": {
+        "mean": 2.3863351345062256,
+        "std_population": 0.18603691458702087,
+        "min": -0.05393186956644058,
+        "max": 2.8905723094940186
+      },
+      "1": {
+        "mean": -1.9499626159667969,
+        "std_population": 0.14275234937667847,
+        "min": -2.518552303314209,
+        "max": -0.09673938900232315
+      },
+      "2": {
+        "mean": -1.5622614622116089,
+        "std_population": 0.13566167652606964,
+        "min": -2.0703089237213135,
+        "max": 0.18210290372371674
+      },
+      "3": {
+        "mean": -0.5905666351318359,
+        "std_population": 0.056681592017412186,
+        "min": -1.2687699794769287,
+        "max": -0.05752084404230118
+      },
+      "4": {
+        "mean": -1.011749029159546,
+        "std_population": 0.06928639113903046,
+        "min": -1.213647723197937,
+        "max": -0.16289857029914856
+      },
+      "5": {
+        "mean": -1.380995512008667,
+        "std_population": 0.08871650695800781,
+        "min": -1.716957688331604,
+        "max": -0.2411513775587082
+      },
+      "6": {
+        "mean": -0.6318793892860413,
+        "std_population": 0.04967362806200981,
+        "min": -1.1830601692199707,
+        "max": -0.1857810914516449
+      },
+      "7": {
+        "mean": -2.1491940021514893,
+        "std_population": 0.17212794721126556,
+        "min": -2.735884428024292,
+        "max": 0.12705859541893005
+      },
+      "8": {
+        "mean": -1.2562792301177979,
+        "std_population": 0.09026003628969193,
+        "min": -1.7339224815368652,
+        "max": -0.19179393351078033
+      }
+    },
+    "soft_dice_components": {
+      "1": {
+        "numerator": 17.75653839111328,
+        "denominator": 628.347900390625,
+        "soft_dice": 0.028259087648855954,
+        "gt_pixels": 85,
+        "predicted_probability_mass": 543.347900390625,
+        "active_in_approved_dice_loss": true
+      },
+      "2": {
+        "numerator": 0.0,
+        "denominator": 797.66162109375,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 797.66162109375,
+        "active_in_approved_dice_loss": false
+      },
+      "3": {
+        "numerator": 0.0,
+        "denominator": 2043.49560546875,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 2043.49560546875,
+        "active_in_approved_dice_loss": false
+      }
+    },
+    "hard_foreground_dice": 0.0,
+    "hard_foreground_iou": 0.0,
+    "hard_gt_class": {
+      "iou": 0.0,
+      "dice": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "target_pixels": 85,
+      "predicted_pixels": 0,
+      "f1": 0.0
+    },
+    "per_class_hard": {
+      "background": {
+        "iou": 0.9984924111235611,
+        "dice": 0.9992456369270918,
+        "precision": 0.9996328703420425,
+        "recall": 0.9988587034055475,
+        "target_pixels": 49067,
+        "predicted_pixels": 49029,
+        "f1": 0.9992456369270918
+      },
+      "broken_or_loose_yarn": {
+        "iou": 0.0,
+        "dice": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "target_pixels": 85,
+        "predicted_pixels": 0,
+        "f1": 0.0
+      },
+      "crease_or_pressure_line": {
+        "iou": 0.0,
+        "dice": 0.0,
+        "precision": 0.0,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 123,
+        "f1": 0.0
+      },
+      "foreign_fiber": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "hole_or_cut": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "missing_structure_or_loop": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "scratch_or_abrasion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "stain_or_oil": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "texture_distortion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      }
+    },
+    "confusion_matrix": [
+      [
+        49011,
+        0,
+        56,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        18,
+        0,
+        67,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_1_2_3": [
+      [
+        0,
+        67,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "good_region_policy": "Good has no GT defect region; inside means null, outside covers all valid pixels",
+    "wrong_class_map_policy": "strongest wrong FOREGROUND class by mean in GT region; Good uses all valid pixels; background separately reported",
+    "epoch": 75,
+    "sample_id": "fabric_001_0ca688aa0f42449a856c",
+    "fabric_id": "fabric_001"
+  },
+  {
+    "class_id": 2,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 1024,
+    "predicted_foreground_pixels": 774,
+    "predicted_class_histogram": [
+      48378,
+      0,
+      774,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "total_loss": 0.5388171076774597,
+    "ce_loss": 0.23721911013126373,
+    "foreground_dice_loss": 0.8404151201248169,
+    "weighted_ce_contribution": 0.11860955506563187,
+    "weighted_dice_contribution": 0.42020756006240845,
+    "mean_probability_inside_gt": {
+      "per_class": [
+        0.1280738115310669,
+        0.10395874828100204,
+        0.14665165543556213,
+        0.09855038672685623,
+        0.1018778383731842,
+        0.09259754419326782,
+        0.09611749649047852,
+        0.13061723113059998,
+        0.10155527293682098
+      ],
+      "correct_class": 0.14665165543556213,
+      "background": 0.1280738115310669,
+      "strongest_wrong_foreground_class_id": 7,
+      "strongest_wrong_foreground_class": 0.13061723113059998,
+      "strongest_wrong_any_class_id": 7,
+      "strongest_wrong_any_class": 0.13061723113059998
+    },
+    "mean_probability_outside_gt": {
+      "per_class": [
+        0.8193840980529785,
+        0.010271579027175903,
+        0.014707711525261402,
+        0.04078041389584541,
+        0.027892829850316048,
+        0.01796894520521164,
+        0.03981750085949898,
+        0.0085269995033741,
+        0.020649820566177368
+      ],
+      "background": 0.8193840980529785,
+      "gt_class": 0.014707711525261402
+    },
+    "logits_by_class_valid_only": {
+      "0": {
+        "mean": 2.372326374053955,
+        "std_population": 0.37902435660362244,
+        "min": -0.05393186956644058,
+        "max": 3.014117479324341
+      },
+      "1": {
+        "mean": -1.9533189535140991,
+        "std_population": 0.2895932197570801,
+        "min": -2.6148390769958496,
+        "max": -0.10212767124176025
+      },
+      "2": {
+        "mean": -1.5855106115341187,
+        "std_population": 0.27893736958503723,
+        "min": -2.183311700820923,
+        "max": 0.18193481862545013
+      },
+      "3": {
+        "mean": -0.5809130072593689,
+        "std_population": 0.0927337110042572,
+        "min": -1.3006525039672852,
+        "max": 0.03247383236885071
+      },
+      "4": {
+        "mean": -0.9515124559402466,
+        "std_population": 0.12385963648557663,
+        "min": -1.2069324254989624,
+        "max": -0.11490568518638611
+      },
+      "5": {
+        "mean": -1.3859965801239014,
+        "std_population": 0.17390063405036926,
+        "min": -1.7294715642929077,
+        "max": -0.20419256389141083
+      },
+      "6": {
+        "mean": -0.60133957862854,
+        "std_population": 0.07453683018684387,
+        "min": -1.1865044832229614,
+        "max": -0.1425330638885498
+      },
+      "7": {
+        "mean": -2.142235517501831,
+        "std_population": 0.35437431931495667,
+        "min": -2.854365587234497,
+        "max": 0.12705859541893005
+      },
+      "8": {
+        "mean": -1.2494231462478638,
+        "std_population": 0.16866819560527802,
+        "min": -1.8005121946334839,
+        "max": -0.19137632846832275
+      }
+    },
+    "soft_dice_components": {
+      "1": {
+        "numerator": 0.0,
+        "denominator": 600.8043823242188,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 600.8043823242188,
+        "active_in_approved_dice_loss": false
+      },
+      "2": {
+        "numerator": 300.34259033203125,
+        "denominator": 1882.0240478515625,
+        "soft_dice": 0.1595848845156306,
+        "gt_pixels": 1024,
+        "predicted_probability_mass": 858.0240478515625,
+        "active_in_approved_dice_loss": true
+      },
+      "3": {
+        "numerator": 0.0,
+        "denominator": 2063.59521484375,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 2063.59521484375,
+        "active_in_approved_dice_loss": false
+      }
+    },
+    "hard_foreground_dice": 0.8609566184649611,
+    "hard_foreground_iou": 0.755859375,
+    "hard_gt_class": {
+      "iou": 0.755859375,
+      "dice": 0.8609566184649611,
+      "precision": 1.0,
+      "recall": 0.755859375,
+      "target_pixels": 1024,
+      "predicted_pixels": 774,
+      "f1": 0.8609566184649611
+    },
+    "per_class_hard": {
+      "background": {
+        "iou": 0.994832361817355,
+        "dice": 0.9974094874930056,
+        "precision": 0.994832361817355,
+        "recall": 1.0,
+        "target_pixels": 48128,
+        "predicted_pixels": 48378,
+        "f1": 0.9974094874930056
+      },
+      "broken_or_loose_yarn": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "crease_or_pressure_line": {
+        "iou": 0.755859375,
+        "dice": 0.8609566184649611,
+        "precision": 1.0,
+        "recall": 0.755859375,
+        "target_pixels": 1024,
+        "predicted_pixels": 774,
+        "f1": 0.8609566184649611
+      },
+      "foreign_fiber": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "hole_or_cut": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "missing_structure_or_loop": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "scratch_or_abrasion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "stain_or_oil": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "texture_distortion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      }
+    },
+    "confusion_matrix": [
+      [
+        48128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        250,
+        0,
+        774,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_1_2_3": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        774,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "good_region_policy": "Good has no GT defect region; inside means null, outside covers all valid pixels",
+    "wrong_class_map_policy": "strongest wrong FOREGROUND class by mean in GT region; Good uses all valid pixels; background separately reported",
+    "epoch": 75,
+    "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+    "fabric_id": "fabric_002"
+  },
+  {
+    "class_id": 3,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 53,
+    "predicted_foreground_pixels": 0,
+    "predicted_class_histogram": [
+      49152,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "total_loss": 0.6021785736083984,
+    "ce_loss": 0.20671075582504272,
+    "foreground_dice_loss": 0.9976463317871094,
+    "weighted_ce_contribution": 0.10335537791252136,
+    "weighted_dice_contribution": 0.4988231658935547,
+    "mean_probability_inside_gt": {
+      "per_class": [
+        0.7900767922401428,
+        0.012849919497966766,
+        0.0186760313808918,
+        0.04648134857416153,
+        0.03086942806839943,
+        0.021532928571105003,
+        0.04440261423587799,
+        0.010664978064596653,
+        0.024445965886116028
+      ],
+      "correct_class": 0.04648134857416153,
+      "background": 0.7900767922401428,
+      "strongest_wrong_foreground_class_id": 6,
+      "strongest_wrong_foreground_class": 0.04440261423587799,
+      "strongest_wrong_any_class_id": 0,
+      "strongest_wrong_any_class": 0.7900767922401428
+    },
+    "mean_probability_outside_gt": {
+      "per_class": [
+        0.8159912824630737,
+        0.010613508522510529,
+        0.01559293270111084,
+        0.041505225002765656,
+        0.02749505452811718,
+        0.018734807148575783,
+        0.04009049013257027,
+        0.0087300855666399,
+        0.021246664226055145
+      ],
+      "background": 0.8159912824630737,
+      "gt_class": 0.041505225002765656
+    },
+    "logits_by_class_valid_only": {
+      "0": {
+        "mean": 2.393404006958008,
+        "std_population": 0.08171144127845764,
+        "min": 1.1278679370880127,
+        "max": 2.8467819690704346
+      },
+      "1": {
+        "mean": -1.9559587240219116,
+        "std_population": 0.0645369440317154,
+        "min": -2.510599136352539,
+        "max": -1.0835137367248535
+      },
+      "2": {
+        "mean": -1.5707828998565674,
+        "std_population": 0.061523713171482086,
+        "min": -2.04084849357605,
+        "max": -0.5042048096656799
+      },
+      "3": {
+        "mean": -0.5873942375183105,
+        "std_population": 0.04587642848491669,
+        "min": -1.2567648887634277,
+        "max": -0.2540501356124878
+      },
+      "4": {
+        "mean": -1.0011591911315918,
+        "std_population": 0.04162975773215294,
+        "min": -1.1771105527877808,
+        "max": -0.41439899802207947
+      },
+      "5": {
+        "mean": -1.385493278503418,
+        "std_population": 0.04875702038407326,
+        "min": -1.637137770652771,
+        "max": -0.586166501045227
+      },
+      "6": {
+        "mean": -0.6221351027488708,
+        "std_population": 0.0400407612323761,
+        "min": -1.1754977703094482,
+        "max": -0.2561159133911133
+      },
+      "7": {
+        "mean": -2.1530203819274902,
+        "std_population": 0.07451006770133972,
+        "min": -2.707836627960205,
+        "max": -0.9581582546234131
+      },
+      "8": {
+        "mean": -1.2605609893798828,
+        "std_population": 0.05306313931941986,
+        "min": -1.7227578163146973,
+        "max": -0.49648070335388184
+      }
+    },
+    "soft_dice_components": {
+      "1": {
+        "numerator": 0.0,
+        "denominator": 521.793701171875,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 521.793701171875,
+        "active_in_approved_dice_loss": false
+      },
+      "2": {
+        "numerator": 0.0,
+        "denominator": 766.5872802734375,
+        "soft_dice": 0.0,
+        "gt_pixels": 0,
+        "predicted_probability_mass": 766.5872802734375,
+        "active_in_approved_dice_loss": false
+      },
+      "3": {
+        "numerator": 4.927022933959961,
+        "denominator": 2093.3284912109375,
+        "soft_dice": 0.002353678820427177,
+        "gt_pixels": 53,
+        "predicted_probability_mass": 2040.3284912109375,
+        "active_in_approved_dice_loss": true
+      }
+    },
+    "hard_foreground_dice": 0.0,
+    "hard_foreground_iou": 0.0,
+    "hard_gt_class": {
+      "iou": 0.0,
+      "dice": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "target_pixels": 53,
+      "predicted_pixels": 0,
+      "f1": 0.0
+    },
+    "per_class_hard": {
+      "background": {
+        "iou": 0.9989217122395834,
+        "dice": 0.9994605652868673,
+        "precision": 0.9989217122395834,
+        "recall": 1.0,
+        "target_pixels": 49099,
+        "predicted_pixels": 49152,
+        "f1": 0.9994605652868673
+      },
+      "broken_or_loose_yarn": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "crease_or_pressure_line": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "foreign_fiber": {
+        "iou": 0.0,
+        "dice": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "target_pixels": 53,
+        "predicted_pixels": 0,
+        "f1": 0.0
+      },
+      "hole_or_cut": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "missing_structure_or_loop": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "scratch_or_abrasion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "stain_or_oil": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      },
+      "texture_distortion": {
+        "iou": null,
+        "dice": null,
+        "precision": null,
+        "recall": null,
+        "target_pixels": 0,
+        "predicted_pixels": 0,
+        "f1": null
+      }
+    },
+    "confusion_matrix": [
+      [
+        49099,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "confusion_1_2_3": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "good_region_policy": "Good has no GT defect region; inside means null, outside covers all valid pixels",
+    "wrong_class_map_policy": "strongest wrong FOREGROUND class by mean in GT region; Good uses all valid pixels; background separately reported",
+    "epoch": 75,
+    "sample_id": "fabric_001_53791037d53d03429a13",
+    "fabric_id": "fabric_001"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "stage": "WAITING_FOR_USER_REVIEW",
+  "utc": "2026-10-21T16:15:48.787414+00:00",
+  "phase12_started": false,
+  "classification": "B. PROPOSED MODEL SHOWS PARTIAL ADVANTAGE WITH TRADE-OFFS",
+  "software_verification_scope": "TEST-FREE SCOPED SOFTWARE VERIFICATION, NOT FULL HISTORICAL REGRESSION",
+  "full_historical_regression_run": false,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

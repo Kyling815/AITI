@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "synthetic_temp_files_only": true,
+  "canonical_test_payloads_opened": 0,
+  "results": [
+    {
+      "environment": ".venv",
+      "passed": true,
+      "checks": [
+        "builtin_open",
+        "path_read_bytes",
+        "numpy_fromfile",
+        "opencv_imread"
+      ]
+    },
+    {
+      "environment": ".venv-gpu",
+      "passed": true,
+      "checks": [
+        "builtin_open",
+        "path_read_bytes",
+        "numpy_fromfile"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "epochs_verified": 101,
+  "all_epoch_summaries": true,
+  "sampler_order": true,
+  "epoch0": true,
+  "six_snapshots": true,
+  "final_confusion_and_per_image": true,
+  "raw_logits_and_statistics": true,
+  "all_compared_values_bitwise_equal": true,
+  "atol": 1e-06,
+  "rtol": 1e-05,
+  "raw_logits_atol": 1e-06,
+  "raw_logits_rtol": 1e-05,
+  "raw_arrays_verified": 24,
+  "epoch86_history_verified": true
+}

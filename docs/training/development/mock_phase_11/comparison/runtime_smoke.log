@@ -1,0 +1,95 @@
+
+> ai-fabric-detect@0.0.0 build
+> tsc -b && vite build
+
+vite v8.0.16 building client environment for production...
+[2Ktransforming...✓ 22 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.78 kB │ gzip:  0.43 kB
+dist/assets/index-DA9Vx4J2.css    2.90 kB │ gzip:  1.00 kB
+dist/assets/index-DP3CD6q1.js   203.87 kB │ gzip: 63.97 kB
+
+✓ built in 300ms
+PASS: existing fabric registry loads
+REGISTRY: fabric_001 INACTIVE active=None
+REGISTRY: fabric_002 INACTIVE active=None
+PASS: existing legacy reference registry loads
+LEGACY: active_reference_version=resnet18_company_iqc_raw_all_v2_20260814052015690169
+PASS: registered ResNet18 pretrained weights are cached
+MODEL: {"architecture": "resnet18_layer2_layer3_dense+shared_projection_adapter", "backbone_version": "shared_resnet18_imagenet1k_dense_adapter_company_v4", "device": "cpu", "feature_dim": 128, "feature_stride": 8, "use_pretrained_weights": true}
+PASS: registered model forward shape matches dense grid
+PASS: registered model produces finite embeddings
+PASS: embeddings are L2 normalized
+PASS: CPU repeat forward is deterministic
+PASS: fabric_001_ref_v1: existing FAISS and memory dimensions match
+PASS: fabric_001_ref_v1: FAISS stored vectors match memory
+PASS: fabric_001_ref_v1: normalized self-query succeeds
+PASS: fabric_001_ref_v2: existing FAISS and memory dimensions match
+PASS: fabric_001_ref_v2: FAISS stored vectors match memory
+PASS: fabric_001_ref_v2: normalized self-query succeeds
+PASS: fabric_001_ref_v3: existing FAISS and memory dimensions match
+PASS: fabric_001_ref_v3: FAISS stored vectors match memory
+PASS: fabric_001_ref_v3: normalized self-query succeeds
+PASS: fabric_001_ref_v4: existing FAISS and memory dimensions match
+PASS: fabric_001_ref_v4: FAISS stored vectors match memory
+PASS: fabric_001_ref_v4: normalized self-query succeeds
+PASS: fabric_001_ref_v4: registered encoder scores existing index
+PASS: fabric_001_ref_v5: existing FAISS and memory dimensions match
+PASS: fabric_001_ref_v5: FAISS stored vectors match memory
+PASS: fabric_001_ref_v5: normalized self-query succeeds
+PASS: fabric_001_ref_v5: registered encoder scores existing index
+PASS: fabric_002_ref_v1: existing FAISS and memory dimensions match
+PASS: fabric_002_ref_v1: FAISS stored vectors match memory
+PASS: fabric_002_ref_v1: normalized self-query succeeds
+PASS: fabric_002_ref_v2: existing FAISS and memory dimensions match
+PASS: fabric_002_ref_v2: FAISS stored vectors match memory
+PASS: fabric_002_ref_v2: normalized self-query succeeds
+PASS: fabric_002_ref_v3: existing FAISS and memory dimensions match
+PASS: fabric_002_ref_v3: FAISS stored vectors match memory
+PASS: fabric_002_ref_v3: normalized self-query succeeds
+PASS: fabric_002_ref_v4: existing FAISS and memory dimensions match
+PASS: fabric_002_ref_v4: FAISS stored vectors match memory
+PASS: fabric_002_ref_v4: normalized self-query succeeds
+PASS: fabric_002_ref_v4: registered encoder scores existing index
+PASS: fabric_002_ref_v5: existing FAISS and memory dimensions match
+PASS: fabric_002_ref_v5: FAISS stored vectors match memory
+PASS: fabric_002_ref_v5: normalized self-query succeeds
+PASS: fabric_002_ref_v5: registered encoder scores existing index
+PASS: API loads unchanged existing fabric registry
+PASS: existing inactive fabric_001 API -> 409
+PASS: existing inactive fabric_002 API -> 409
+PASS: API GET /api/health
+PASS: API GET /api/model-info
+PASS: API GET /api/fabrics
+PASS: API GET /api/inspections
+PASS: API GET /api/reference/list
+PASS: API GET /openapi.json
+PASS: inspect missing fabric_id -> 422
+PASS: inspect unknown fabric -> 400
+PASS: inspect non-image MIME -> 400
+PASS: synthetic inspect GOOD: HTTP 201
+PASS: synthetic decision GOOD
+PASS: GOOD: identity preserved in response
+PASS: GOOD: SQLite persistence
+PASS: GOOD: original_image_url served
+PASS: GOOD: annotated_image_url served
+PASS: synthetic inspect NEEDS_REVIEW: HTTP 201
+PASS: synthetic decision NEEDS_REVIEW
+PASS: NEEDS_REVIEW: identity preserved in response
+PASS: NEEDS_REVIEW: SQLite persistence
+PASS: NEEDS_REVIEW: original_image_url served
+PASS: NEEDS_REVIEW: annotated_image_url served
+PASS: synthetic inspect BAD: HTTP 201
+PASS: synthetic decision BAD
+PASS: BAD: identity preserved in response
+PASS: BAD: SQLite persistence
+PASS: BAD: original_image_url served
+PASS: BAD: annotated_image_url served
+PASS: inspect corrupt image -> 400
+PASS: failed decode cleans temporary upload
+PASS: inspect corrupt metadata -> 409
+PASS: inspect wrong embedding dimension -> 409
+PASS: inspect missing artifact -> 409
+PASS: inspect inactive fabric -> 409
+SMOKE COMPLETE: synthetic fixtures verify software only; no real-data accuracy claim.

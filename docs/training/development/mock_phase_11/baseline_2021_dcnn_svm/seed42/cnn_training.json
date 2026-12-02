@@ -1,0 +1,162 @@
+{
+  "seed": 42,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6956172697246075
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6918178424239159
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6873358599841595
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6836615055799484
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6628072150051594
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.64509017765522
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6310192607343197
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6103027760982513
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.602843850851059
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6138458773493767
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.5846560336649418
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.5778434723615646
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.5772105902433395
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.5710537005215883
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.5687180925160646
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.5613993629813194
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.56516457721591
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.5616700630635023
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.5847075954079628
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.5596282500773668
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.5533848907798529
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.5443349778652191
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.5345947947353125
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.5252877399325371
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.5195779651403427
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.5219367519021034
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.5080789737403393
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.4971176888793707
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.49096256494522095
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.481911426410079
+    }
+  ],
+  "optimizer_steps": 480,
+  "epochs": 30,
+  "train_seconds": 5.437129199999617,
+  "feature_seconds": 0.37073310000050697,
+  "initial_state_sha256": "ccf1519212bbd32e5d9a64cd3beade188c42efc5fa3e2bfd22698af4ba844326",
+  "parameter_count": 79154,
+  "inference_feature_parameters": 72240,
+  "memory": {
+    "allocated_bytes": 68385792,
+    "reserved_bytes": 144703488,
+    "peak_allocated_bytes": 99907584,
+    "peak_reserved_bytes": 144703488
+  },
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv-gpu\\Scripts\\python.exe",
+    "torch": "2.8.0+cu129",
+    "torchvision": "0.23.0+cu129",
+    "numpy": "2.2.1",
+    "cuda_runtime": "12.9",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "driver": "610.62",
+    "fp32": true,
+    "amp": false,
+    "tf32": false
+  },
+  "normalization": "grayscale[0,1], independent from proposed/anomaly; no pretrained weights",
+  "protocol_sha256": "c727527f3c4e59983d87bbb1e62c48c7fa47553933a21373e8b1a4281416f538",
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

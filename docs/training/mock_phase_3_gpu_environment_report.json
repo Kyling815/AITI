@@ -1,0 +1,403 @@
+{
+  "phase": 3,
+  "checkpoint": "GPU_ENVIRONMENT_AND_ACTUAL_EAGER_CUDA_REVIEW",
+  "report_date": "2026-10-18",
+  "timezone": "Asia/Bangkok",
+  "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+  "disclaimer": "NOT PRODUCTION EVIDENCE",
+  "status": "WAITING_FOR_USER_REVIEW_ENVIRONMENT_CHECKPOINT_ONLY",
+  "phase3_complete": false,
+  "phase4_started": false,
+  "compatibility": {
+    "python": "3.11.9 Windows x86_64",
+    "torch": "2.8.0+cu129",
+    "torchvision": "0.23.0+cu129",
+    "cuda_runtime": "12.9",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "driver": "610.62",
+    "cuda129_windows_driver_baseline": "576.02",
+    "wheel_arch_support": "sm_86",
+    "official_sources": {
+      "pytorch_pair": "https://pytorch.org/get-started/previous-versions/",
+      "torchvision_python_matrix": "https://github.com/pytorch/vision/blob/main/README.md",
+      "torch_cp311_windows_wheels": "https://download.pytorch.org/whl/cu129/torch/",
+      "vision_cp311_windows_wheels": "https://download.pytorch.org/whl/cu129/torchvision/",
+      "cuda129_driver": "https://docs.nvidia.com/cuda/archive/12.9.0/cuda-toolkit-release-notes/index.html"
+    }
+  },
+  "environment_directory": ".venv-gpu",
+  "old_environment_integrity": {
+    "tensorrt": {
+      "distributions": 25,
+      "versions_and_RECORD_unchanged": true
+    },
+    "main": {
+      "distributions": 54,
+      "versions_and_RECORD_unchanged": true
+    }
+  },
+  "pip_check": {
+    "main": {
+      "exit_code": 0,
+      "result": "No broken requirements found."
+    },
+    "gpu": {
+      "exit_code": 0,
+      "result": "No broken requirements found."
+    },
+    "tensorrt": {
+      "exit_code": 0,
+      "result": "No broken requirements found."
+    }
+  },
+  "cpu_smoke": {
+    "phase": 3,
+    "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+    "disclaimer": "NOT PRODUCTION EVIDENCE",
+    "status": "MODEL_BASELINE_SOFTWARE_CHECK_ONLY",
+    "architecture": "independent_resnet18_unet_v1",
+    "taxonomy": [
+      "background",
+      "broken_or_loose_yarn",
+      "crease_or_pressure_line",
+      "foreign_fiber",
+      "hole_or_cut",
+      "missing_structure_or_loop",
+      "scratch_or_abrasion",
+      "stain_or_oil",
+      "texture_distortion"
+    ],
+    "encoder_initialization": "ImageNet1K_V1",
+    "encoder_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "decoder_and_head": "RANDOM_UNTRAINED",
+    "trained_fabric_defect_model": false,
+    "input_shape": [
+      1,
+      3,
+      256,
+      256
+    ],
+    "output_shape": [
+      1,
+      9,
+      256,
+      256
+    ],
+    "raw_logits": true,
+    "finite_logits": true,
+    "normalization_count": 1,
+    "checked_loader_handoff": true,
+    "valid_pixels_preserved": true,
+    "valid_pixel_count": 49152,
+    "cpu_repeat_bitwise_equal": true,
+    "state_dict_roundtrip_bitwise_equal": true,
+    "model_state_unchanged": true,
+    "parameter_summary": {
+      "total": 12461017,
+      "encoder": 11176512,
+      "decoder": 1284352,
+      "head": 153,
+      "requires_grad": 12461017,
+      "parameter_bytes": 49844068,
+      "buffer_bytes": 38584
+    },
+    "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+    "dataset_counts": {
+      "train": 172,
+      "validation": 38,
+      "test": 40
+    },
+    "software_probe_sample_ids": [
+      "fabric_001_0316d7c0c554c66a5e36"
+    ],
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "torch": "2.5.1+cpu",
+    "cuda_build": null,
+    "cuda_available_in_this_environment": false,
+    "training_started": false,
+    "loss_implemented": false,
+    "candidate_created": false,
+    "artifacts_persisted": false,
+    "production_approved": false,
+    "next_phase_started": false,
+    "warnings": [
+      "Validation and test each have ONE connected lineage component; NOT independent production-generalization evidence.",
+      "Decoder/head are untrained; predictions are not evaluated as fabric-defect quality."
+    ],
+    "model_metrics": {
+      "recall": null,
+      "precision": null,
+      "f1": null,
+      "iou": null,
+      "dice": null
+    }
+  },
+  "eager_cuda_smoke": {
+    "phase": 3,
+    "checkpoint": "GPU_ENVIRONMENT_AND_ACTUAL_EAGER_CUDA_REVIEW",
+    "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+    "disclaimer": "NOT PRODUCTION EVIDENCE",
+    "status": "ENVIRONMENT_EAGER_CUDA_SMOKE_PASS_WAITING_REVIEW",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv-gpu\\Scripts\\python.exe",
+    "torch": "2.8.0+cu129",
+    "torchvision": "0.23.0+cu129",
+    "cuda_runtime_build": "12.9",
+    "cudnn": 91002,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "cuda_arches": [
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ],
+    "batch_size": 1,
+    "batch_2_tested": false,
+    "batch_4_tested": false,
+    "fp32_only": true,
+    "amp_used": false,
+    "cold_memory": {
+      "allocated_bytes": 0,
+      "reserved_bytes": 0,
+      "peak_allocated_bytes": 0,
+      "peak_reserved_bytes": 0,
+      "device_free_bytes": 3466277684,
+      "device_total_bytes": 4294443008
+    },
+    "library_warmed_baseline_memory": {
+      "allocated_bytes": 33554432,
+      "reserved_bytes": 33554432,
+      "peak_allocated_bytes": 33556480,
+      "peak_reserved_bytes": 35651584,
+      "device_free_bytes": 3386585908,
+      "device_total_bytes": 4294443008
+    },
+    "cublas_workspace_config": ":4096:8",
+    "baseline_definition": "Explicit small GEMM initializes cuBLAS before any model; all peaks include this workspace. No private clearing API or cache-disabling workaround.",
+    "plain_resnet18": {
+      "backend": "eager_pytorch",
+      "input_shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        1000
+      ],
+      "finite_logits": true,
+      "weights": "None_SOFTWARE_SMOKE_ONLY",
+      "memory_live": {
+        "allocated_bytes": 81206272,
+        "reserved_bytes": 134217728,
+        "peak_allocated_bytes": 109120512,
+        "peak_reserved_bytes": 134217728,
+        "device_free_bytes": 3285922612,
+        "device_total_bytes": 4294443008
+      },
+      "all_model_input_output_tensor_references_released": true
+    },
+    "plain_resnet_cleanup": {
+      "allocated_bytes": 33554432,
+      "reserved_bytes": 33554432,
+      "peak_allocated_bytes": 109120512,
+      "peak_reserved_bytes": 134217728,
+      "device_free_bytes": 3386585908,
+      "device_total_bytes": 4294443008
+    },
+    "actual_phase3_model": {
+      "backend": "eager_pytorch",
+      "class": "ResNet18UNet",
+      "taxonomy": [
+        "background",
+        "broken_or_loose_yarn",
+        "crease_or_pressure_line",
+        "foreign_fiber",
+        "hole_or_cut",
+        "missing_structure_or_loop",
+        "scratch_or_abrasion",
+        "stain_or_oil",
+        "texture_distortion"
+      ],
+      "pretrained_encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "decoder_and_head": "RANDOM_UNTRAINED",
+      "input_shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        9,
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite_logits": true,
+      "raw_logits": true,
+      "normalization_count": 1,
+      "normalization_guards": {
+        "actual_loader_double_normalization": "REJECTED_AS_REQUIRED",
+        "declared_external_normalization": "REJECTED_AS_REQUIRED",
+        "double_normalization_even_when_in_range": "REJECTED_AS_REQUIRED"
+      },
+      "valid_pixels_preserved": true,
+      "valid_pixel_count": 49152,
+      "repeat_bitwise_equal": true,
+      "state_unchanged": true,
+      "parameter_summary": {
+        "total": 12461017,
+        "encoder": 11176512,
+        "decoder": 1284352,
+        "head": 153,
+        "requires_grad": 12461017,
+        "parameter_bytes": 49844068,
+        "buffer_bytes": 38584
+      },
+      "independent_from_anomaly_parameter_and_buffer_storage": true,
+      "isolated_anomaly_state_unchanged": true,
+      "serving_anomaly_cache_accessed": false,
+      "cpu_cuda_numeric_check": {
+        "atol": 0.0001,
+        "rtol": 0.0001,
+        "passed": true,
+        "max_abs": 0.000004410743713378906
+      },
+      "memory_live": {
+        "allocated_bytes": 90341888,
+        "reserved_bytes": 142606336,
+        "peak_allocated_bytes": 125481472,
+        "peak_reserved_bytes": 142606336,
+        "device_free_bytes": 3275436852,
+        "device_total_bytes": 4294443008
+      },
+      "sample_ids": [
+        "fabric_001_0316d7c0c554c66a5e36"
+      ],
+      "all_model_input_output_tensor_references_released": true
+    },
+    "final_cleanup": {
+      "allocated_bytes": 33554432,
+      "reserved_bytes": 33554432,
+      "peak_allocated_bytes": 125481472,
+      "peak_reserved_bytes": 142606336,
+      "device_free_bytes": 3384488756,
+      "device_total_bytes": 4294443008
+    },
+    "cleanup_verified": true,
+    "memory_caveat": "PyTorch allocator counters exclude CUDA driver/context and other-process VRAM; not training memory or a pipeline benchmark.",
+    "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+    "dataset_counts": {
+      "train": 172,
+      "validation": 38,
+      "test": 40
+    },
+    "validation_test_components": {
+      "validation": 1,
+      "test": 1
+    },
+    "warning": "One connected lineage component in EACH holdout: NOT independent production-generalization evidence.",
+    "training_started": false,
+    "loss_implemented": false,
+    "candidate_created": false,
+    "artifacts_persisted": false,
+    "torchscript_used": false,
+    "tensorrt_used": false,
+    "fp16_enabled": false,
+    "production_approved": false,
+    "phase3_full_completion_claimed": false,
+    "phase4_started": false,
+    "model_metrics": {
+      "recall": null,
+      "precision": null,
+      "f1": null,
+      "iou": null,
+      "dice": null
+    }
+  },
+  "protected_data_artifact_integrity": {
+    "baseline_files": 1000,
+    "current_files": 1000,
+    "missing": [],
+    "modified": [],
+    "added": [],
+    "pass": true
+  },
+  "post_process_nvidia": "NVIDIA GeForce RTX 3050 Laptop GPU, 610.62, 0 MiB, 3962 MiB\r\n8692, C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe\r\nhome = C:\\Users\\Admin\\AppData\\Local\\Programs\\Python\\Python311\r\ninclude-system-site-packages = false\r\nversion = 3.11.9\r\nexecutable = C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv\\Scripts\\python.exe\r\ncommand = C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv\\Scripts\\python.exe -m venv C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv-gpu\r\n",
+  "cleanup_diagnostic_history": {
+    "initial_strict_cold_zero_check": "FAILED twice: allocated/reserved remained exactly 33554432 bytes after BOTH models; post-process nvidia-smi used=0 MiB.",
+    "root_cause": "Persistent cuBLAS handle/stream workspace: :4096:8 -> 4096*1024*8=33554432 bytes in PyTorch 2.8.",
+    "resolution": "Explicit tiny GEMM before models; report cold and library-warmed baselines, all model/input/output weakrefs dead, allocator returns exactly to warm baseline, process exit frees context.",
+    "private_clearing_apis_used": false,
+    "workspace_disabled": false,
+    "official_source": "https://raw.githubusercontent.com/pytorch/pytorch/v2.8.0/aten/src/ATen/cuda/CublasHandlePool.cpp"
+  },
+  "files_created": [
+    "backend/app/ai/mock_model_baseline.py",
+    "scripts/check_mock_model_baseline.py",
+    "scripts/check_mock_gpu_environment.py",
+    "config/gpu_phase3/torch_requirements.txt",
+    "config/gpu_phase3/app_requirements.txt",
+    "config/gpu_phase3/environment_lock.txt",
+    "docs/training/mock_phase_3_gpu_environment_report.md",
+    "docs/training/mock_phase_3_gpu_environment_report.json"
+  ],
+  "files_modified": [
+    ".gitignore"
+  ],
+  "environment_lock": [
+    "annotated-types==0.8.0",
+    "filelock==3.32.3",
+    "fsspec==2026.7.0",
+    "Jinja2==3.1.6",
+    "MarkupSafe==3.0.3",
+    "mpmath==1.3.0",
+    "networkx==3.6.1",
+    "numpy==2.2.1",
+    "pillow==11.0.0",
+    "pip==24.0",
+    "pydantic==2.10.4",
+    "pydantic_core==2.27.2",
+    "setuptools==65.5.0",
+    "sympy==1.14.0",
+    "torch==2.8.0+cu129",
+    "torchvision==0.23.0+cu129",
+    "typing_extensions==4.16.0"
+  ],
+  "tests_not_run_at_review_checkpoint": {
+    "phase3_unit_suite": "NOT RUN — pending checkpoint review",
+    "phase3_integration_suite": "NOT RUN — actual-loader CPU/GPU smoke did run",
+    "full_project_regression": "NOT RUN — stop requested after environment setup + eager verification"
+  },
+  "training_started": false,
+  "loss_implemented": false,
+  "production_candidate_created": false,
+  "registry_modified": false,
+  "registry_fabric_statuses": {
+    "fabric_001": "INACTIVE",
+    "fabric_002": "INACTIVE"
+  },
+  "fp16_status": "REJECTED_NO_FALLBACK",
+  "release_status": "BLOCKED BY DATA / TRAINED CANDIDATE",
+  "model_metrics": {
+    "recall": null,
+    "precision": null,
+    "f1": null,
+    "iou": null,
+    "dice": null
+  }
+}

@@ -1,0 +1,3 @@
+post_test_development=true;Phase10 software-only tests;no canonical TEST quality;no full run
+.......................                                                  [100%]
+23 passed in 74.67s (0:01:14)

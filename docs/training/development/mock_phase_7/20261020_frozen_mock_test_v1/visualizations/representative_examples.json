@@ -1,0 +1,216 @@
+{
+  "selection_rule": "For each GT-supported foreground class, first canonical TEST sample_id; first3 Good TEST; first3 canonical TEST samples with any valid-pixel prediction mismatch; deduplicate. No quality ranking.",
+  "examples": [
+    {
+      "sample_id": "fabric_001_0dc4d3cafe4ff939511c",
+      "roles": [
+        "first_class_5",
+        "canonical_failure"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 299,
+      "predicted_foreground_pixels": 305,
+      "gt_class_probability_maps": [
+        0,
+        5
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_0dc4d3cafe4ff939511c"
+    },
+    {
+      "sample_id": "fabric_001_2fae2357dc50eb891f13",
+      "roles": [
+        "canonical_good",
+        "canonical_failure"
+      ],
+      "partition": "test",
+      "is_good": true,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 2,
+      "predicted_foreground_pixels": 2,
+      "gt_class_probability_maps": [
+        0
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_2fae2357dc50eb891f13"
+    },
+    {
+      "sample_id": "fabric_001_42d98c2de346ddf88612",
+      "roles": [
+        "first_class_8",
+        "canonical_failure"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 102,
+      "predicted_foreground_pixels": 506,
+      "gt_class_probability_maps": [
+        0,
+        8
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_42d98c2de346ddf88612"
+    },
+    {
+      "sample_id": "fabric_001_4372f3d06b0fa4cbab2d",
+      "roles": [
+        "canonical_good"
+      ],
+      "partition": "test",
+      "is_good": true,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 5,
+      "predicted_foreground_pixels": 5,
+      "gt_class_probability_maps": [
+        0
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_4372f3d06b0fa4cbab2d"
+    },
+    {
+      "sample_id": "fabric_001_56dda2f6cb86b086bb49",
+      "roles": [
+        "canonical_good"
+      ],
+      "partition": "test",
+      "is_good": true,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 0,
+      "predicted_foreground_pixels": 0,
+      "gt_class_probability_maps": [
+        0
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_56dda2f6cb86b086bb49"
+    },
+    {
+      "sample_id": "fabric_001_93685ac964cefe80d881",
+      "roles": [
+        "first_class_4"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 44,
+      "predicted_foreground_pixels": 130,
+      "gt_class_probability_maps": [
+        0,
+        4
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_93685ac964cefe80d881"
+    },
+    {
+      "sample_id": "fabric_001_9a306cb2c0db5e30ee39",
+      "roles": [
+        "first_class_3"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 67,
+      "predicted_foreground_pixels": 5,
+      "gt_class_probability_maps": [
+        0,
+        3
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_9a306cb2c0db5e30ee39"
+    },
+    {
+      "sample_id": "fabric_001_bb864b9d6cd1622b113c",
+      "roles": [
+        "first_class_6"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 786,
+      "predicted_foreground_pixels": 141,
+      "gt_class_probability_maps": [
+        0,
+        6
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_bb864b9d6cd1622b113c"
+    },
+    {
+      "sample_id": "fabric_001_d36aed8a91db7e0ac47c",
+      "roles": [
+        "first_class_1"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 45,
+      "predicted_foreground_pixels": 0,
+      "gt_class_probability_maps": [
+        0,
+        1
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_d36aed8a91db7e0ac47c"
+    },
+    {
+      "sample_id": "fabric_001_ede9479ba5100b8f1085",
+      "roles": [
+        "first_class_7"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 282,
+      "predicted_foreground_pixels": 0,
+      "gt_class_probability_maps": [
+        0,
+        7
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_ede9479ba5100b8f1085"
+    },
+    {
+      "sample_id": "fabric_001_ffb0aa94dca801f4519c",
+      "roles": [
+        "first_class_2"
+      ],
+      "partition": "test",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 378,
+      "predicted_foreground_pixels": 80,
+      "gt_class_probability_maps": [
+        0,
+        2
+      ],
+      "probability_scale": "Absolute0..1; padding gray/NPY0; NOT a decision threshold",
+      "overlay_legend": "Predicted class blend; GT boundary white; any class mismatch red in error map",
+      "directory": "visualizations/fabric_001_ffb0aa94dca801f4519c"
+    }
+  ],
+  "selected_sample_ids": [
+    "fabric_001_0dc4d3cafe4ff939511c",
+    "fabric_001_2fae2357dc50eb891f13",
+    "fabric_001_42d98c2de346ddf88612",
+    "fabric_001_4372f3d06b0fa4cbab2d",
+    "fabric_001_56dda2f6cb86b086bb49",
+    "fabric_001_93685ac964cefe80d881",
+    "fabric_001_9a306cb2c0db5e30ee39",
+    "fabric_001_bb864b9d6cd1622b113c",
+    "fabric_001_d36aed8a91db7e0ac47c",
+    "fabric_001_ede9479ba5100b8f1085",
+    "fabric_001_ffb0aa94dca801f4519c"
+  ]
+}

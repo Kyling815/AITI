@@ -1,0 +1,488 @@
+{
+  ".venv": [
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "record_sha256": "8aca43183e620f57ed3b240da554dedf6cf840e43aa2789f63cff7a8396561bb"
+    },
+    {
+      "name": "anyio",
+      "version": "4.14.2",
+      "record_sha256": "8498d48663cf9a1578c1472c71d06b7d37557729102ad035ce7265f661f2fa9c"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.7.22",
+      "record_sha256": "fdbf883b39f922b31def6bd3a2a49927d0ef77702487b0047bc1498f777bcb18"
+    },
+    {
+      "name": "click",
+      "version": "8.4.2",
+      "record_sha256": "248c45f2117ea718d81666d033ac31c1637497dd8e9f3ab10685abf4950ff928"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "record_sha256": "2ae3762039c35c23e4829bab30f8e768eced773ecac67d026223caabfbd493f4"
+    },
+    {
+      "name": "coloredlogs",
+      "version": "15.0.1",
+      "record_sha256": "9627c0302df2983462ce410402f82333781bc455d7fb9a688c85162399fabff2"
+    },
+    {
+      "name": "faiss-cpu",
+      "version": "1.9.0.post1",
+      "record_sha256": "3a1b0e61543c892bb96a0dbd62a37b6d8ab5a208d4d15def26fd5a743ad6868d"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.115.6",
+      "record_sha256": "a6057ecd39f445dcb03f502306353f0de2f99e4321c5aed8c21d4e1259e8dda9"
+    },
+    {
+      "name": "filelock",
+      "version": "3.32.2",
+      "record_sha256": "860c2d6e60ba8b0c467a22c4df0bb04162b3b6bdee8f6d01d40041dcf8abd5cb"
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "record_sha256": "b2bd0db32fcfb40b25715185face9a09cbd76c17dd0374e45ea426d9c5dd7555"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.7.0",
+      "record_sha256": "0aeebe50f0a4f2c21d00c20da1786a8ca069b3c95f7e63c0a9d6830d2fa0b382"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.5",
+      "record_sha256": "d5e6b7feae7f124e56379a05f511bdf2ea5c4bbff7106396f51b714d0ddb6263"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "record_sha256": "393c249c97166fed45d8a448190cc41603f56a08f76f1ee42db3a920a55468b1"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "record_sha256": "f52dd9f37c958133cde008e0e648d6149daa1f90a755a2fe36081eecb743e6a7"
+    },
+    {
+      "name": "httptools",
+      "version": "0.8.0",
+      "record_sha256": "1cfce2952cf1e49509c282cdff72f5f06ed0f4e22997213148a219f68a1ec17e"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "record_sha256": "c977100ee57ed5dd2de947b4492b7a7a99deb6b3364e4b02245a1296e8a53c8c"
+    },
+    {
+      "name": "humanfriendly",
+      "version": "10.0",
+      "record_sha256": "57b1b68a9c3962315b0530b83465d7d6eff03780573442392c636344ac5c3c34"
+    },
+    {
+      "name": "idna",
+      "version": "3.18",
+      "record_sha256": "4c7a7953ececdf9d1787ec5f83404dde2172d2dc39ece373b04ec9ce5e92f5b0"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0",
+      "record_sha256": "60cf1998a07c4c4d314d586130c9caba025b3caf655b5260716ddc3a54262c7a"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "record_sha256": "91151bad4737abfc252611c853e57e3d14dc7e64151a2dd0949766ad33886c22"
+    },
+    {
+      "name": "joblib",
+      "version": "1.5.3",
+      "record_sha256": "f36be711b5e58b342e4986e99eee14af9f52729ce9811f49c5cc581cd6bfdd9c"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "record_sha256": "f33381aa18a072ad47196b969cf47c80353d881974940731aa22703afa9a6e88"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "record_sha256": "8052e4c7314cdcbc6c50183c546a342e58a1a9e4589d1354d31a4ef3a705c395"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "record_sha256": "49f886bed4a792d468907152977bc6f3ce2f2cca84732c927f3df057be2f5657"
+    },
+    {
+      "name": "numpy",
+      "version": "2.2.1",
+      "record_sha256": "03b57976a222fc4e1e5e9fc4e0ba4dd09c5e34684bdc2b4364657900a3ffd61f"
+    },
+    {
+      "name": "onnx",
+      "version": "1.17.0",
+      "record_sha256": "0bae96374ad1ef6be1ddb838cbbd262c600c50e0bbfcba31d24bb089d406e88b"
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.20.1",
+      "record_sha256": "01168d8684d0ce3e41a63c89bd7c782ce100f030302a774a85f0c4bb0b35039a"
+    },
+    {
+      "name": "opencv-python",
+      "version": "4.10.0.84",
+      "record_sha256": "04cad7057ba96a67914e790c8aea1f284a18f8a66a010d347041795dac2ef002"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "record_sha256": "194236f63fa503ef6bc832807d7f1a28f6b8c645a208880d557244ef4941adbc"
+    },
+    {
+      "name": "pillow",
+      "version": "11.0.0",
+      "record_sha256": "006ef349ec1b6614446b456d333dda8e6febf912de78d0b07f7d58dea1fe09ef"
+    },
+    {
+      "name": "pip",
+      "version": "24.0",
+      "record_sha256": "7271b37b21d1bf81f9a238967fe79076201ebd6d2e054fe8fe524655c97991dc"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0",
+      "record_sha256": "ac3c42a936c786b42b92f6c5310ed48f760330718f071c3c4c31855a1717544b"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "record_sha256": "e379d5857879273c36c745c7b4e498f4cd05432fd38bf58d3826d9d5f631a61e"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.10.4",
+      "record_sha256": "7a27768ccb599d4852b35b5d02de18c4dd38e32e2b6d660795c76ddd0431ba59"
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.7.0",
+      "record_sha256": "0e4172c63f713772e6eaec4766655b941948cf90c253d170f7c45641cd9194a3"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.27.2",
+      "record_sha256": "f5fd3b228f85e4af9a7005b9e346731ef419258528d1a153b48f4ef90dd427db"
+    },
+    {
+      "name": "pyreadline3",
+      "version": "3.5.6",
+      "record_sha256": "6a9448e0df676707a9f2b468d25e646fa94e532104ae81378b41be87ce1ad8dd"
+    },
+    {
+      "name": "pytest",
+      "version": "8.3.4",
+      "record_sha256": "e7cc2050774fea53df256a5400b43c6a6fc5d43c932df60b94f43522301f58a3"
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.2",
+      "record_sha256": "f8a5b5c4d8aff297c7113400de5f22d49bd2563407f7e13aa4238385d4b8afe6"
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.20",
+      "record_sha256": "eedd8b3f5733529fe3b41a5782600e54328613cd8b9382f37327ea29bb38f5f2"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "record_sha256": "aed619f37ca8c92e55fb193f9dcbd50f5a15c71624017d0158ea6b6dc5976c17"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.6.0",
+      "record_sha256": "a1a35b236728d49018eaa6b8ef8e6469ab5d36706261f52b60dd9972cf7c7130"
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1",
+      "record_sha256": "a436eab649f663854b622836c6c4b82fcf7dd4ae5e9bb971d614c90db56fe629"
+    },
+    {
+      "name": "setuptools",
+      "version": "65.5.0",
+      "record_sha256": "7cb487a46647dde6c36180af0bb59ca831ef95aed8da35e8f9cf68ae0d1c2d39"
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.0.36",
+      "record_sha256": "ce742221366ff4e4e624df9c74ded344621b2908356160063943611549bc36f3"
+    },
+    {
+      "name": "starlette",
+      "version": "0.41.3",
+      "record_sha256": "037039ccfbbb663b849a10dd80d144b41ca18a2682fca6d019b3f4437c9e26c6"
+    },
+    {
+      "name": "sympy",
+      "version": "1.13.1",
+      "record_sha256": "f2aa19aff8febd916c13b756e5fcbe8f7caaa5757a9ce12c7844bbed38e9dad7"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.6.0",
+      "record_sha256": "543034c624640b1a1596a02fd0c9b24703740d0e3e113ef609e752293c604342"
+    },
+    {
+      "name": "torch",
+      "version": "2.5.1",
+      "record_sha256": "864f707c418e52b98228e48561c123245e459ab8effc5acbdc743be9a7c44252"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.20.1",
+      "record_sha256": "d736d33dd70af45e0835787614b0a565912b324708f8503d80ca6811389d5fef"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "record_sha256": "bef8a87e9866f1a161c8eb7a1b1c1af3a2d81b6cecf39368228972c0078d1988"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.34.0",
+      "record_sha256": "ae2a08d5a95c151f73272f16140219601fc42a1d5793e13baf16ee51ddce37d2"
+    },
+    {
+      "name": "watchfiles",
+      "version": "1.2.0",
+      "record_sha256": "d3d32cec25d6074beffc382aff58391426b7b2c149d16bf7c031ed8221e45e69"
+    },
+    {
+      "name": "websockets",
+      "version": "17.0.1",
+      "record_sha256": "8f9339485d80a7bc1181e368ba776363ff4bdcb3937837831e4602af5e111fd9"
+    }
+  ],
+  ".venv-gpu": [
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "record_sha256": "8aca43183e620f57ed3b240da554dedf6cf840e43aa2789f63cff7a8396561bb"
+    },
+    {
+      "name": "filelock",
+      "version": "3.32.3",
+      "record_sha256": "38381edd35e5a415f875adc3b6bca2f86ec1cd1daf75198442cbb2d077da8f72"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.7.0",
+      "record_sha256": "0aeebe50f0a4f2c21d00c20da1786a8ca069b3c95f7e63c0a9d6830d2fa0b382"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "record_sha256": "91151bad4737abfc252611c853e57e3d14dc7e64151a2dd0949766ad33886c22"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "record_sha256": "f33381aa18a072ad47196b969cf47c80353d881974940731aa22703afa9a6e88"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "record_sha256": "8052e4c7314cdcbc6c50183c546a342e58a1a9e4589d1354d31a4ef3a705c395"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "record_sha256": "49f886bed4a792d468907152977bc6f3ce2f2cca84732c927f3df057be2f5657"
+    },
+    {
+      "name": "numpy",
+      "version": "2.2.1",
+      "record_sha256": "d8643d722c4343c95aaa7e0c9a436d9d62d220ef5a49ee21a33c69d644558477"
+    },
+    {
+      "name": "pillow",
+      "version": "11.0.0",
+      "record_sha256": "006ef349ec1b6614446b456d333dda8e6febf912de78d0b07f7d58dea1fe09ef"
+    },
+    {
+      "name": "pip",
+      "version": "24.0",
+      "record_sha256": "ce41fa2a5984112d154ce40a8c568b4557262d0761d3907c62637f788b169717"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.10.4",
+      "record_sha256": "7a27768ccb599d4852b35b5d02de18c4dd38e32e2b6d660795c76ddd0431ba59"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.27.2",
+      "record_sha256": "f5fd3b228f85e4af9a7005b9e346731ef419258528d1a153b48f4ef90dd427db"
+    },
+    {
+      "name": "setuptools",
+      "version": "65.5.0",
+      "record_sha256": "7cb487a46647dde6c36180af0bb59ca831ef95aed8da35e8f9cf68ae0d1c2d39"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "record_sha256": "77c6d7f23d36b0fc79a73c7b871772d55fd744652847841db9e4ca070ae2b962"
+    },
+    {
+      "name": "torch",
+      "version": "2.8.0+cu129",
+      "record_sha256": "e4c78210bffa993d48d1cad8b704e76381154a9842aab73662c27b60ec8613c7"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.23.0+cu129",
+      "record_sha256": "f2cdcc6a17415e84df461b0176aed87844e630e81378ecbdee9010f2a0b2868c"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "record_sha256": "bef8a87e9866f1a161c8eb7a1b1c1af3a2d81b6cecf39368228972c0078d1988"
+    }
+  ],
+  ".venv-tensorrt": [
+    {
+      "name": "coloredlogs",
+      "version": "15.0.1",
+      "record_sha256": "da4dc518a2770de300bf19ecadfeaba2328721e0bbeb4fabfffebe1ddaf5c5d1"
+    },
+    {
+      "name": "cuda-toolkit",
+      "version": "12.9.2.0",
+      "record_sha256": "c422708a62e3f1cd553dbcfbcefc365c5cfd98f39a7137941ee008f8e0783a17"
+    },
+    {
+      "name": "filelock",
+      "version": "4.2.0",
+      "record_sha256": "679474d3407d53f5d29606604b450c02889b311269d8689b5840a85c380b6808"
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "record_sha256": "b2bd0db32fcfb40b25715185face9a09cbd76c17dd0374e45ea426d9c5dd7555"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "record_sha256": "81cff5cfa0a051b6efbe6a0a5e8a5cd4f422277fd6d211a6f701c2dce907c2a5"
+    },
+    {
+      "name": "humanfriendly",
+      "version": "10.0",
+      "record_sha256": "962daa0dbfdceab3b0639c92de3d9064984ea2c84eaf42bbd011eb690bf71a27"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "record_sha256": "91151bad4737abfc252611c853e57e3d14dc7e64151a2dd0949766ad33886c22"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "record_sha256": "ccb5caf3ac2c094bd97b99a143b1025735552ce706faedb74e6a10659b405f3f"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "record_sha256": "8052e4c7314cdcbc6c50183c546a342e58a1a9e4589d1354d31a4ef3a705c395"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "record_sha256": "49f886bed4a792d468907152977bc6f3ce2f2cca84732c927f3df057be2f5657"
+    },
+    {
+      "name": "numpy",
+      "version": "2.2.1",
+      "record_sha256": "db34252f3f73712254114a9828331a6442a7ce2b7117c75531e132a1f70f06f1"
+    },
+    {
+      "name": "nvidia-cuda-runtime-cu12",
+      "version": "12.9.79",
+      "record_sha256": "556510ffc043c9e0900c0c132c53547cbb7180c532547d8374c8caf21e8043b7"
+    },
+    {
+      "name": "onnx",
+      "version": "1.17.0",
+      "record_sha256": "c36de20aaffd5ed877259bd8a0f0723fdc9b11dfca36c9b652952c27d0a5df50"
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.20.1",
+      "record_sha256": "ab6f163c8f9068435fd3d2dede1709fa3c0568e6c1e3435d8cfdba6ac9a92d94"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "record_sha256": "194236f63fa503ef6bc832807d7f1a28f6b8c645a208880d557244ef4941adbc"
+    },
+    {
+      "name": "pip",
+      "version": "26.2.1",
+      "record_sha256": "e689b68dd5d4377d8b0ad69aedc79a5e137f6d31b7356cc212f18300367948ad"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "record_sha256": "e379d5857879273c36c745c7b4e498f4cd05432fd38bf58d3826d9d5f631a61e"
+    },
+    {
+      "name": "pyreadline3",
+      "version": "3.5.6",
+      "record_sha256": "6a9448e0df676707a9f2b468d25e646fa94e532104ae81378b41be87ce1ad8dd"
+    },
+    {
+      "name": "setuptools",
+      "version": "65.5.0",
+      "record_sha256": "7cb487a46647dde6c36180af0bb59ca831ef95aed8da35e8f9cf68ae0d1c2d39"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "record_sha256": "2b014a1c4ecc4a09d2c2a5203b313430af0f95927f2fb4d6b69286217d10f48e"
+    },
+    {
+      "name": "tensorrt_cu12",
+      "version": "10.13.3.9.post1",
+      "record_sha256": "078a708c3dae36792475c3aef185f593d52f0767c9a90aeb1e4081473ec9eea2"
+    },
+    {
+      "name": "tensorrt_cu12_bindings",
+      "version": "10.13.3.9.post1",
+      "record_sha256": "000d2453ae86c4fa6a7f313bc92e88b983eb1243824eae7602f97bf3f44d3fab"
+    },
+    {
+      "name": "tensorrt_cu12_libs",
+      "version": "10.13.3.9.post1",
+      "record_sha256": "6e82ce45c1429f3c32964fc091339ccb38f00b37c6ec7e156714562e4cbadafd"
+    },
+    {
+      "name": "torch",
+      "version": "2.8.0+cu129",
+      "record_sha256": "ca49eaaa83019e7ff8cb21fe3208697edd0aba6cd584a22b4b5a9c283bbf1048"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "record_sha256": "bef8a87e9866f1a161c8eb7a1b1c1af3a2d81b6cecf39368228972c0078d1988"
+    }
+  ]
+}

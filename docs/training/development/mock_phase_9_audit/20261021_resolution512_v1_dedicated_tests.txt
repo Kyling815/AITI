@@ -1,0 +1,9 @@
+post_test_development=true
+Software-contract verification only, NOT model-quality or TEST evidence.
+Initial dedicated core suite: 21 passed in 21.09s.
+Complete pretraining suite command:
+.venv/Scripts/python.exe -m pytest tests/test_mock_resolution512.py tests/test_mock_resolution512_artifacts.py -q
+Observed result BEFORE the full Phase9 run:
+28 passed in 19.25s
+Includes actual CPU512 NG backward/update, deterministic validation, eager RTX3050 FP32 NG+Good backward/update at B1, original Phase6 loss, exact initialization, letterbox/nearest/valid_pixels, TEST rejection, fail-before-update faults, OOM fail-closed, native512 artifacts and normalized count comparisons.
+No Phase9 trained weights or canonical TEST inference.

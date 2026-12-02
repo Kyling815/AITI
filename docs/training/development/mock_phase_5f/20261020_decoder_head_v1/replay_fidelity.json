@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "epochs_verified": 101,
+  "optimizer_steps": 400,
+  "snapshot_maps": [
+    {
+      "epoch": 0,
+      "max_abs_error": 0.0,
+      "bitwise_equal": true,
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05
+    },
+    {
+      "epoch": 10,
+      "max_abs_error": 0.0,
+      "bitwise_equal": true,
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05
+    },
+    {
+      "epoch": 25,
+      "max_abs_error": 0.0,
+      "bitwise_equal": true,
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05
+    },
+    {
+      "epoch": 50,
+      "max_abs_error": 0.0,
+      "bitwise_equal": true,
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05
+    },
+    {
+      "epoch": 75,
+      "max_abs_error": 0.0,
+      "bitwise_equal": true,
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05
+    },
+    {
+      "epoch": 100,
+      "max_abs_error": 0.0,
+      "bitwise_equal": true,
+      "absolute_tolerance": 1e-06,
+      "relative_tolerance": 1e-05
+    }
+  ],
+  "final_summary_matches": true,
+  "absolute_tolerance": 1e-06,
+  "relative_tolerance": 1e-05,
+  "all_epoch_summaries_bitwise_equal": true,
+  "frozen_batchnorm_unchanged": true,
+  "gradient_diagnostics_performed_before_pass": false
+}

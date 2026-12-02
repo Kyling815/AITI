@@ -1,0 +1,36 @@
+{
+  "declared_utc": "2026-10-21T03:51:54.029772+00:00",
+  "samples": [
+    {
+      "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+      "class_id": 1,
+      "class_name": "broken_or_loose_yarn"
+    },
+    {
+      "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+      "class_id": 3,
+      "class_name": "foreign_fiber"
+    }
+  ],
+  "scope": "Supplemental read-only comparison, declared during Phase9 training before final BEST selected; SAME2 unique canonical VALIDATION images, no performance ranking",
+  "baseline": "Separate frozen Phase6 BEST74 at native256; NEVER used to initialize/update/select Phase9",
+  "baseline_checkpoint_sha256": "d3c72c8f7219642cdb8265c33eb5bb92a652ecaeb40fa587fbd48ecc22fdbfc8",
+  "phase9": "Existing fixed BEST512 raw pre-head captures only; no additional Phase9 forward",
+  "near_boundary_radius": {
+    "phase6_256": 2,
+    "phase9_512": 4
+  },
+  "groups": "GT class vs valid target0 near boundary vs valid target0 general background",
+  "pixel_cap_per_group": 4096,
+  "pixel_selection": "All or evenly spaced sorted raster indices; deterministic",
+  "no_probe": true,
+  "no_backward": true,
+  "no_optimizer": true,
+  "test_forbidden": true,
+  "caution": "Native masks/feature spaces/logit scales differ; raw distances/variance/margins are descriptive, not calibrated acceptance or linear-separability proof",
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

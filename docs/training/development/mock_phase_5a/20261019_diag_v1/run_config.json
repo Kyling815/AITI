@@ -1,0 +1,157 @@
+{
+  "phase": "5A",
+  "purpose": "DIAGNOSTIC ONLY — NOT MODEL CANDIDATES",
+  "release_eligible": false,
+  "original_phase5_status": "FAILED",
+  "selected_samples": [
+    {
+      "sample_id": "fabric_001_01c8405588fe8435ecc0",
+      "fabric_id": "fabric_001",
+      "class_id": 0,
+      "class_name": "background",
+      "partition": "train",
+      "image_sha256": "62ad6344c5160ba9edcce8a084b69a3fe3d373abf601e936cb4d4a2f9ec4b4ea",
+      "mask_sha256": null,
+      "source_id": "source_sha256:9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b",
+      "source_sha256": "9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b"
+    },
+    {
+      "sample_id": "fabric_001_0ca688aa0f42449a856c",
+      "fabric_id": "fabric_001",
+      "class_id": 1,
+      "class_name": "broken_or_loose_yarn",
+      "partition": "train",
+      "image_sha256": "50c91e6ed54bf914a3f5951776183b8227efba6fcbea9bfd65a93f356ccb3f72",
+      "mask_sha256": "498f11b59afb534316e2eec34041c52ad68883728b2d365ec14fccd1e644dbce",
+      "source_id": "source_sha256:5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e",
+      "source_sha256": "5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e"
+    },
+    {
+      "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+      "fabric_id": "fabric_002",
+      "class_id": 2,
+      "class_name": "crease_or_pressure_line",
+      "partition": "train",
+      "image_sha256": "1c40ae64fca5fbaaaae3548980f0a29256804c18a1f5d19eb770b7ecf4084704",
+      "mask_sha256": "2cf4d3d32bf04c126a37c0fc099a7903e87921cf4c6e29af58eec7b456a19bf3",
+      "source_id": "source_sha256:5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1",
+      "source_sha256": "5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1"
+    },
+    {
+      "sample_id": "fabric_001_53791037d53d03429a13",
+      "fabric_id": "fabric_001",
+      "class_id": 3,
+      "class_name": "foreign_fiber",
+      "partition": "train",
+      "image_sha256": "5a2b3277a77788d8bcb96460549e805e4a2ac77509db5b9859f2ec3e77958823",
+      "mask_sha256": "935bb0e7b93e5d6aa09fbdbb0a69d278cfa64fe366bc67ac0dde6fa1fd2cf097",
+      "source_id": "source_sha256:9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286",
+      "source_sha256": "9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286"
+    }
+  ],
+  "original_config": {
+    "scope": "SOFTWARE / TINY TRAIN MEMORIZATION ONLY — NOT PRODUCTION THRESHOLDS",
+    "criteria_declared_before_training": {
+      "max_epochs": 100,
+      "loss_relative_reduction": 0.65,
+      "minimum_foreground_dice": 0.85,
+      "minimum_dice_gain": 0.5,
+      "minimum_foreground_iou": 0.75,
+      "minimum_ng_sample_dice": 0.75,
+      "minimum_present_class_dice": 0.75,
+      "maximum_good_foreground_fraction": 0.002,
+      "consecutive_epochs": 3
+    },
+    "input_size": 256,
+    "batch_size": 1,
+    "precision": "FP32",
+    "encoder_lr": 3e-05,
+    "decoder_lr": 0.0003,
+    "weight_decay": 0.01,
+    "class_weights": null,
+    "augmentation": false,
+    "amp": false,
+    "fp16": false,
+    "scheduler": null,
+    "focal_loss": false,
+    "checkpoint_saved": false,
+    "version": "20261019_tiny_v1",
+    "seed": 42,
+    "selected_samples": [
+      {
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "fabric_id": "fabric_001",
+        "class_id": 0,
+        "class_name": "background",
+        "partition": "train",
+        "image_sha256": "62ad6344c5160ba9edcce8a084b69a3fe3d373abf601e936cb4d4a2f9ec4b4ea",
+        "mask_sha256": null,
+        "source_id": "source_sha256:9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b",
+        "source_sha256": "9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b"
+      },
+      {
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "fabric_id": "fabric_001",
+        "class_id": 1,
+        "class_name": "broken_or_loose_yarn",
+        "partition": "train",
+        "image_sha256": "50c91e6ed54bf914a3f5951776183b8227efba6fcbea9bfd65a93f356ccb3f72",
+        "mask_sha256": "498f11b59afb534316e2eec34041c52ad68883728b2d365ec14fccd1e644dbce",
+        "source_id": "source_sha256:5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e",
+        "source_sha256": "5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e"
+      },
+      {
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "fabric_id": "fabric_002",
+        "class_id": 2,
+        "class_name": "crease_or_pressure_line",
+        "partition": "train",
+        "image_sha256": "1c40ae64fca5fbaaaae3548980f0a29256804c18a1f5d19eb770b7ecf4084704",
+        "mask_sha256": "2cf4d3d32bf04c126a37c0fc099a7903e87921cf4c6e29af58eec7b456a19bf3",
+        "source_id": "source_sha256:5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1",
+        "source_sha256": "5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1"
+      },
+      {
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "fabric_id": "fabric_001",
+        "class_id": 3,
+        "class_name": "foreign_fiber",
+        "partition": "train",
+        "image_sha256": "5a2b3277a77788d8bcb96460549e805e4a2ac77509db5b9859f2ec3e77958823",
+        "mask_sha256": "935bb0e7b93e5d6aa09fbdbb0a69d278cfa64fe366bc67ac0dde6fa1fd2cf097",
+        "source_id": "source_sha256:9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286",
+        "source_sha256": "9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286"
+      }
+    ],
+    "selection": "ascending TRAIN sample_id, one first Good; first 3 taxonomy foreground IDs, alternating preferred sorted fabric IDs",
+    "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+    "manifest_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+    "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+    "torch": "2.8.0+cu129",
+    "torchvision": "0.23.0+cu129",
+    "cuda_runtime": "12.9",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "code_sha256": {
+      "backend/app/ai/mock_tiny_overfit.py": "6a3778a37d13cc51fae01de6368f2ad5aa8bc105f279ebca501697666df4b5c4",
+      "scripts/run_mock_tiny_overfit.py": "b23e42b752f0315d4d58d5b5685ffa0fa8ef420ec33acc7680a357b9c29e00d0",
+      "backend/app/ai/mock_training_loop.py": "e8b0e1d3dcaa3042b88d56fbe78b8e45313c8185601b5a1828091b9c59e223b8",
+      "backend/app/ai/segmentation_model.py": "2070ec151678fc71fe1cac7b42ac69b92737944cd816333c1ffa7254bfde8e43"
+    }
+  },
+  "snapshot_epochs": [
+    0,
+    10,
+    25,
+    50,
+    75,
+    100
+  ],
+  "numeric_replay_atol": 1e-06,
+  "version": "20261019_diag_v1",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "source_sha256": {
+    "backend/app/ai/mock_tiny_diagnostics.py": "a878368b16bf6e810a571d0698785ef29de2105ef5f4304576627451b7ccf230",
+    "scripts/run_mock_tiny_diagnostics.py": "4cdb0cdc95ee3ff3bbac7ce5b6a4437572a8cd0c3fe83703a73a375700ee1042"
+  }
+}

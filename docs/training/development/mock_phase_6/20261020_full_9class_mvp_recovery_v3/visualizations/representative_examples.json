@@ -1,0 +1,202 @@
+{
+  "selection_rule": "For each GT-supported foreground class: first canonical VALIDATION sample by sample_id. First3 canonical Good. Additionally first3 exact-pixel-mismatch VALIDATION samples by sample_id (no worst/best ranking). Deduplicate; NEVER checkpoint selection.",
+  "examples": [
+    {
+      "sample_id": "fabric_001_0316d7c0c554c66a5e36",
+      "roles": [
+        "first_class_6",
+        "canonical_failure"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 485,
+      "predicted_foreground_pixels": 0,
+      "class_probability_maps": [
+        6
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_0316d7c0c554c66a5e36"
+    },
+    {
+      "sample_id": "fabric_001_26f21f0ca094861574c5",
+      "roles": [
+        "first_class_7",
+        "canonical_failure"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 263,
+      "predicted_foreground_pixels": 0,
+      "class_probability_maps": [
+        7
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_26f21f0ca094861574c5"
+    },
+    {
+      "sample_id": "fabric_001_29d624b13bb6124a7d3d",
+      "roles": [
+        "first_class_4",
+        "canonical_failure"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 109,
+      "predicted_foreground_pixels": 249,
+      "class_probability_maps": [
+        4
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_29d624b13bb6124a7d3d"
+    },
+    {
+      "sample_id": "fabric_001_306b5b7dfdf22556bba2",
+      "roles": [
+        "canonical_good"
+      ],
+      "partition": "validation",
+      "is_good": true,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 57,
+      "predicted_foreground_pixels": 57,
+      "class_probability_maps": [],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_306b5b7dfdf22556bba2"
+    },
+    {
+      "sample_id": "fabric_001_3a3eed722eaa71e35c37",
+      "roles": [
+        "first_class_2"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 483,
+      "predicted_foreground_pixels": 147,
+      "class_probability_maps": [
+        2
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_3a3eed722eaa71e35c37"
+    },
+    {
+      "sample_id": "fabric_001_3b59c3d5f6ef58da6000",
+      "roles": [
+        "first_class_8"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 493,
+      "predicted_foreground_pixels": 929,
+      "class_probability_maps": [
+        8
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_3b59c3d5f6ef58da6000"
+    },
+    {
+      "sample_id": "fabric_001_5488e8db57a6fb25eaf5",
+      "roles": [
+        "canonical_good"
+      ],
+      "partition": "validation",
+      "is_good": true,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 28,
+      "predicted_foreground_pixels": 28,
+      "class_probability_maps": [],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_5488e8db57a6fb25eaf5"
+    },
+    {
+      "sample_id": "fabric_001_60613438899b4befb3e6",
+      "roles": [
+        "canonical_good"
+      ],
+      "partition": "validation",
+      "is_good": true,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 0,
+      "predicted_foreground_pixels": 0,
+      "class_probability_maps": [],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_60613438899b4befb3e6"
+    },
+    {
+      "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+      "roles": [
+        "first_class_3"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 130,
+      "predicted_foreground_pixels": 53,
+      "class_probability_maps": [
+        3
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_688c12ea21b85b5a8ae3"
+    },
+    {
+      "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+      "roles": [
+        "first_class_1"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 67,
+      "predicted_foreground_pixels": 27,
+      "class_probability_maps": [
+        1
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_9f1efc3be9dcb6eb3808"
+    },
+    {
+      "sample_id": "fabric_001_ba30fbd53e98ad17e9bd",
+      "roles": [
+        "first_class_5"
+      ],
+      "partition": "validation",
+      "is_good": false,
+      "valid_pixels": 49152,
+      "mismatched_pixels": 546,
+      "predicted_foreground_pixels": 20,
+      "class_probability_maps": [
+        5
+      ],
+      "probability_scale": "Absolute0..1, padding gray/NPY0; any-FG map=sumP1..8, NOT an inference threshold",
+      "overlay_legend": "Class-colored predicted foreground blend; GT foreground boundary white; error map red for ANY class mismatch",
+      "directory": "visualizations/fabric_001_ba30fbd53e98ad17e9bd"
+    }
+  ],
+  "selected_sample_ids": [
+    "fabric_001_0316d7c0c554c66a5e36",
+    "fabric_001_26f21f0ca094861574c5",
+    "fabric_001_29d624b13bb6124a7d3d",
+    "fabric_001_306b5b7dfdf22556bba2",
+    "fabric_001_3a3eed722eaa71e35c37",
+    "fabric_001_3b59c3d5f6ef58da6000",
+    "fabric_001_5488e8db57a6fb25eaf5",
+    "fabric_001_60613438899b4befb3e6",
+    "fabric_001_688c12ea21b85b5a8ae3",
+    "fabric_001_9f1efc3be9dcb6eb3808",
+    "fabric_001_ba30fbd53e98ad17e9bd"
+  ]
+}

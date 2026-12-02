@@ -1,0 +1,150 @@
+[
+  {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "max_foreground_probability": 0.2596682608127594,
+    "derived_probability_margin_inside_gt": null,
+    "derived_probability_margin_max": -0.4806634783744812,
+    "epoch": 25,
+    "sample_id": "fabric_001_01c8405588fe8435ecc0",
+    "fabric_id": "fabric_001",
+    "source_class_id": 0,
+    "is_good": true,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 0,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": null,
+    "iou": null,
+    "recall": null,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49152,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "total": 0.0040710303001105785,
+    "cross_entropy": 0.016284121200442314,
+    "foreground_dice_loss": 0.0,
+    "foreground_probability_inside_gt": null,
+    "foreground_probability_outside_gt": 0.016016695648431778,
+    "finite_logits": true
+  },
+  {
+    "tp": 32,
+    "fp": 47,
+    "fn": 53,
+    "max_foreground_probability": 0.695993185043335,
+    "derived_probability_margin_inside_gt": -0.18672016263008118,
+    "derived_probability_margin_max": 0.3919863700866699,
+    "epoch": 25,
+    "sample_id": "fabric_001_0ca688aa0f42449a856c",
+    "fabric_id": "fabric_001",
+    "source_class_id": 1,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 85,
+    "predicted_foreground_pixels": 79,
+    "predicted_foreground_fraction": 0.0016072591145833333,
+    "dice": 0.3902439024390244,
+    "iou": 0.24242424242424243,
+    "recall": 0.3764705882352941,
+    "precision": 0.4050632911392405,
+    "confusion_matrix": [
+      [
+        49020,
+        47
+      ],
+      [
+        53,
+        32
+      ]
+    ],
+    "total": 0.7059912085533142,
+    "cross_entropy": 0.02155899442732334,
+    "foreground_dice_loss": 0.9341353178024292,
+    "foreground_probability_inside_gt": 0.4066399037837982,
+    "foreground_probability_outside_gt": 0.01895355060696602,
+    "finite_logits": true
+  },
+  {
+    "tp": 998,
+    "fp": 110,
+    "fn": 26,
+    "max_foreground_probability": 0.7662634253501892,
+    "derived_probability_margin_inside_gt": 0.3972969055175781,
+    "derived_probability_margin_max": 0.5325268507003784,
+    "epoch": 25,
+    "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+    "fabric_id": "fabric_002",
+    "source_class_id": 2,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 1024,
+    "predicted_foreground_pixels": 1108,
+    "predicted_foreground_fraction": 0.022542317708333332,
+    "dice": 0.9362101313320825,
+    "iou": 0.8800705467372134,
+    "recall": 0.974609375,
+    "precision": 0.9007220216606499,
+    "confusion_matrix": [
+      [
+        48018,
+        110
+      ],
+      [
+        26,
+        998
+      ]
+    ],
+    "total": 0.3558591306209564,
+    "cross_entropy": 0.02861676551401615,
+    "foreground_dice_loss": 0.4649398922920227,
+    "foreground_probability_inside_gt": 0.6986484527587891,
+    "foreground_probability_outside_gt": 0.019421875476837158,
+    "finite_logits": true
+  },
+  {
+    "tp": 0,
+    "fp": 0,
+    "fn": 53,
+    "max_foreground_probability": 0.25180482864379883,
+    "derived_probability_margin_inside_gt": -0.9400678277015686,
+    "derived_probability_margin_max": -0.49639034271240234,
+    "epoch": 25,
+    "sample_id": "fabric_001_53791037d53d03429a13",
+    "fabric_id": "fabric_001",
+    "source_class_id": 3,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 53,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": 0.0,
+    "iou": 0.0,
+    "recall": 0.0,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49099,
+        0
+      ],
+      [
+        53,
+        0
+      ]
+    ],
+    "total": 0.7521084547042847,
+    "cross_entropy": 0.0200270414352417,
+    "foreground_dice_loss": 0.9961355924606323,
+    "foreground_probability_inside_gt": 0.029966115951538086,
+    "foreground_probability_outside_gt": 0.01562921702861786,
+    "finite_logits": true
+  }
+]

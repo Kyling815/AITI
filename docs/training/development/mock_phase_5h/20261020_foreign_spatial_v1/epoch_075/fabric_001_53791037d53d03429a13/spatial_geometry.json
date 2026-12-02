@@ -1,0 +1,874 @@
+{
+  "epoch": 75,
+  "sample_id": "fabric_001_53791037d53d03429a13",
+  "mask_geometry": {
+    "hw": [
+      256,
+      256
+    ],
+    "foreground_area": 53,
+    "connected_components_8": 5,
+    "components": [
+      {
+        "id": 1,
+        "area": 33,
+        "bbox_xyxy_exclusive": [
+          207,
+          45,
+          239,
+          49
+        ]
+      },
+      {
+        "id": 2,
+        "area": 5,
+        "bbox_xyxy_exclusive": [
+          230,
+          187,
+          235,
+          188
+        ]
+      },
+      {
+        "id": 3,
+        "area": 6,
+        "bbox_xyxy_exclusive": [
+          223,
+          188,
+          229,
+          189
+        ]
+      },
+      {
+        "id": 4,
+        "area": 6,
+        "bbox_xyxy_exclusive": [
+          216,
+          189,
+          222,
+          190
+        ]
+      },
+      {
+        "id": 5,
+        "area": 3,
+        "bbox_xyxy_exclusive": [
+          212,
+          190,
+          215,
+          191
+        ]
+      }
+    ],
+    "component_size_distribution": {
+      "count": 5,
+      "mean": 10.6,
+      "std": 11.253443917308157,
+      "min": 3.0,
+      "median": 6.0,
+      "p05": 3.4,
+      "p95": 27.599999999999994,
+      "max": 33.0
+    },
+    "skeleton_pixels": 53,
+    "approximate_skeleton_graph_length_pixels": 51.65685424949238,
+    "skeleton_endpoint_count": 10,
+    "inside_edt": {
+      "count": 53,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "median": 1.0,
+      "p05": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "approximate_thickness_2edt": {
+      "count": 53,
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "median": 2.0,
+      "p05": 2.0,
+      "p95": 2.0,
+      "max": 2.0
+    },
+    "raster_width_proxy_2edt_minus1": {
+      "count": 53,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "median": 1.0,
+      "p05": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "skeleton_thickness_2edt": {
+      "count": 53,
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "median": 2.0,
+      "p05": 2.0,
+      "p95": 2.0,
+      "max": 2.0
+    },
+    "method": {
+      "replay_float_atol": 1e-06,
+      "replay_float_rtol": 1e-05,
+      "raw_logits_atol": 1e-06,
+      "raw_logits_rtol": 1e-05,
+      "counts_ids_nulls_bools_sampler": "EXACT",
+      "all_epoch_rows": 101,
+      "standard_epochs": [
+        0,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "retrospective_epoch": 86,
+      "primary_epoch": 100,
+      "connectivity": "8-neighbor for GT/prediction components",
+      "boundary": "Inner GT boundary: GT minus 4-neighbor erosion; pixel-center distance; boundary distance=0",
+      "skeleton": "Deterministic two-subiteration Zhang-Suen raster thinning; 8-neighbor graph edge length approximation",
+      "thickness": "2*inside Euclidean EDT (pixel-center convention); also report max(1,2*EDT-1) raster width proxy",
+      "thin_region": "Inside EDT <= 1.5 pixels, predeclared descriptive bin, not an acceptance threshold",
+      "endpoint_region": "Distance <=2 training pixels from skeleton degree<=1 endpoints",
+      "fp_distance_bins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        10,
+        1000000
+      ],
+      "multiscale": "Fractional area coverage>0 conservatively intersects GT/TP/FN. Weighted centroids by area coverage. Pure non-GT excludes every GT-intersecting cell. TP/FN may overlap; report mixed cells. Not a receptive-field attribution.",
+      "gradient": "Exact first-order original loss dL/dlogits detached, output-region chain rule partition; no new training loss, backward or optimizer updates.",
+      "gradient_targets": [
+        "prehead_identity",
+        "decoder.4",
+        "decoder.3",
+        "encoder.layer4.1",
+        "head.weight",
+        "head.bias"
+      ],
+      "empty_policy": "Empty region: count 0 and null statistics/gradient. No perfect metric or invented separation.",
+      "interpolation": "Observe unchanged bilinear align_corners=False; geometric GT coverage proxy is NOT prediction/post-processing or causal proof.",
+      "no_second_intervention": true,
+      "phase6_started": false
+    }
+  },
+  "regions": {
+    "TP": {
+      "pixels": 19,
+      "distance_to_gt_boundary": {
+        "count": 19,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "distance_to_gt_skeleton": {
+        "count": 19,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "inside_edt": {
+        "count": 19,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "endpoint_distance": {
+        "count": 19,
+        "mean": 0.8947368421052632,
+        "std": 0.7877173445839877,
+        "min": 0.0,
+        "median": 1.0,
+        "p05": 0.0,
+        "p95": 2.0,
+        "max": 2.0
+      },
+      "near_endpoint_fraction": 1.0
+    },
+    "FN": {
+      "pixels": 34,
+      "distance_to_gt_boundary": {
+        "count": 34,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "distance_to_gt_skeleton": {
+        "count": 34,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "inside_edt": {
+        "count": 34,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "endpoint_distance": {
+        "count": 34,
+        "mean": 7.527279471828019,
+        "std": 4.849384944632854,
+        "min": 0.0,
+        "median": 7.566662780082012,
+        "p05": 0.0,
+        "p95": 15.033296378372908,
+        "max": 15.132745950421556
+      },
+      "near_endpoint_fraction": 0.20588235294117646
+    },
+    "FP": {
+      "pixels": 30,
+      "distance_to_gt_boundary": {
+        "count": 30,
+        "mean": 1.0333333333333334,
+        "std": 0.17950549357115014,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 2.0
+      },
+      "distance_to_gt_skeleton": {
+        "count": 30,
+        "mean": 1.0333333333333334,
+        "std": 0.17950549357115014,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 2.0
+      },
+      "inside_edt": null,
+      "endpoint_distance": {
+        "count": 30,
+        "mean": 1.5146106765494285,
+        "std": 0.5221313677123295,
+        "min": 1.0,
+        "median": 1.4142135623730951,
+        "p05": 1.0,
+        "p95": 2.23606797749979,
+        "max": 2.23606797749979
+      },
+      "near_endpoint_fraction": 0.7
+    },
+    "TN": {
+      "pixels": 49069,
+      "distance_to_gt_boundary": {
+        "count": 49069,
+        "mean": 99.18293563599228,
+        "std": 60.53436380155136,
+        "min": 1.0,
+        "median": 91.0494371207203,
+        "p05": 13.152946437965905,
+        "p95": 201.00149252807776,
+        "max": 221.74083972060717
+      },
+      "distance_to_gt_skeleton": {
+        "count": 49069,
+        "mean": 99.18293563599228,
+        "std": 60.53436380155136,
+        "min": 1.0,
+        "median": 91.0494371207203,
+        "p05": 13.152946437965905,
+        "p95": 201.00149252807776,
+        "max": 221.74083972060717
+      },
+      "inside_edt": null,
+      "endpoint_distance": {
+        "count": 49069,
+        "mean": 99.31433939703236,
+        "std": 60.36576024165268,
+        "min": 1.0,
+        "median": 91.0494371207203,
+        "p05": 14.142135623730951,
+        "p95": 201.00149252807776,
+        "max": 221.74083972060717
+      },
+      "near_endpoint_fraction": 0.001324665267276692
+    }
+  },
+  "strata": {
+    "boundary": {
+      "gt_pixels": 53,
+      "tp": 19,
+      "fn": 34,
+      "tp_rate": 0.3584905660377358,
+      "fn_rate": 0.6415094339622641
+    },
+    "interior": {
+      "gt_pixels": 0,
+      "tp": 0,
+      "fn": 0,
+      "tp_rate": null,
+      "fn_rate": null
+    },
+    "thin_edt_le_1p5": {
+      "gt_pixels": 53,
+      "tp": 19,
+      "fn": 34,
+      "tp_rate": 0.3584905660377358,
+      "fn_rate": 0.6415094339622641
+    },
+    "thicker_edt_gt_1p5": {
+      "gt_pixels": 0,
+      "tp": 0,
+      "fn": 0,
+      "tp_rate": null,
+      "fn_rate": null
+    },
+    "endpoint_within_2px": {
+      "gt_pixels": 26,
+      "tp": 19,
+      "fn": 7,
+      "tp_rate": 0.7307692307692307,
+      "fn_rate": 0.2692307692307692
+    }
+  },
+  "prediction_components": [
+    {
+      "id": 1,
+      "area": 49,
+      "bbox_xyxy_exclusive": [
+        213,
+        187,
+        236,
+        192
+      ],
+      "gt_overlap_pixels": 19,
+      "fp_pixels": 30,
+      "minimum_distance_to_gt": 0.0
+    }
+  ],
+  "gt_component_detection": [
+    {
+      "id": 1,
+      "area": 33,
+      "bbox_xyxy_exclusive": [
+        207,
+        45,
+        239,
+        49
+      ],
+      "tp": 0,
+      "fn": 33,
+      "recall": 0.0
+    },
+    {
+      "id": 2,
+      "area": 5,
+      "bbox_xyxy_exclusive": [
+        230,
+        187,
+        235,
+        188
+      ],
+      "tp": 5,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "id": 3,
+      "area": 6,
+      "bbox_xyxy_exclusive": [
+        223,
+        188,
+        229,
+        189
+      ],
+      "tp": 6,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "id": 4,
+      "area": 6,
+      "bbox_xyxy_exclusive": [
+        216,
+        189,
+        222,
+        190
+      ],
+      "tp": 6,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "id": 5,
+      "area": 3,
+      "bbox_xyxy_exclusive": [
+        212,
+        190,
+        215,
+        191
+      ],
+      "tp": 2,
+      "fn": 1,
+      "recall": 0.6666666666666666
+    }
+  ],
+  "fp_distance_to_gt_histogram": [
+    {
+      "distance_gt_gt": 0,
+      "distance_gt_le": 1,
+      "pixels": 29
+    },
+    {
+      "distance_gt_gt": 1,
+      "distance_gt_le": 2,
+      "pixels": 1
+    },
+    {
+      "distance_gt_gt": 2,
+      "distance_gt_le": 3,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 3,
+      "distance_gt_le": 5,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 5,
+      "distance_gt_le": 10,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 10,
+      "distance_gt_le": 1000000,
+      "pixels": 0
+    }
+  ],
+  "fp_within_1px_fraction": 0.9666666666666667,
+  "fp_within_2px_fraction": 1.0,
+  "no_prediction_postprocessing": true,
+  "source_component_training_detection": [
+    {
+      "source_component": 1,
+      "pixels": 33,
+      "tp": 0,
+      "fn": 33
+    },
+    {
+      "source_component": 2,
+      "pixels": 20,
+      "tp": 19,
+      "fn": 1
+    }
+  ],
+  "last_interpolation_geometric_support_proxy": {
+    "TP": {
+      "count": 19,
+      "mean": 0.3248355263157895,
+      "std": 0.05354875196085429,
+      "min": 0.234375,
+      "median": 0.328125,
+      "p05": 0.234375,
+      "p95": 0.375,
+      "max": 0.375
+    },
+    "FN": {
+      "count": 34,
+      "mean": 0.36534926470588236,
+      "std": 0.06431361135931482,
+      "min": 0.234375,
+      "median": 0.375,
+      "p05": 0.26484375,
+      "p95": 0.515625,
+      "max": 0.515625
+    },
+    "FP": {
+      "count": 30,
+      "mean": 0.1984375,
+      "std": 0.10404810961561642,
+      "min": 0.046875,
+      "median": 0.140625,
+      "p05": 0.0921875,
+      "p95": 0.375,
+      "max": 0.375
+    },
+    "TN": {
+      "count": 49069,
+      "mean": 0.0005798594835843404,
+      "std": 0.011664727814762025,
+      "min": 0.0,
+      "median": 0.0,
+      "p05": 0.0,
+      "p95": 0.0,
+      "max": 0.515625
+    }
+  },
+  "tp_fn_fp_coordinates_yx": {
+    "TP": [
+      [
+        187,
+        230
+      ],
+      [
+        187,
+        231
+      ],
+      [
+        187,
+        232
+      ],
+      [
+        187,
+        233
+      ],
+      [
+        187,
+        234
+      ],
+      [
+        188,
+        223
+      ],
+      [
+        188,
+        224
+      ],
+      [
+        188,
+        225
+      ],
+      [
+        188,
+        226
+      ],
+      [
+        188,
+        227
+      ],
+      [
+        188,
+        228
+      ],
+      [
+        189,
+        216
+      ],
+      [
+        189,
+        217
+      ],
+      [
+        189,
+        218
+      ],
+      [
+        189,
+        219
+      ],
+      [
+        189,
+        220
+      ],
+      [
+        189,
+        221
+      ],
+      [
+        190,
+        213
+      ],
+      [
+        190,
+        214
+      ]
+    ],
+    "FN": [
+      [
+        45,
+        207
+      ],
+      [
+        45,
+        208
+      ],
+      [
+        45,
+        209
+      ],
+      [
+        45,
+        210
+      ],
+      [
+        45,
+        211
+      ],
+      [
+        45,
+        212
+      ],
+      [
+        45,
+        213
+      ],
+      [
+        46,
+        214
+      ],
+      [
+        46,
+        215
+      ],
+      [
+        46,
+        216
+      ],
+      [
+        46,
+        217
+      ],
+      [
+        46,
+        218
+      ],
+      [
+        46,
+        219
+      ],
+      [
+        46,
+        220
+      ],
+      [
+        46,
+        221
+      ],
+      [
+        46,
+        222
+      ],
+      [
+        47,
+        222
+      ],
+      [
+        47,
+        223
+      ],
+      [
+        47,
+        224
+      ],
+      [
+        47,
+        225
+      ],
+      [
+        47,
+        226
+      ],
+      [
+        47,
+        227
+      ],
+      [
+        47,
+        228
+      ],
+      [
+        47,
+        229
+      ],
+      [
+        47,
+        230
+      ],
+      [
+        48,
+        231
+      ],
+      [
+        48,
+        232
+      ],
+      [
+        48,
+        233
+      ],
+      [
+        48,
+        234
+      ],
+      [
+        48,
+        235
+      ],
+      [
+        48,
+        236
+      ],
+      [
+        48,
+        237
+      ],
+      [
+        48,
+        238
+      ],
+      [
+        190,
+        212
+      ]
+    ],
+    "FP": [
+      [
+        187,
+        225
+      ],
+      [
+        187,
+        226
+      ],
+      [
+        187,
+        227
+      ],
+      [
+        187,
+        228
+      ],
+      [
+        187,
+        229
+      ],
+      [
+        187,
+        235
+      ],
+      [
+        188,
+        218
+      ],
+      [
+        188,
+        219
+      ],
+      [
+        188,
+        220
+      ],
+      [
+        188,
+        221
+      ],
+      [
+        188,
+        222
+      ],
+      [
+        188,
+        229
+      ],
+      [
+        188,
+        230
+      ],
+      [
+        188,
+        231
+      ],
+      [
+        188,
+        232
+      ],
+      [
+        188,
+        233
+      ],
+      [
+        189,
+        215
+      ],
+      [
+        189,
+        222
+      ],
+      [
+        189,
+        223
+      ],
+      [
+        189,
+        224
+      ],
+      [
+        189,
+        225
+      ],
+      [
+        189,
+        226
+      ],
+      [
+        189,
+        227
+      ],
+      [
+        190,
+        215
+      ],
+      [
+        190,
+        216
+      ],
+      [
+        190,
+        217
+      ],
+      [
+        190,
+        218
+      ],
+      [
+        190,
+        219
+      ],
+      [
+        190,
+        220
+      ],
+      [
+        191,
+        216
+      ]
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "baseline_artifacts": [
+    {
+      "path": "docs/training/development/mock_phase_11/baseline_2023_unsupervised",
+      "result_sha256": "55c27ee42a0bd3230aae4c3973a8924fc593c90e81f28bd3d66ea11def8e152c",
+      "maps_sha256": "8739bf1075c23950a76a2aa3da0a8049dbab8a1be18df1e95662e7545c44a06f"
+    },
+    {
+      "path": "docs/training/development/mock_phase_11/baseline_2021_dcnn_svm/seed42",
+      "result_sha256": "524945b02ca5dfc45aeb5abd5ee6330c6fcbc519c8e5346bbdf49b4f692a06d0",
+      "maps_sha256": "51d39deec10f86210806cf33366599278c0a5e175153fd76fef023c1fe5ead81"
+    },
+    {
+      "path": "docs/training/development/mock_phase_11/baseline_2021_dcnn_svm/seed1337",
+      "result_sha256": "4bbeb7746cb6a827152330ee5d5c9d30dada3fc53d6850bba19de1df23adc03f",
+      "maps_sha256": "49199da1c27daed3fd88df71fd6a404e486d3e652de68656cb6166f9a8c1e567"
+    },
+    {
+      "path": "docs/training/development/mock_phase_11/baseline_2021_dcnn_svm/seed2026",
+      "result_sha256": "2f21d6e1603f6802bea84588bfdcd8620751e6f31cc70a8ffc76f51ecac2a178",
+      "maps_sha256": "5cd31126408822e1862abf11e1e873da5014123a31199e7a9f608bdc4d1d4dfd"
+    }
+  ],
+  "independent_binary_metric_recompute": true,
+  "all_three_b_seeds_independent_initialization": true,
+  "same_train_patch_pool": true,
+  "all_three_proposed_fixed_best_parity": true,
+  "train_only_references_and_calibration": true,
+  "no_model_inference_in_audit": true,
+  "canonical_test_used": false,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

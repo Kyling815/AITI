@@ -1,0 +1,52 @@
+{
+  "created_utc": "2026-10-21T09:21:13.349090+00:00",
+  "reason": "Explicit user request: rerun phase10",
+  "request_attachment_sha256": "ed7856e324ccce52318bf7360c6d172b454673243df4f5832d514327210444b7",
+  "previous_attempt": "docs/training/development/mock_phase_10/20261021_multiseed512_v1",
+  "previous_status": {
+    "version": "20261021_multiseed512_v1",
+    "pid": 14872,
+    "started_utc": "2026-10-21T06:55:27.384847+00:00",
+    "seeds": [
+      1337,
+      2026
+    ],
+    "completed_seeds": [],
+    "seed42_rerun": false,
+    "automatic_retries": 0,
+    "best_seed_selected": false,
+    "post_test_development": true,
+    "mock_only": true,
+    "production_eligible": false,
+    "test_evaluated": false,
+    "phase11_started": false,
+    "stage": "TRAINING_FAILED",
+    "current_seed": 1337,
+    "training_returncode": 1073807364
+  },
+  "completed_epochs_seed1337": 27,
+  "seed2026_started": false,
+  "observation": "Log stops mid epoch28, no Python traceback or CUDA OOM record observed; exit code only, cause not inferred.",
+  "preserved": true,
+  "old_history_sha256": "1e9c09bb3f4ffb92e5984f30e7c605da8d008e0761bbbbd46aa4b442ddc7b894",
+  "old_log_sha256": "f82102d8a6d212b0cb0181f5dc87e3a1e353a8990d51ab532b862215667d464d",
+  "fresh_seed1337_initial_state_matches_old_initial": true,
+  "fresh_state_sha256": "ce565ae900023f0749dc65f722b666f982e2dff532b3c51a68f12f8592fd7ec3",
+  "initialization_only_no_forward": true,
+  "restart_from_epoch0": true,
+  "resume_from_checkpoint": false,
+  "seed42_rerun": false,
+  "additional_independent_seed_count": 0,
+  "partial_run_excluded_reason": "Incomplete interrupted attempt; explicit restart request, not quality-based seed selection",
+  "learning_configuration_changed": false,
+  "metadata_only_changes": [
+    "Allow explicit rerun output version suffix",
+    "Protect old interrupted attempt in new snapshot",
+    "Report actual rerun test evidence"
+  ],
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

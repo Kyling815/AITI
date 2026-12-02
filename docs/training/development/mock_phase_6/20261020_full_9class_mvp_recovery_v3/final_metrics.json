@@ -1,0 +1,622 @@
+{
+  "partition": "validation",
+  "epoch": 100,
+  "samples": 38,
+  "sample_order": [
+    "fabric_001_0316d7c0c554c66a5e36",
+    "fabric_001_26f21f0ca094861574c5",
+    "fabric_001_29d624b13bb6124a7d3d",
+    "fabric_001_306b5b7dfdf22556bba2",
+    "fabric_001_3a3eed722eaa71e35c37",
+    "fabric_001_3b59c3d5f6ef58da6000",
+    "fabric_001_5488e8db57a6fb25eaf5",
+    "fabric_001_5df4555159783e614948",
+    "fabric_001_60613438899b4befb3e6",
+    "fabric_001_617d600aeb9b7d3be79f",
+    "fabric_001_688c12ea21b85b5a8ae3",
+    "fabric_001_9f1efc3be9dcb6eb3808",
+    "fabric_001_a83a5ac14c625b9582e7",
+    "fabric_001_b6f7f65717feff39ba28",
+    "fabric_001_ba30fbd53e98ad17e9bd",
+    "fabric_001_bba7e17511bf1f88649c",
+    "fabric_001_d2d3427c6bf3f5dd334f",
+    "fabric_001_d4b29beccf9f3af5d15d",
+    "fabric_002_04c354b471c589b58b9a",
+    "fabric_002_06cbb32d5ada23fa9b78",
+    "fabric_002_3ecd5649021883a107fb",
+    "fabric_002_5156a09d74bc86d727cd",
+    "fabric_002_617626f8097c09e4e8cd",
+    "fabric_002_6ebc5a33aadf5c983a79",
+    "fabric_002_7d0589b14e00db5e1cab",
+    "fabric_002_8557c9efcc41cd0a670f",
+    "fabric_002_8a73e6991683844a8683",
+    "fabric_002_8c29a03dadaa0c2f9589",
+    "fabric_002_969bf333950d721aeefc",
+    "fabric_002_a20aeed5e7f2d7ad49a1",
+    "fabric_002_acb2b97d1653e8738792",
+    "fabric_002_b8474450bc4c93e7ee3d",
+    "fabric_002_c108d562ffa824d20fa0",
+    "fabric_002_c24189158778d152c3b9",
+    "fabric_002_cd7a659915d4ee256e18",
+    "fabric_002_f2da675c8671ecf34535",
+    "fabric_002_f36c0b3a536d3f7e0237",
+    "fabric_002_f3963eea9402fc6e0019"
+  ],
+  "losses": {
+    "total": 0.19327093348290778,
+    "cross_entropy": 0.0224672005451315,
+    "foreground_dice_loss": 0.3640746693862112
+  },
+  "metrics": {
+    "confusion_matrix": [
+      [
+        1858203,
+        0,
+        1329,
+        0,
+        11,
+        94,
+        27,
+        335,
+        35
+      ],
+      [
+        160,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        300,
+        0,
+        852,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        154,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        281,
+        20,
+        0,
+        164,
+        0
+      ],
+      [
+        938,
+        0,
+        151,
+        0,
+        0,
+        261,
+        0,
+        0,
+        0
+      ],
+      [
+        562,
+        0,
+        0,
+        0,
+        0,
+        0,
+        353,
+        0,
+        55
+      ],
+      [
+        292,
+        0,
+        41,
+        0,
+        145,
+        27,
+        0,
+        319,
+        0
+      ],
+      [
+        508,
+        0,
+        0,
+        0,
+        0,
+        0,
+        73,
+        0,
+        2085
+      ]
+    ],
+    "valid_pixels": 1867776,
+    "pixel_accuracy": 0.9970970823053729,
+    "mean_iou_present": 0.36339673539899703,
+    "mean_dice_present": 0.46094685290497,
+    "foreground_mean_iou_present": 0.2841397740446354,
+    "foreground_mean_dice_present": 0.3937246359537757,
+    "per_class": {
+      "background": {
+        "iou": 0.9974524262338904,
+        "dice": 0.9987245885145245,
+        "precision": 0.9984337371407939,
+        "recall": 0.9990156093920863,
+        "target_pixels": 1860034,
+        "predicted_pixels": 1861118,
+        "f1": 0.9987245885145245,
+        "class_id": 0,
+        "support": 1860034
+      },
+      "broken_or_loose_yarn": {
+        "iou": 0.0,
+        "dice": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "target_pixels": 160,
+        "predicted_pixels": 0,
+        "f1": 0.0,
+        "class_id": 1,
+        "support": 160
+      },
+      "crease_or_pressure_line": {
+        "iou": 0.31874298540965207,
+        "dice": 0.48340425531914893,
+        "precision": 0.359039190897598,
+        "recall": 0.7395833333333334,
+        "target_pixels": 1152,
+        "predicted_pixels": 2373,
+        "f1": 0.48340425531914893,
+        "class_id": 2,
+        "support": 1152
+      },
+      "foreign_fiber": {
+        "iou": 0.0,
+        "dice": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "target_pixels": 154,
+        "predicted_pixels": 0,
+        "f1": 0.0,
+        "class_id": 3,
+        "support": 154
+      },
+      "hole_or_cut": {
+        "iou": 0.4517684887459807,
+        "dice": 0.6223698781838317,
+        "precision": 0.6430205949656751,
+        "recall": 0.6030042918454935,
+        "target_pixels": 466,
+        "predicted_pixels": 437,
+        "f1": 0.6223698781838317,
+        "class_id": 4,
+        "support": 466
+      },
+      "missing_structure_or_loop": {
+        "iou": 0.1750503018108652,
+        "dice": 0.2979452054794521,
+        "precision": 0.6492537313432836,
+        "recall": 0.19333333333333333,
+        "target_pixels": 1350,
+        "predicted_pixels": 402,
+        "f1": 0.2979452054794521,
+        "class_id": 5,
+        "support": 1350
+      },
+      "scratch_or_abrasion": {
+        "iou": 0.3299065420560748,
+        "dice": 0.4961349262122277,
+        "precision": 0.7792494481236203,
+        "recall": 0.36391752577319586,
+        "target_pixels": 970,
+        "predicted_pixels": 453,
+        "f1": 0.4961349262122277,
+        "class_id": 6,
+        "support": 970
+      },
+      "stain_or_oil": {
+        "iou": 0.24111866969009826,
+        "dice": 0.38855054811205847,
+        "precision": 0.3899755501222494,
+        "recall": 0.3871359223300971,
+        "target_pixels": 824,
+        "predicted_pixels": 818,
+        "f1": 0.38855054811205847,
+        "class_id": 7,
+        "support": 824
+      },
+      "texture_distortion": {
+        "iou": 0.7565312046444121,
+        "dice": 0.8613922743234869,
+        "precision": 0.9586206896551724,
+        "recall": 0.7820705176294074,
+        "target_pixels": 2666,
+        "predicted_pixels": 2175,
+        "f1": 0.8613922743234869,
+        "class_id": 8,
+        "support": 2666
+      }
+    },
+    "absent_class_policy": "absent in target AND prediction: null; false-positive-only: Dice/IoU/F1=0, recall=null",
+    "macro_recall": 0.38363061553060757,
+    "macro_precision": 0.6298598675179331,
+    "macro_f1": 0.3937246359537757,
+    "mean_iou": 0.2841397740446354,
+    "mean_dice": 0.3937246359537757,
+    "macro_scope": "foreground IDs 1..8; skip undefined denominators per metric; background reported separately",
+    "macro_foreground_precision": 0.6298598675179331,
+    "macro_foreground_recall": 0.38363061553060757,
+    "macro_foreground_f1": 0.3937246359537757,
+    "macro_foreground_dice": 0.3937246359537757,
+    "macro_foreground_iou": 0.2841397740446354,
+    "micro_foreground_dice": 0.5765277777777778,
+    "micro_foreground_iou": 0.4050151234266758,
+    "micro_policy": "Multiclass micro TP=sum diagonal1..8; class confusions contribute both FP and FN, NOT binary any-defect IoU.",
+    "collapse": {
+      "predicted_class_histogram": [
+        1861118,
+        0,
+        2373,
+        0,
+        437,
+        402,
+        453,
+        818,
+        2175
+      ],
+      "foreground_classes_predicted": 6,
+      "predicted_foreground_class_ids": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_foreground_class_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_classes_recall_gt0": 6,
+      "gt_present_classes_dice_gt0": 6,
+      "flags": [
+        "PARTIAL_CLASS_COLLAPSE"
+      ],
+      "policy": "Coverage flags only: zero predictedFG, exactly1 predictedFG, or any GT class not recovered. No invented fraction/production threshold; full histogram and per-class metrics retained."
+    },
+    "macro_defined_class_counts": {
+      "precision": 6,
+      "recall": 8,
+      "f1": 8,
+      "dice": 8,
+      "iou": 8
+    }
+  },
+  "good_images": {
+    "images": 15,
+    "per_image": [
+      {
+        "sample_id": "fabric_001_306b5b7dfdf22556bba2",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 121,
+        "predicted_foreground_fraction": 0.0024617513020833335,
+        "dominant_false_foreground_class_id": 2,
+        "dominant_false_foreground_class": "crease_or_pressure_line",
+        "predicted_class_histogram": [
+          49031,
+          0,
+          121,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_001_5488e8db57a6fb25eaf5",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 104,
+        "predicted_foreground_fraction": 0.0021158854166666665,
+        "dominant_false_foreground_class_id": 2,
+        "dominant_false_foreground_class": "crease_or_pressure_line",
+        "predicted_class_histogram": [
+          49048,
+          0,
+          104,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_001_60613438899b4befb3e6",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_001_b6f7f65717feff39ba28",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 88,
+        "predicted_foreground_fraction": 0.0017903645833333333,
+        "dominant_false_foreground_class_id": 2,
+        "dominant_false_foreground_class": "crease_or_pressure_line",
+        "predicted_class_histogram": [
+          49064,
+          0,
+          88,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_001_bba7e17511bf1f88649c",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_001_d2d3427c6bf3f5dd334f",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 29,
+        "predicted_foreground_fraction": 0.0005900065104166666,
+        "dominant_false_foreground_class_id": 2,
+        "dominant_false_foreground_class": "crease_or_pressure_line",
+        "predicted_class_histogram": [
+          49123,
+          0,
+          29,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_001_d4b29beccf9f3af5d15d",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 3,
+        "predicted_foreground_fraction": 6.103515625e-05,
+        "dominant_false_foreground_class_id": 2,
+        "dominant_false_foreground_class": "crease_or_pressure_line",
+        "predicted_class_histogram": [
+          49149,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_04c354b471c589b58b9a",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_7d0589b14e00db5e1cab",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_8a73e6991683844a8683",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_8c29a03dadaa0c2f9589",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_969bf333950d721aeefc",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_c24189158778d152c3b9",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_f2da675c8671ecf34535",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sample_id": "fabric_002_f36c0b3a536d3f7e0237",
+        "valid_pixels": 49152,
+        "predicted_foreground_pixels": 0,
+        "predicted_foreground_fraction": 0.0,
+        "dominant_false_foreground_class_id": null,
+        "dominant_false_foreground_class": null,
+        "predicted_class_histogram": [
+          49152,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "mean": 0.0004679361979166667,
+    "median": 0.0,
+    "p95": 0.0022196451822916663,
+    "maximum": 0.0024617513020833335,
+    "production_false_alarm_threshold": null
+  },
+  "optimizer_steps": 0,
+  "finite_gradient_parameter_tensors": 0,
+  "fp32": true,
+  "normalization_count": 1,
+  "validation_no_grad_verified": true,
+  "metric_state": "fixed-weight full unaugmented VALIDATION",
+  "software_smoke_only": false
+}

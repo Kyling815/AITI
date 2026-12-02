@@ -1,0 +1,1135 @@
+{
+  "epoch": 50,
+  "sample_id": "fabric_001_0ca688aa0f42449a856c",
+  "mask_geometry": {
+    "hw": [
+      256,
+      256
+    ],
+    "foreground_area": 85,
+    "connected_components_8": 1,
+    "components": [
+      {
+        "id": 1,
+        "area": 85,
+        "bbox_xyxy_exclusive": [
+          106,
+          134,
+          153,
+          151
+        ]
+      }
+    ],
+    "component_size_distribution": {
+      "count": 1,
+      "mean": 85.0,
+      "std": 0.0,
+      "min": 85.0,
+      "median": 85.0,
+      "p05": 85.0,
+      "p95": 85.0,
+      "max": 85.0
+    },
+    "skeleton_pixels": 46,
+    "approximate_skeleton_graph_length_pixels": 51.21320343559643,
+    "skeleton_endpoint_count": 2,
+    "inside_edt": {
+      "count": 85,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "median": 1.0,
+      "p05": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "approximate_thickness_2edt": {
+      "count": 85,
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "median": 2.0,
+      "p05": 2.0,
+      "p95": 2.0,
+      "max": 2.0
+    },
+    "raster_width_proxy_2edt_minus1": {
+      "count": 85,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "median": 1.0,
+      "p05": 1.0,
+      "p95": 1.0,
+      "max": 1.0
+    },
+    "skeleton_thickness_2edt": {
+      "count": 46,
+      "mean": 2.0,
+      "std": 0.0,
+      "min": 2.0,
+      "median": 2.0,
+      "p05": 2.0,
+      "p95": 2.0,
+      "max": 2.0
+    },
+    "method": {
+      "replay_float_atol": 1e-06,
+      "replay_float_rtol": 1e-05,
+      "raw_logits_atol": 1e-06,
+      "raw_logits_rtol": 1e-05,
+      "counts_ids_nulls_bools_sampler": "EXACT",
+      "all_epoch_rows": 101,
+      "standard_epochs": [
+        0,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "retrospective_epoch": 86,
+      "primary_epoch": 100,
+      "connectivity": "8-neighbor for GT/prediction components",
+      "boundary": "Inner GT boundary: GT minus 4-neighbor erosion; pixel-center distance; boundary distance=0",
+      "skeleton": "Deterministic two-subiteration Zhang-Suen raster thinning; 8-neighbor graph edge length approximation",
+      "thickness": "2*inside Euclidean EDT (pixel-center convention); also report max(1,2*EDT-1) raster width proxy",
+      "thin_region": "Inside EDT <= 1.5 pixels, predeclared descriptive bin, not an acceptance threshold",
+      "endpoint_region": "Distance <=2 training pixels from skeleton degree<=1 endpoints",
+      "fp_distance_bins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        10,
+        1000000
+      ],
+      "multiscale": "Fractional area coverage>0 conservatively intersects GT/TP/FN. Weighted centroids by area coverage. Pure non-GT excludes every GT-intersecting cell. TP/FN may overlap; report mixed cells. Not a receptive-field attribution.",
+      "gradient": "Exact first-order original loss dL/dlogits detached, output-region chain rule partition; no new training loss, backward or optimizer updates.",
+      "gradient_targets": [
+        "prehead_identity",
+        "decoder.4",
+        "decoder.3",
+        "encoder.layer4.1",
+        "head.weight",
+        "head.bias"
+      ],
+      "empty_policy": "Empty region: count 0 and null statistics/gradient. No perfect metric or invented separation.",
+      "interpolation": "Observe unchanged bilinear align_corners=False; geometric GT coverage proxy is NOT prediction/post-processing or causal proof.",
+      "no_second_intervention": true,
+      "phase6_started": false
+    }
+  },
+  "regions": {
+    "TP": {
+      "pixels": 85,
+      "distance_to_gt_boundary": {
+        "count": 85,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "distance_to_gt_skeleton": {
+        "count": 85,
+        "mean": 0.4636966301455658,
+        "std": 0.505542946232824,
+        "min": 0.0,
+        "median": 0.0,
+        "p05": 0.0,
+        "p95": 1.0,
+        "max": 1.4142135623730951
+      },
+      "inside_edt": {
+        "count": 85,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "endpoint_distance": {
+        "count": 85,
+        "mean": 11.342634326458047,
+        "std": 6.811145671602173,
+        "min": 0.0,
+        "median": 11.40175425099138,
+        "p05": 1.0,
+        "p95": 22.135943621178654,
+        "max": 23.40939982143925
+      },
+      "near_endpoint_fraction": 0.10588235294117647
+    },
+    "FN": {
+      "pixels": 0,
+      "distance_to_gt_boundary": {
+        "count": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "median": null,
+        "p05": null,
+        "p95": null,
+        "max": null
+      },
+      "distance_to_gt_skeleton": {
+        "count": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "median": null,
+        "p05": null,
+        "p95": null,
+        "max": null
+      },
+      "inside_edt": {
+        "count": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "median": null,
+        "p05": null,
+        "p95": null,
+        "max": null
+      },
+      "endpoint_distance": {
+        "count": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "median": null,
+        "p05": null,
+        "p95": null,
+        "max": null
+      },
+      "near_endpoint_fraction": null
+    },
+    "FP": {
+      "pixels": 88,
+      "distance_to_gt_boundary": {
+        "count": 88,
+        "mean": 1.0376557783975542,
+        "std": 0.1190780268028364,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 1.4142135623730951,
+        "max": 1.4142135623730951
+      },
+      "distance_to_gt_skeleton": {
+        "count": 88,
+        "mean": 1.254037943855993,
+        "std": 0.347232852062203,
+        "min": 1.0,
+        "median": 1.0,
+        "p05": 1.0,
+        "p95": 2.0,
+        "max": 2.0
+      },
+      "inside_edt": null,
+      "endpoint_distance": {
+        "count": 88,
+        "mean": 13.053546562473002,
+        "std": 6.716865770410549,
+        "min": 1.0,
+        "median": 13.829742563701345,
+        "p05": 1.7018626076674388,
+        "p95": 22.687552295274273,
+        "max": 23.769728648009426
+      },
+      "near_endpoint_fraction": 0.056818181818181816
+    },
+    "TN": {
+      "pixels": 48979,
+      "distance_to_gt_boundary": {
+        "count": 48979,
+        "mean": 72.40536972341324,
+        "std": 31.9142363161495,
+        "min": 1.0,
+        "median": 74.24284477308234,
+        "p05": 17.0,
+        "p95": 122.00409829181969,
+        "max": 155.87815754620658
+      },
+      "distance_to_gt_skeleton": {
+        "count": 48979,
+        "mean": 72.85004216046504,
+        "std": 31.884447998316666,
+        "min": 1.0,
+        "median": 74.68600939935136,
+        "p05": 17.46424919657298,
+        "p95": 122.3315167894194,
+        "max": 156.54072952429985
+      },
+      "inside_edt": null,
+      "endpoint_distance": {
+        "count": 48979,
+        "mean": 73.42777224926472,
+        "std": 31.259102516519548,
+        "min": 1.0,
+        "median": 75.0066663703967,
+        "p05": 20.248456731316587,
+        "p95": 122.33315158184668,
+        "max": 156.54072952429985
+      },
+      "near_endpoint_fraction": 0.0002450029604524388
+    }
+  },
+  "strata": {
+    "boundary": {
+      "gt_pixels": 85,
+      "tp": 85,
+      "fn": 0,
+      "tp_rate": 1.0,
+      "fn_rate": 0.0
+    },
+    "interior": {
+      "gt_pixels": 0,
+      "tp": 0,
+      "fn": 0,
+      "tp_rate": null,
+      "fn_rate": null
+    },
+    "thin_edt_le_1p5": {
+      "gt_pixels": 85,
+      "tp": 85,
+      "fn": 0,
+      "tp_rate": 1.0,
+      "fn_rate": 0.0
+    },
+    "thicker_edt_gt_1p5": {
+      "gt_pixels": 0,
+      "tp": 0,
+      "fn": 0,
+      "tp_rate": null,
+      "fn_rate": null
+    },
+    "endpoint_within_2px": {
+      "gt_pixels": 9,
+      "tp": 9,
+      "fn": 0,
+      "tp_rate": 1.0,
+      "fn_rate": 0.0
+    }
+  },
+  "prediction_components": [
+    {
+      "id": 1,
+      "area": 173,
+      "bbox_xyxy_exclusive": [
+        106,
+        134,
+        153,
+        151
+      ],
+      "gt_overlap_pixels": 85,
+      "fp_pixels": 88,
+      "minimum_distance_to_gt": 0.0
+    }
+  ],
+  "gt_component_detection": [
+    {
+      "id": 1,
+      "area": 85,
+      "bbox_xyxy_exclusive": [
+        106,
+        134,
+        153,
+        151
+      ],
+      "tp": 85,
+      "fn": 0,
+      "recall": 1.0
+    }
+  ],
+  "fp_distance_to_gt_histogram": [
+    {
+      "distance_gt_gt": 0,
+      "distance_gt_le": 1,
+      "pixels": 80
+    },
+    {
+      "distance_gt_gt": 1,
+      "distance_gt_le": 2,
+      "pixels": 8
+    },
+    {
+      "distance_gt_gt": 2,
+      "distance_gt_le": 3,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 3,
+      "distance_gt_le": 5,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 5,
+      "distance_gt_le": 10,
+      "pixels": 0
+    },
+    {
+      "distance_gt_gt": 10,
+      "distance_gt_le": 1000000,
+      "pixels": 0
+    }
+  ],
+  "fp_within_1px_fraction": 0.9090909090909091,
+  "fp_within_2px_fraction": 1.0,
+  "no_prediction_postprocessing": true,
+  "source_component_training_detection": [
+    {
+      "source_component": 1,
+      "pixels": 85,
+      "tp": 85,
+      "fn": 0
+    }
+  ],
+  "last_interpolation_geometric_support_proxy": {
+    "TP": {
+      "count": 85,
+      "mean": 0.5461397058823529,
+      "std": 0.1090701076678583,
+      "min": 0.265625,
+      "median": 0.5625,
+      "p05": 0.390625,
+      "p95": 0.703125,
+      "max": 0.71875
+    },
+    "FN": {
+      "count": 0,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "median": null,
+      "p05": null,
+      "p95": null,
+      "max": null
+    },
+    "FP": {
+      "count": 88,
+      "mean": 0.3053977272727273,
+      "std": 0.11616287599331922,
+      "min": 0.09375,
+      "median": 0.28125,
+      "p05": 0.14609375000000002,
+      "p95": 0.515625,
+      "max": 0.515625
+    },
+    "TN": {
+      "count": 48979,
+      "mean": 0.0002389416892954123,
+      "std": 0.005893251755027629,
+      "min": 0.0,
+      "median": 0.0,
+      "p05": 0.0,
+      "p95": 0.0,
+      "max": 0.28125
+    }
+  },
+  "tp_fn_fp_coordinates_yx": {
+    "TP": [
+      [
+        134,
+        106
+      ],
+      [
+        134,
+        107
+      ],
+      [
+        134,
+        108
+      ],
+      [
+        134,
+        109
+      ],
+      [
+        135,
+        108
+      ],
+      [
+        135,
+        109
+      ],
+      [
+        135,
+        110
+      ],
+      [
+        135,
+        111
+      ],
+      [
+        135,
+        112
+      ],
+      [
+        136,
+        110
+      ],
+      [
+        136,
+        111
+      ],
+      [
+        136,
+        112
+      ],
+      [
+        136,
+        113
+      ],
+      [
+        136,
+        114
+      ],
+      [
+        136,
+        115
+      ],
+      [
+        137,
+        113
+      ],
+      [
+        137,
+        114
+      ],
+      [
+        137,
+        115
+      ],
+      [
+        137,
+        116
+      ],
+      [
+        137,
+        117
+      ],
+      [
+        137,
+        118
+      ],
+      [
+        138,
+        116
+      ],
+      [
+        138,
+        117
+      ],
+      [
+        138,
+        118
+      ],
+      [
+        138,
+        119
+      ],
+      [
+        138,
+        120
+      ],
+      [
+        139,
+        119
+      ],
+      [
+        139,
+        120
+      ],
+      [
+        139,
+        121
+      ],
+      [
+        139,
+        122
+      ],
+      [
+        139,
+        123
+      ],
+      [
+        140,
+        122
+      ],
+      [
+        140,
+        123
+      ],
+      [
+        140,
+        124
+      ],
+      [
+        140,
+        125
+      ],
+      [
+        140,
+        126
+      ],
+      [
+        141,
+        125
+      ],
+      [
+        141,
+        126
+      ],
+      [
+        141,
+        127
+      ],
+      [
+        141,
+        128
+      ],
+      [
+        141,
+        129
+      ],
+      [
+        142,
+        128
+      ],
+      [
+        142,
+        129
+      ],
+      [
+        142,
+        130
+      ],
+      [
+        142,
+        131
+      ],
+      [
+        142,
+        132
+      ],
+      [
+        143,
+        131
+      ],
+      [
+        143,
+        132
+      ],
+      [
+        143,
+        133
+      ],
+      [
+        143,
+        134
+      ],
+      [
+        143,
+        135
+      ],
+      [
+        144,
+        134
+      ],
+      [
+        144,
+        135
+      ],
+      [
+        144,
+        136
+      ],
+      [
+        144,
+        137
+      ],
+      [
+        144,
+        138
+      ],
+      [
+        145,
+        136
+      ],
+      [
+        145,
+        137
+      ],
+      [
+        145,
+        138
+      ],
+      [
+        145,
+        139
+      ],
+      [
+        145,
+        140
+      ],
+      [
+        145,
+        141
+      ],
+      [
+        146,
+        139
+      ],
+      [
+        146,
+        140
+      ],
+      [
+        146,
+        141
+      ],
+      [
+        146,
+        142
+      ],
+      [
+        146,
+        143
+      ],
+      [
+        146,
+        144
+      ],
+      [
+        147,
+        142
+      ],
+      [
+        147,
+        143
+      ],
+      [
+        147,
+        144
+      ],
+      [
+        147,
+        145
+      ],
+      [
+        147,
+        146
+      ],
+      [
+        148,
+        145
+      ],
+      [
+        148,
+        146
+      ],
+      [
+        148,
+        147
+      ],
+      [
+        148,
+        148
+      ],
+      [
+        148,
+        149
+      ],
+      [
+        149,
+        148
+      ],
+      [
+        149,
+        149
+      ],
+      [
+        149,
+        150
+      ],
+      [
+        149,
+        151
+      ],
+      [
+        149,
+        152
+      ],
+      [
+        150,
+        151
+      ],
+      [
+        150,
+        152
+      ]
+    ],
+    "FN": [],
+    "FP": [
+      [
+        134,
+        110
+      ],
+      [
+        134,
+        111
+      ],
+      [
+        134,
+        112
+      ],
+      [
+        135,
+        106
+      ],
+      [
+        135,
+        107
+      ],
+      [
+        135,
+        113
+      ],
+      [
+        135,
+        114
+      ],
+      [
+        135,
+        115
+      ],
+      [
+        136,
+        108
+      ],
+      [
+        136,
+        109
+      ],
+      [
+        136,
+        116
+      ],
+      [
+        136,
+        117
+      ],
+      [
+        136,
+        118
+      ],
+      [
+        137,
+        110
+      ],
+      [
+        137,
+        111
+      ],
+      [
+        137,
+        112
+      ],
+      [
+        137,
+        119
+      ],
+      [
+        137,
+        120
+      ],
+      [
+        138,
+        114
+      ],
+      [
+        138,
+        115
+      ],
+      [
+        138,
+        121
+      ],
+      [
+        138,
+        122
+      ],
+      [
+        138,
+        123
+      ],
+      [
+        138,
+        124
+      ],
+      [
+        139,
+        117
+      ],
+      [
+        139,
+        118
+      ],
+      [
+        139,
+        124
+      ],
+      [
+        139,
+        125
+      ],
+      [
+        139,
+        126
+      ],
+      [
+        139,
+        127
+      ],
+      [
+        140,
+        119
+      ],
+      [
+        140,
+        120
+      ],
+      [
+        140,
+        121
+      ],
+      [
+        140,
+        127
+      ],
+      [
+        140,
+        128
+      ],
+      [
+        140,
+        129
+      ],
+      [
+        140,
+        130
+      ],
+      [
+        141,
+        122
+      ],
+      [
+        141,
+        123
+      ],
+      [
+        141,
+        124
+      ],
+      [
+        141,
+        130
+      ],
+      [
+        141,
+        131
+      ],
+      [
+        141,
+        132
+      ],
+      [
+        141,
+        133
+      ],
+      [
+        142,
+        125
+      ],
+      [
+        142,
+        126
+      ],
+      [
+        142,
+        127
+      ],
+      [
+        142,
+        133
+      ],
+      [
+        142,
+        134
+      ],
+      [
+        142,
+        135
+      ],
+      [
+        142,
+        136
+      ],
+      [
+        143,
+        128
+      ],
+      [
+        143,
+        129
+      ],
+      [
+        143,
+        130
+      ],
+      [
+        143,
+        136
+      ],
+      [
+        143,
+        137
+      ],
+      [
+        143,
+        138
+      ],
+      [
+        144,
+        131
+      ],
+      [
+        144,
+        132
+      ],
+      [
+        144,
+        133
+      ],
+      [
+        144,
+        139
+      ],
+      [
+        144,
+        140
+      ],
+      [
+        145,
+        133
+      ],
+      [
+        145,
+        134
+      ],
+      [
+        145,
+        135
+      ],
+      [
+        145,
+        142
+      ],
+      [
+        146,
+        136
+      ],
+      [
+        146,
+        137
+      ],
+      [
+        146,
+        138
+      ],
+      [
+        146,
+        145
+      ],
+      [
+        147,
+        139
+      ],
+      [
+        147,
+        140
+      ],
+      [
+        147,
+        141
+      ],
+      [
+        147,
+        147
+      ],
+      [
+        147,
+        148
+      ],
+      [
+        147,
+        149
+      ],
+      [
+        148,
+        141
+      ],
+      [
+        148,
+        142
+      ],
+      [
+        148,
+        143
+      ],
+      [
+        148,
+        144
+      ],
+      [
+        148,
+        150
+      ],
+      [
+        148,
+        151
+      ],
+      [
+        149,
+        144
+      ],
+      [
+        149,
+        145
+      ],
+      [
+        149,
+        146
+      ],
+      [
+        149,
+        147
+      ],
+      [
+        150,
+        149
+      ],
+      [
+        150,
+        150
+      ]
+    ]
+  }
+}

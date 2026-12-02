@@ -1,0 +1,258 @@
+{
+  "phase": 0,
+  "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+  "disclaimer": "NOT PRODUCTION EVIDENCE",
+  "status": "CANONICAL_READY_FOR_REVIEW_NOT_TRAINING_APPROVAL",
+  "scope": "Data/Mock_Data ONLY",
+  "path_base": "Data/Mock_Data",
+  "taxonomy": {
+    "0": "background",
+    "1": "broken_or_loose_yarn",
+    "2": "crease_or_pressure_line",
+    "3": "foreign_fiber",
+    "4": "hole_or_cut",
+    "5": "missing_structure_or_loop",
+    "6": "scratch_or_abrasion",
+    "7": "stain_or_oil",
+    "8": "texture_distortion"
+  },
+  "physical_files": 564,
+  "source_files": 563,
+  "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+  "generated_metadata_files": 1,
+  "raster_files": 557,
+  "roles": {
+    "canonical_synthetic_defect": 120,
+    "canonical_synthetic_mask": 120,
+    "contact_sheet": 4,
+    "derived_good": 130,
+    "generated_metadata": 1,
+    "legacy_synthetic_defect": 20,
+    "legacy_synthetic_mask": 20,
+    "original_copy": 63,
+    "source_metadata": 6,
+    "synthetic_good": 80
+  },
+  "csv_manifests": [
+    {
+      "path": "fabric_synthetic_testset/manifest.csv",
+      "rows": 100,
+      "sha256": "8c290e83cb365d85e2cf871b83d0234ea1a936d8b62d5be986e7a20900f77ccc"
+    },
+    {
+      "path": "fabrics/fabric_001/manifest.csv",
+      "rows": 121,
+      "sha256": "c7421c667a1812c412e409ab84897519ed63514fc636dd2edac82a8b9fd10d27"
+    },
+    {
+      "path": "fabrics/fabric_002/manifest.csv",
+      "rows": 129,
+      "sha256": "b091f41e43d9f61f0a66175ab14ff3061e15644d2be61455aac0c8d89282e01b"
+    },
+    {
+      "path": "metadata/mock_supervised_manifest_v1.csv",
+      "rows": 250,
+      "sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b"
+    }
+  ],
+  "errors": [],
+  "unreadable_rasters": [],
+  "orphaned_images_masks": [],
+  "canonical_dataset": "fabrics/",
+  "canonical_candidate_valid": true,
+  "canonical_sample_count": 250,
+  "canonical_good": 130,
+  "canonical_defects": 120,
+  "per_fabric": {
+    "fabric_001": {
+      "images": 121,
+      "classes": {
+        "background": 61,
+        "hole_or_cut": 9,
+        "broken_or_loose_yarn": 9,
+        "scratch_or_abrasion": 9,
+        "stain_or_oil": 9,
+        "crease_or_pressure_line": 6,
+        "foreign_fiber": 6,
+        "texture_distortion": 6,
+        "missing_structure_or_loop": 6
+      }
+    },
+    "fabric_002": {
+      "images": 129,
+      "classes": {
+        "background": 69,
+        "hole_or_cut": 9,
+        "broken_or_loose_yarn": 9,
+        "scratch_or_abrasion": 9,
+        "stain_or_oil": 9,
+        "crease_or_pressure_line": 6,
+        "foreign_fiber": 6,
+        "texture_distortion": 6,
+        "missing_structure_or_loop": 6
+      }
+    }
+  },
+  "per_class": {
+    "background": {
+      "class_id": 0,
+      "images": 130,
+      "source_groups": 62,
+      "measured_foreground_pixels": null
+    },
+    "broken_or_loose_yarn": {
+      "class_id": 1,
+      "images": 18,
+      "source_groups": 18,
+      "measured_foreground_pixels": 23716
+    },
+    "crease_or_pressure_line": {
+      "class_id": 2,
+      "images": 12,
+      "source_groups": 12,
+      "measured_foreground_pixels": 193280
+    },
+    "foreign_fiber": {
+      "class_id": 3,
+      "images": 12,
+      "source_groups": 12,
+      "measured_foreground_pixels": 22404
+    },
+    "hole_or_cut": {
+      "class_id": 4,
+      "images": 18,
+      "source_groups": 18,
+      "measured_foreground_pixels": 70670
+    },
+    "missing_structure_or_loop": {
+      "class_id": 5,
+      "images": 12,
+      "source_groups": 12,
+      "measured_foreground_pixels": 120882
+    },
+    "scratch_or_abrasion": {
+      "class_id": 6,
+      "images": 18,
+      "source_groups": 18,
+      "measured_foreground_pixels": 176378
+    },
+    "stain_or_oil": {
+      "class_id": 7,
+      "images": 18,
+      "source_groups": 18,
+      "measured_foreground_pixels": 116446
+    },
+    "texture_distortion": {
+      "class_id": 8,
+      "images": 12,
+      "source_groups": 12,
+      "measured_foreground_pixels": 230074
+    }
+  },
+  "mask_pairs": {
+    "all": 140,
+    "canonical": 120,
+    "valid_binary_geometry": 140,
+    "source_mask_values_are_multiclass_ids": false,
+    "good_masks_generated": false
+  },
+  "duplicate_raster_groups_count": 59,
+  "duplicate_raster_extra_files": 59,
+  "conflicting_image_label_groups": [],
+  "duplicate_canonical_image_groups_count": 0,
+  "shared_derivation_template_groups_count": 112,
+  "canonical_source_groups": 62,
+  "legacy_class_labels": {
+    "hole_missing_structure": 1,
+    "broken_yarn": 1,
+    "dropped_stitch_ladder": 1,
+    "needle_line_vertical": 1,
+    "pulled_yarn_snag": 1,
+    "oil_stain": 2,
+    "foreign_fiber": 2,
+    "local_texture_distortion": 1,
+    "missing_loop_cluster": 1,
+    "crease_pressure_band": 1,
+    "pile_loss_bald_spot": 1,
+    "nap_direction_change_rub_mark": 1,
+    "surface_scratch_abrasion": 1,
+    "hole_or_cut": 1,
+    "crease_pressure_line": 1,
+    "pile_clump_matted_patch": 1,
+    "particle_contamination": 1,
+    "vertical_streak_finish_inconsistency": 1
+  },
+  "legacy_subset_source_overlap_groups_count": 62,
+  "capture_lot_provenance_verified": false,
+  "split_created": false,
+  "training_started": false,
+  "masks_written": false,
+  "thresholds_tuned": false,
+  "production_approved": false,
+  "next_phase_started": false,
+  "model_metrics": {
+    "recall": null,
+    "precision": null,
+    "f1": null,
+    "iou": null,
+    "dice": null
+  },
+  "manifest_csv_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+  "report_date": "2026-10-18",
+  "test_results": {
+    "unit": {
+      "passed": 25,
+      "seconds": 6.64
+    },
+    "integration": {
+      "passed": 4,
+      "seconds": 20.27
+    },
+    "full_regression": {
+      "passed": 1975,
+      "warnings": 1,
+      "seconds": 366.56,
+      "exit_code": 0,
+      "frontend_build": "PASS",
+      "frontend_modules": 22,
+      "frontend_build_ms": 486,
+      "runtime_api_faiss_smoke": "PASS",
+      "scope": "Software regression, not model quality evidence"
+    }
+  },
+  "integrity_verification": {
+    "source_files_compared": 563,
+    "changed_source_files": 0,
+    "outside_mock_files_compared": 435,
+    "changed_outside_mock_files": 0,
+    "added_mock_files": [
+      "Data/Mock_Data/metadata/mock_supervised_manifest_v1.csv"
+    ],
+    "integrity_only_not_real_quality_evidence": true
+  },
+  "approval": "WAITING_FOR_USER_REVIEW",
+  "duplicate_raster_group_types": {
+    "mask_only": 59,
+    "input_image_groups": 0
+  },
+  "files_created": [
+    "backend/app/services/mock_dataset_audit.py",
+    "scripts/audit_mock_dataset.py",
+    "tests/mock_dataset_audit_fixtures.py",
+    "tests/test_mock_dataset_audit.py",
+    "tests/test_mock_dataset_audit_integration.py",
+    "Data/Mock_Data/metadata/mock_supervised_manifest_v1.csv",
+    "docs/training/mock_phase_0_audit.json",
+    "docs/training/mock_phase_0_dataset_audit.md"
+  ],
+  "files_modified": [
+    "tests/test_training_data_audit_integration.py"
+  ],
+  "recommendation": "SAFE TO APPROVE MOCK PHASE 0 ONLY; NOT TRAINING OR PRODUCTION APPROVAL",
+  "fp16_status": "REJECTED_NO_FALLBACK",
+  "production_registry_modified": false,
+  "registry_fabric_statuses": {
+    "fabric_001": "INACTIVE",
+    "fabric_002": "INACTIVE"
+  }
+}

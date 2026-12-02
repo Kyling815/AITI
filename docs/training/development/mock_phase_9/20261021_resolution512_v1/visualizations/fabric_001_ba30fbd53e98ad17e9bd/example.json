@@ -1,0 +1,21 @@
+{
+  "sample_id": "fabric_001_ba30fbd53e98ad17e9bd",
+  "roles": [
+    "first_class_5"
+  ],
+  "partition": "validation",
+  "is_good": false,
+  "input_size": 512,
+  "valid_pixels": 196608,
+  "predicted_foreground_pixels": 2284,
+  "mismatched_pixels": 628,
+  "class_probability_maps": [
+    5
+  ],
+  "directory": "visualizations/fabric_001_ba30fbd53e98ad17e9bd",
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

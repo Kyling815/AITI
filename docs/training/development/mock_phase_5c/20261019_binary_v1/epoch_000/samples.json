@@ -1,0 +1,126 @@
+[
+  {
+    "epoch": 0,
+    "sample_id": "fabric_001_01c8405588fe8435ecc0",
+    "fabric_id": "fabric_001",
+    "source_class_id": 0,
+    "is_good": true,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 0,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": null,
+    "iou": null,
+    "recall": null,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49152,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "total": 0.10608025640249252,
+    "cross_entropy": 0.21216051280498505,
+    "foreground_dice_loss": 0.0,
+    "foreground_probability_inside_gt": null,
+    "foreground_probability_outside_gt": 0.188893124461174,
+    "finite_logits": true
+  },
+  {
+    "epoch": 0,
+    "sample_id": "fabric_001_0ca688aa0f42449a856c",
+    "fabric_id": "fabric_001",
+    "source_class_id": 1,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 85,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": 0.0,
+    "iou": 0.0,
+    "recall": 0.0,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49067,
+        0
+      ],
+      [
+        85,
+        0
+      ]
+    ],
+    "total": 0.6061652302742004,
+    "cross_entropy": 0.2154732197523117,
+    "foreground_dice_loss": 0.9968572854995728,
+    "foreground_probability_inside_gt": 0.17364560067653656,
+    "foreground_probability_outside_gt": 0.1894008070230484,
+    "finite_logits": true
+  },
+  {
+    "epoch": 0,
+    "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+    "fabric_id": "fabric_002",
+    "source_class_id": 2,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 1024,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": 0.0,
+    "iou": 0.0,
+    "recall": 0.0,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        48128,
+        0
+      ],
+      [
+        1024,
+        0
+      ]
+    ],
+    "total": 0.6158903241157532,
+    "cross_entropy": 0.26006707549095154,
+    "foreground_dice_loss": 0.9717136025428772,
+    "foreground_probability_inside_gt": 0.14731040596961975,
+    "foreground_probability_outside_gt": 0.1971985399723053,
+    "finite_logits": true
+  },
+  {
+    "epoch": 0,
+    "sample_id": "fabric_001_53791037d53d03429a13",
+    "fabric_id": "fabric_001",
+    "source_class_id": 3,
+    "is_good": false,
+    "valid_pixels": 49152,
+    "gt_foreground_pixels": 53,
+    "predicted_foreground_pixels": 0,
+    "predicted_foreground_fraction": 0.0,
+    "dice": 0.0,
+    "iou": 0.0,
+    "recall": 0.0,
+    "precision": null,
+    "confusion_matrix": [
+      [
+        49099,
+        0
+      ],
+      [
+        53,
+        0
+      ]
+    ],
+    "total": 0.6072489619255066,
+    "cross_entropy": 0.21677525341510773,
+    "foreground_dice_loss": 0.9977226853370667,
+    "foreground_probability_inside_gt": 0.2031419426202774,
+    "foreground_probability_outside_gt": 0.19127894937992096,
+    "finite_logits": true
+  }
+]

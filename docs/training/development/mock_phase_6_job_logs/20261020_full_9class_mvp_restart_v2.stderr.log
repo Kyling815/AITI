@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\AI Fabric Detect MVP\scripts\run_mock_mvp_training.py", line 268, in <module>
+    run(args.version,resume=args.resume,restart_of=args.restart_of)
+  File "C:\Users\Admin\Desktop\AI Fabric Detect MVP\scripts\run_mock_mvp_training.py", line 192, in run
+    save_checkpoint(output/'best_checkpoint.pt',model,checkpoint_metadata(epoch,valid,'best',version))
+  File "C:\Users\Admin\Desktop\AI Fabric Detect MVP\backend\app\ai\mock_mvp_training.py", line 360, in save_checkpoint
+    temp.replace(path)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1188, in replace
+    os.replace(self, target)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\docs\\training\\development\\mock_phase_6\\20261020_full_9class_mvp_restart_v2\\best_checkpoint.pt.tmp' -> 'C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\docs\\training\\development\\mock_phase_6\\20261020_full_9class_mvp_restart_v2\\best_checkpoint.pt'

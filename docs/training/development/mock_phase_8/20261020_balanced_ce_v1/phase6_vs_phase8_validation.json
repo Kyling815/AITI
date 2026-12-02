@@ -1,0 +1,405 @@
+{
+  "scope": "BEST VALIDATION vs BEST VALIDATION; POST-TEST DEVELOPMENT, not independent TEST",
+  "phase6_epoch": 74,
+  "phase8_epoch": 55,
+  "aggregate": {
+    "macro_foreground_dice": {
+      "phase6": 0.43346002563574837,
+      "phase8": 0.30294316903275365,
+      "delta": -0.13051685660299472
+    },
+    "macro_foreground_iou": {
+      "phase6": 0.31693499886884013,
+      "phase8": 0.22349573872874035,
+      "delta": -0.09343926014009979
+    },
+    "macro_foreground_recall": {
+      "phase6": 0.4094630365504821,
+      "phase8": 0.4207426594641918,
+      "delta": 0.011279622913709708
+    },
+    "macro_foreground_precision": {
+      "phase6": 0.7578036377638635,
+      "phase8": 0.2551194201417423,
+      "delta": -0.5026842176221211
+    },
+    "macro_foreground_f1": {
+      "phase6": 0.43346002563574837,
+      "phase8": 0.30294316903275365,
+      "delta": -0.13051685660299472
+    },
+    "micro_foreground_dice": {
+      "phase6": 0.6351990239438767,
+      "phase8": 0.3333734311720598,
+      "delta": -0.3018255927718169
+    },
+    "micro_foreground_iou": {
+      "phase6": 0.46541513018214326,
+      "phase8": 0.20002887113848522,
+      "delta": -0.26538625904365803
+    }
+  },
+  "per_class": {
+    "broken_or_loose_yarn": {
+      "dice": {
+        "phase6": 0.0,
+        "phase8": 0.05212211466865227,
+        "delta": 0.05212211466865227
+      },
+      "iou": {
+        "phase6": 0.0,
+        "phase8": 0.026758409785932722,
+        "delta": 0.026758409785932722
+      },
+      "recall": {
+        "phase6": 0.0,
+        "phase8": 0.21875,
+        "delta": 0.21875
+      },
+      "precision": {
+        "phase6": null,
+        "phase8": 0.029585798816568046,
+        "delta": null
+      },
+      "predicted_pixels": {
+        "phase6": 0,
+        "phase8": 1183,
+        "delta": 1183
+      },
+      "support": {
+        "phase6": 160,
+        "phase8": 160,
+        "delta": 0
+      }
+    },
+    "crease_or_pressure_line": {
+      "dice": {
+        "phase6": 0.5969615728328865,
+        "phase8": 0.24299065420560748,
+        "delta": -0.35397091862727903
+      },
+      "iou": {
+        "phase6": 0.42547770700636944,
+        "phase8": 0.13829787234042554,
+        "delta": -0.2871798346659439
+      },
+      "recall": {
+        "phase6": 0.5798611111111112,
+        "phase8": 0.3385416666666667,
+        "delta": -0.24131944444444448
+      },
+      "precision": {
+        "phase6": 0.6151012891344383,
+        "phase8": 0.18950437317784258,
+        "delta": -0.4255969159565957
+      },
+      "predicted_pixels": {
+        "phase6": 1086,
+        "phase8": 2058,
+        "delta": 972
+      },
+      "support": {
+        "phase6": 1152,
+        "phase8": 1152,
+        "delta": 0
+      }
+    },
+    "foreign_fiber": {
+      "dice": {
+        "phase6": 0.0,
+        "phase8": 0.017796388380005235,
+        "delta": 0.017796388380005235
+      },
+      "iou": {
+        "phase6": 0.0,
+        "phase8": 0.008978082915236335,
+        "delta": 0.008978082915236335
+      },
+      "recall": {
+        "phase6": 0.0,
+        "phase8": 0.22077922077922077,
+        "delta": 0.22077922077922077
+      },
+      "precision": {
+        "phase6": null,
+        "phase8": 0.009271884374147804,
+        "delta": null
+      },
+      "predicted_pixels": {
+        "phase6": 0,
+        "phase8": 3667,
+        "delta": 3667
+      },
+      "support": {
+        "phase6": 154,
+        "phase8": 154,
+        "delta": 0
+      }
+    },
+    "hole_or_cut": {
+      "dice": {
+        "phase6": 0.6300417246175244,
+        "phase8": 0.8022284122562674,
+        "delta": 0.172186687638743
+      },
+      "iou": {
+        "phase6": 0.45989847715736043,
+        "phase8": 0.6697674418604651,
+        "delta": 0.20986896470310468
+      },
+      "recall": {
+        "phase6": 0.9721030042918455,
+        "phase8": 0.927038626609442,
+        "delta": -0.045064377682403456
+      },
+      "precision": {
+        "phase6": 0.4660493827160494,
+        "phase8": 0.707037643207856,
+        "delta": 0.2409882604918066
+      },
+      "predicted_pixels": {
+        "phase6": 972,
+        "phase8": 611,
+        "delta": -361
+      },
+      "support": {
+        "phase6": 466,
+        "phase8": 466,
+        "delta": 0
+      }
+    },
+    "missing_structure_or_loop": {
+      "dice": {
+        "phase6": 0.44644750795334043,
+        "phase8": 0.3353802550779405,
+        "delta": -0.11106725287539992
+      },
+      "iou": {
+        "phase6": 0.28737201365187715,
+        "phase8": 0.2014755959137344,
+        "delta": -0.08589641773814274
+      },
+      "recall": {
+        "phase6": 0.3118518518518518,
+        "phase8": 0.5259259259259259,
+        "delta": 0.21407407407407408
+      },
+      "precision": {
+        "phase6": 0.7854477611940298,
+        "phase8": 0.2461858529819695,
+        "delta": -0.5392619082120603
+      },
+      "predicted_pixels": {
+        "phase6": 536,
+        "phase8": 2884,
+        "delta": 2348
+      },
+      "support": {
+        "phase6": 1350,
+        "phase8": 1350,
+        "delta": 0
+      }
+    },
+    "scratch_or_abrasion": {
+      "dice": {
+        "phase6": 0.5034013605442177,
+        "phase8": 0.045625,
+        "delta": -0.45777636054421766
+      },
+      "iou": {
+        "phase6": 0.33636363636363636,
+        "phase8": 0.023345059162136233,
+        "delta": -0.3130185772015001
+      },
+      "recall": {
+        "phase6": 0.34329896907216495,
+        "phase8": 0.07525773195876288,
+        "delta": -0.26804123711340205
+      },
+      "precision": {
+        "phase6": 0.943342776203966,
+        "phase8": 0.03273542600896861,
+        "delta": -0.9106073501949974
+      },
+      "predicted_pixels": {
+        "phase6": 353,
+        "phase8": 2230,
+        "delta": 1877
+      },
+      "support": {
+        "phase6": 970,
+        "phase8": 970,
+        "delta": 0
+      }
+    },
+    "stain_or_oil": {
+      "dice": {
+        "phase6": 0.43440486533449174,
+        "phase8": 0.14683301343570057,
+        "delta": -0.2875718518987912
+      },
+      "iou": {
+        "phase6": 0.27746947835738067,
+        "phase8": 0.07923355774210254,
+        "delta": -0.19823592061527812
+      },
+      "recall": {
+        "phase6": 0.30339805825242716,
+        "phase8": 0.18567961165048544,
+        "delta": -0.11771844660194172
+      },
+      "precision": {
+        "phase6": 0.764525993883792,
+        "phase8": 0.12142857142857143,
+        "delta": -0.6430974224552206
+      },
+      "predicted_pixels": {
+        "phase6": 327,
+        "phase8": 1260,
+        "delta": 933
+      },
+      "support": {
+        "phase6": 824,
+        "phase8": 824,
+        "delta": 0
+      }
+    },
+    "texture_distortion": {
+      "dice": {
+        "phase6": 0.8564231738035264,
+        "phase8": 0.7805695142378559,
+        "delta": -0.07585365956567047
+      },
+      "iou": {
+        "phase6": 0.748898678414097,
+        "phase8": 0.6401098901098901,
+        "delta": -0.10878878830420691
+      },
+      "recall": {
+        "phase6": 0.7651912978244562,
+        "phase8": 0.8739684921230307,
+        "delta": 0.10877719429857458
+      },
+      "precision": {
+        "phase6": 0.9723546234509056,
+        "phase8": 0.7052058111380145,
+        "delta": -0.2671488123128911
+      },
+      "predicted_pixels": {
+        "phase6": 2098,
+        "phase8": 3304,
+        "delta": 1206
+      },
+      "support": {
+        "phase6": 2666,
+        "phase8": 2666,
+        "delta": 0
+      }
+    }
+  },
+  "good_false_foreground": {
+    "mean": {
+      "phase6": 0.00013699001736111114,
+      "phase8": 0.002266438802083333,
+      "delta": 0.0021294487847222216
+    },
+    "median": {
+      "phase6": 0.0,
+      "phase8": 0.00238037109375,
+      "delta": 0.00238037109375
+    },
+    "p95": {
+      "phase6": 0.0007466634114583327,
+      "phase8": 0.005621337890625,
+      "delta": 0.004874674479166667
+    },
+    "maximum": {
+      "phase6": 0.00115966796875,
+      "phase8": 0.006062825520833333,
+      "delta": 0.004903157552083333
+    }
+  },
+  "coverage": {
+    "phase6": {
+      "predicted_class_histogram": [
+        1862404,
+        0,
+        1086,
+        0,
+        972,
+        536,
+        353,
+        327,
+        2098
+      ],
+      "foreground_classes_predicted": 6,
+      "predicted_foreground_class_ids": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_foreground_class_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_classes_recall_gt0": 6,
+      "gt_present_classes_dice_gt0": 6,
+      "flags": [
+        "PARTIAL_CLASS_COLLAPSE"
+      ],
+      "policy": "Coverage flags only: zero predictedFG, exactly1 predictedFG, or any GT class not recovered. No invented fraction/production threshold; full histogram and per-class metrics retained."
+    },
+    "phase8": {
+      "predicted_class_histogram": [
+        1850579,
+        1183,
+        2058,
+        3667,
+        611,
+        2884,
+        2230,
+        1260,
+        3304
+      ],
+      "foreground_classes_predicted": 8,
+      "predicted_foreground_class_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_foreground_class_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_classes_recall_gt0": 8,
+      "gt_present_classes_dice_gt0": 8,
+      "flags": [],
+      "policy": "Coverage flags only: zero predictedFG, exactly1 predictedFG, or any GT class not recovered. No invented fraction/production threshold; full histogram and per-class metrics retained."
+    }
+  },
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

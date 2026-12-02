@@ -1,0 +1,1111 @@
+{
+  "seeds": [
+    {
+      "seed": 42,
+      "best_epoch": 100,
+      "checkpoint_sha256": "1c060ea40a5f3000a8ff1f56303f492a6865f409fdc77808182ad88f7d4dcd5b",
+      "per_image": [
+        {
+          "sample_id": "fabric_001_0316d7c0c554c66a5e36",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 5
+        },
+        {
+          "sample_id": "fabric_001_26f21f0ca094861574c5",
+          "true_defect": true,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_29d624b13bb6124a7d3d",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 801
+        },
+        {
+          "sample_id": "fabric_001_306b5b7dfdf22556bba2",
+          "true_defect": false,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 31
+        },
+        {
+          "sample_id": "fabric_001_3a3eed722eaa71e35c37",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 2850
+        },
+        {
+          "sample_id": "fabric_001_3b59c3d5f6ef58da6000",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 4979
+        },
+        {
+          "sample_id": "fabric_001_5488e8db57a6fb25eaf5",
+          "true_defect": false,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 12
+        },
+        {
+          "sample_id": "fabric_001_5df4555159783e614948",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 826
+        },
+        {
+          "sample_id": "fabric_001_60613438899b4befb3e6",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_617d600aeb9b7d3be79f",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 632
+        },
+        {
+          "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 390
+        },
+        {
+          "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 12
+        },
+        {
+          "sample_id": "fabric_001_a83a5ac14c625b9582e7",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 296
+        },
+        {
+          "sample_id": "fabric_001_b6f7f65717feff39ba28",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_ba30fbd53e98ad17e9bd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 2284
+        },
+        {
+          "sample_id": "fabric_001_bba7e17511bf1f88649c",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_d2d3427c6bf3f5dd334f",
+          "true_defect": false,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 5
+        },
+        {
+          "sample_id": "fabric_001_d4b29beccf9f3af5d15d",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_04c354b471c589b58b9a",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_06cbb32d5ada23fa9b78",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 306
+        },
+        {
+          "sample_id": "fabric_002_3ecd5649021883a107fb",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 286
+        },
+        {
+          "sample_id": "fabric_002_5156a09d74bc86d727cd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 835
+        },
+        {
+          "sample_id": "fabric_002_617626f8097c09e4e8cd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1235
+        },
+        {
+          "sample_id": "fabric_002_6ebc5a33aadf5c983a79",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 775
+        },
+        {
+          "sample_id": "fabric_002_7d0589b14e00db5e1cab",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_8557c9efcc41cd0a670f",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 146
+        },
+        {
+          "sample_id": "fabric_002_8a73e6991683844a8683",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_8c29a03dadaa0c2f9589",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_969bf333950d721aeefc",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_a20aeed5e7f2d7ad49a1",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1954
+        },
+        {
+          "sample_id": "fabric_002_acb2b97d1653e8738792",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 2486
+        },
+        {
+          "sample_id": "fabric_002_b8474450bc4c93e7ee3d",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1795
+        },
+        {
+          "sample_id": "fabric_002_c108d562ffa824d20fa0",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1269
+        },
+        {
+          "sample_id": "fabric_002_c24189158778d152c3b9",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_cd7a659915d4ee256e18",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 617
+        },
+        {
+          "sample_id": "fabric_002_f2da675c8671ecf34535",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_f36c0b3a536d3f7e0237",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_f3963eea9402fc6e0019",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 4956
+        }
+      ],
+      "image_binary": {
+        "tn": 12,
+        "fp": 3,
+        "fn": 1,
+        "tp": 22,
+        "precision": 0.88,
+        "recall": 0.9565217391304348,
+        "f1": 0.9166666666666666,
+        "dice": 0.9166666666666666,
+        "iou": 0.8461538461538461
+      },
+      "pixel_binary": {
+        "tn": 7436506,
+        "fp": 3996,
+        "fn": 4815,
+        "tp": 25787,
+        "precision": 0.8658295000503643,
+        "recall": 0.8426573426573427,
+        "f1": 0.8540862797052248,
+        "dice": 0.8540862797052248,
+        "iou": 0.7453321001213943
+      },
+      "confusion_parity_exact": true,
+      "one_pass_samples": 38,
+      "normalization_count": 1,
+      "rule": "DEFECT iff at least one valid pixel has predicted foreground; raw argmax1..8 for proposed, score>TRAIN-frozen threshold for baselines; no minimum area or morphology.",
+      "inference_seconds_including_loader_hashing": 7.768775399999868,
+      "memory": {
+        "allocated_bytes": 69042688,
+        "reserved_bytes": 285212672,
+        "peak_allocated_bytes": 226352640,
+        "peak_reserved_bytes": 285212672
+      },
+      "environment": {
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "executable": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv-gpu\\Scripts\\python.exe",
+        "torch": "2.8.0+cu129",
+        "torchvision": "0.23.0+cu129",
+        "numpy": "2.2.1",
+        "cuda_runtime": "12.9",
+        "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "compute_capability": [
+          8,
+          6
+        ],
+        "driver": "610.62",
+        "fp32": true,
+        "amp": false,
+        "tf32": false
+      },
+      "training_steps": 0,
+      "backward_calls": 0,
+      "optimizer_created": false,
+      "threshold_tuned": false,
+      "checkpoint_reselected": false,
+      "post_test_development": true,
+      "mock_only": true,
+      "production_eligible": false,
+      "registered": false,
+      "test_evaluated": false
+    },
+    {
+      "seed": 1337,
+      "best_epoch": 100,
+      "checkpoint_sha256": "9620ff47385884d8e64fafb803fd1258ba8ee3ef482094b984926775de6784f6",
+      "per_image": [
+        {
+          "sample_id": "fabric_001_0316d7c0c554c66a5e36",
+          "true_defect": true,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_26f21f0ca094861574c5",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 47
+        },
+        {
+          "sample_id": "fabric_001_29d624b13bb6124a7d3d",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 737
+        },
+        {
+          "sample_id": "fabric_001_306b5b7dfdf22556bba2",
+          "true_defect": false,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 11
+        },
+        {
+          "sample_id": "fabric_001_3a3eed722eaa71e35c37",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 2182
+        },
+        {
+          "sample_id": "fabric_001_3b59c3d5f6ef58da6000",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 4860
+        },
+        {
+          "sample_id": "fabric_001_5488e8db57a6fb25eaf5",
+          "true_defect": false,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 5
+        },
+        {
+          "sample_id": "fabric_001_5df4555159783e614948",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 692
+        },
+        {
+          "sample_id": "fabric_001_60613438899b4befb3e6",
+          "true_defect": false,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 48
+        },
+        {
+          "sample_id": "fabric_001_617d600aeb9b7d3be79f",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 516
+        },
+        {
+          "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 329
+        },
+        {
+          "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 5
+        },
+        {
+          "sample_id": "fabric_001_a83a5ac14c625b9582e7",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 165
+        },
+        {
+          "sample_id": "fabric_001_b6f7f65717feff39ba28",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_ba30fbd53e98ad17e9bd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 2206
+        },
+        {
+          "sample_id": "fabric_001_bba7e17511bf1f88649c",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_d2d3427c6bf3f5dd334f",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_d4b29beccf9f3af5d15d",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_04c354b471c589b58b9a",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_06cbb32d5ada23fa9b78",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 246
+        },
+        {
+          "sample_id": "fabric_002_3ecd5649021883a107fb",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 272
+        },
+        {
+          "sample_id": "fabric_002_5156a09d74bc86d727cd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 694
+        },
+        {
+          "sample_id": "fabric_002_617626f8097c09e4e8cd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1174
+        },
+        {
+          "sample_id": "fabric_002_6ebc5a33aadf5c983a79",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 696
+        },
+        {
+          "sample_id": "fabric_002_7d0589b14e00db5e1cab",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_8557c9efcc41cd0a670f",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 161
+        },
+        {
+          "sample_id": "fabric_002_8a73e6991683844a8683",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_8c29a03dadaa0c2f9589",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_969bf333950d721aeefc",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_a20aeed5e7f2d7ad49a1",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1958
+        },
+        {
+          "sample_id": "fabric_002_acb2b97d1653e8738792",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 2320
+        },
+        {
+          "sample_id": "fabric_002_b8474450bc4c93e7ee3d",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1315
+        },
+        {
+          "sample_id": "fabric_002_c108d562ffa824d20fa0",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1180
+        },
+        {
+          "sample_id": "fabric_002_c24189158778d152c3b9",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_cd7a659915d4ee256e18",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 478
+        },
+        {
+          "sample_id": "fabric_002_f2da675c8671ecf34535",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_f36c0b3a536d3f7e0237",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_f3963eea9402fc6e0019",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 4868
+        }
+      ],
+      "image_binary": {
+        "tn": 12,
+        "fp": 3,
+        "fn": 1,
+        "tp": 22,
+        "precision": 0.88,
+        "recall": 0.9565217391304348,
+        "f1": 0.9166666666666666,
+        "dice": 0.9166666666666666,
+        "iou": 0.8461538461538461
+      },
+      "pixel_binary": {
+        "tn": 7437963,
+        "fp": 2539,
+        "fn": 5976,
+        "tp": 24626,
+        "precision": 0.9065341431989693,
+        "recall": 0.8047186458401412,
+        "f1": 0.8525975037651254,
+        "dice": 0.8525975037651254,
+        "iou": 0.7430674994719532
+      },
+      "confusion_parity_exact": true,
+      "one_pass_samples": 38,
+      "normalization_count": 1,
+      "rule": "DEFECT iff at least one valid pixel has predicted foreground; raw argmax1..8 for proposed, score>TRAIN-frozen threshold for baselines; no minimum area or morphology.",
+      "inference_seconds_including_loader_hashing": 8.824736700000358,
+      "memory": {
+        "allocated_bytes": 69042688,
+        "reserved_bytes": 285212672,
+        "peak_allocated_bytes": 226352640,
+        "peak_reserved_bytes": 285212672
+      },
+      "environment": {
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "executable": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv-gpu\\Scripts\\python.exe",
+        "torch": "2.8.0+cu129",
+        "torchvision": "0.23.0+cu129",
+        "numpy": "2.2.1",
+        "cuda_runtime": "12.9",
+        "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "compute_capability": [
+          8,
+          6
+        ],
+        "driver": "610.62",
+        "fp32": true,
+        "amp": false,
+        "tf32": false
+      },
+      "training_steps": 0,
+      "backward_calls": 0,
+      "optimizer_created": false,
+      "threshold_tuned": false,
+      "checkpoint_reselected": false,
+      "post_test_development": true,
+      "mock_only": true,
+      "production_eligible": false,
+      "registered": false,
+      "test_evaluated": false
+    },
+    {
+      "seed": 2026,
+      "best_epoch": 99,
+      "checkpoint_sha256": "376d0ee6ea90e5b8deeda1614ddb08a92d7a3ceb8ba419a9849c4adf5a371933",
+      "per_image": [
+        {
+          "sample_id": "fabric_001_0316d7c0c554c66a5e36",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 3
+        },
+        {
+          "sample_id": "fabric_001_26f21f0ca094861574c5",
+          "true_defect": true,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_29d624b13bb6124a7d3d",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 714
+        },
+        {
+          "sample_id": "fabric_001_306b5b7dfdf22556bba2",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_3a3eed722eaa71e35c37",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1151
+        },
+        {
+          "sample_id": "fabric_001_3b59c3d5f6ef58da6000",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 4769
+        },
+        {
+          "sample_id": "fabric_001_5488e8db57a6fb25eaf5",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_5df4555159783e614948",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 717
+        },
+        {
+          "sample_id": "fabric_001_60613438899b4befb3e6",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_617d600aeb9b7d3be79f",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 444
+        },
+        {
+          "sample_id": "fabric_001_688c12ea21b85b5a8ae3",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 285
+        },
+        {
+          "sample_id": "fabric_001_9f1efc3be9dcb6eb3808",
+          "true_defect": true,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_a83a5ac14c625b9582e7",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 181
+        },
+        {
+          "sample_id": "fabric_001_b6f7f65717feff39ba28",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_ba30fbd53e98ad17e9bd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 2517
+        },
+        {
+          "sample_id": "fabric_001_bba7e17511bf1f88649c",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_001_d2d3427c6bf3f5dd334f",
+          "true_defect": false,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 3
+        },
+        {
+          "sample_id": "fabric_001_d4b29beccf9f3af5d15d",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_04c354b471c589b58b9a",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_06cbb32d5ada23fa9b78",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 274
+        },
+        {
+          "sample_id": "fabric_002_3ecd5649021883a107fb",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 338
+        },
+        {
+          "sample_id": "fabric_002_5156a09d74bc86d727cd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 687
+        },
+        {
+          "sample_id": "fabric_002_617626f8097c09e4e8cd",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1229
+        },
+        {
+          "sample_id": "fabric_002_6ebc5a33aadf5c983a79",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 703
+        },
+        {
+          "sample_id": "fabric_002_7d0589b14e00db5e1cab",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_8557c9efcc41cd0a670f",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 212
+        },
+        {
+          "sample_id": "fabric_002_8a73e6991683844a8683",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_8c29a03dadaa0c2f9589",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_969bf333950d721aeefc",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_a20aeed5e7f2d7ad49a1",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1897
+        },
+        {
+          "sample_id": "fabric_002_acb2b97d1653e8738792",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1784
+        },
+        {
+          "sample_id": "fabric_002_b8474450bc4c93e7ee3d",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1839
+        },
+        {
+          "sample_id": "fabric_002_c108d562ffa824d20fa0",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 1235
+        },
+        {
+          "sample_id": "fabric_002_c24189158778d152c3b9",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_cd7a659915d4ee256e18",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 460
+        },
+        {
+          "sample_id": "fabric_002_f2da675c8671ecf34535",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_f36c0b3a536d3f7e0237",
+          "true_defect": false,
+          "predicted_defect": false,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 0
+        },
+        {
+          "sample_id": "fabric_002_f3963eea9402fc6e0019",
+          "true_defect": true,
+          "predicted_defect": true,
+          "valid_pixels": 196608,
+          "predicted_foreground_pixels": 5098
+        }
+      ],
+      "image_binary": {
+        "tn": 14,
+        "fp": 1,
+        "fn": 2,
+        "tp": 21,
+        "precision": 0.9545454545454546,
+        "recall": 0.9130434782608695,
+        "f1": 0.9333333333333333,
+        "dice": 0.9333333333333333,
+        "iou": 0.875
+      },
+      "pixel_binary": {
+        "tn": 7437987,
+        "fp": 2515,
+        "fn": 6577,
+        "tp": 24025,
+        "precision": 0.9052373775433308,
+        "recall": 0.7850794065747336,
+        "f1": 0.8408876133141997,
+        "dice": 0.8408876133141997,
+        "iou": 0.7254582238729353
+      },
+      "confusion_parity_exact": true,
+      "one_pass_samples": 38,
+      "normalization_count": 1,
+      "rule": "DEFECT iff at least one valid pixel has predicted foreground; raw argmax1..8 for proposed, score>TRAIN-frozen threshold for baselines; no minimum area or morphology.",
+      "inference_seconds_including_loader_hashing": 9.890192000002571,
+      "memory": {
+        "allocated_bytes": 69042688,
+        "reserved_bytes": 285212672,
+        "peak_allocated_bytes": 226352640,
+        "peak_reserved_bytes": 285212672
+      },
+      "environment": {
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "executable": "C:\\Users\\Admin\\Desktop\\AI Fabric Detect MVP\\.venv-gpu\\Scripts\\python.exe",
+        "torch": "2.8.0+cu129",
+        "torchvision": "0.23.0+cu129",
+        "numpy": "2.2.1",
+        "cuda_runtime": "12.9",
+        "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "compute_capability": [
+          8,
+          6
+        ],
+        "driver": "610.62",
+        "fp32": true,
+        "amp": false,
+        "tf32": false
+      },
+      "training_steps": 0,
+      "backward_calls": 0,
+      "optimizer_created": false,
+      "threshold_tuned": false,
+      "checkpoint_reselected": false,
+      "post_test_development": true,
+      "mock_only": true,
+      "production_eligible": false,
+      "registered": false,
+      "test_evaluated": false
+    }
+  ],
+  "image_binary_summary": {
+    "precision": {
+      "individual": [
+        0.88,
+        0.88,
+        0.9545454545454546
+      ],
+      "n_defined": 3,
+      "n_null": 0,
+      "mean": 0.9048484848484849,
+      "std": 0.03514106427714965,
+      "minimum": 0.88,
+      "maximum": 0.9545454545454546,
+      "std_ddof": 0
+    },
+    "recall": {
+      "individual": [
+        0.9565217391304348,
+        0.9565217391304348,
+        0.9130434782608695
+      ],
+      "n_defined": 3,
+      "n_null": 0,
+      "mean": 0.9420289855072465,
+      "std": 0.020495848730044893,
+      "minimum": 0.9130434782608695,
+      "maximum": 0.9565217391304348,
+      "std_ddof": 0
+    },
+    "f1": {
+      "individual": [
+        0.9166666666666666,
+        0.9166666666666666,
+        0.9333333333333333
+      ],
+      "n_defined": 3,
+      "n_null": 0,
+      "mean": 0.9222222222222222,
+      "std": 0.007856742013183886,
+      "minimum": 0.9166666666666666,
+      "maximum": 0.9333333333333333,
+      "std_ddof": 0
+    },
+    "tn": {
+      "individual": [
+        12,
+        12,
+        14
+      ],
+      "n_defined": 3,
+      "n_null": 0,
+      "mean": 12.666666666666666,
+      "std": 0.9428090415820634,
+      "minimum": 12,
+      "maximum": 14,
+      "std_ddof": 0
+    },
+    "fp": {
+      "individual": [
+        3,
+        3,
+        1
+      ],
+      "n_defined": 3,
+      "n_null": 0,
+      "mean": 2.3333333333333335,
+      "std": 0.9428090415820634,
+      "minimum": 1,
+      "maximum": 3,
+      "std_ddof": 0
+    },
+    "fn": {
+      "individual": [
+        1,
+        1,
+        2
+      ],
+      "n_defined": 3,
+      "n_null": 0,
+      "mean": 1.3333333333333333,
+      "std": 0.4714045207910317,
+      "minimum": 1,
+      "maximum": 2,
+      "std_ddof": 0
+    },
+    "tp": {
+      "individual": [
+        22,
+        22,
+        21
+      ],
+      "n_defined": 3,
+      "n_null": 0,
+      "mean": 21.666666666666668,
+      "std": 0.4714045207910317,
+      "minimum": 21,
+      "maximum": 22,
+      "std_ddof": 0
+    }
+  },
+  "all_three_seeds": true,
+  "select_best_seed": false,
+  "canonical_test_used": false,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

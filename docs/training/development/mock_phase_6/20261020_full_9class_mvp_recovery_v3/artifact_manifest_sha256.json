@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "path_base": "docs/training/development/mock_phase_6/20261020_full_9class_mvp_recovery_v3",
+  "files": [
+    {
+      "path": "best_checkpoint.pt",
+      "bytes": 49937163,
+      "sha256": "d3c72c8f7219642cdb8265c33eb5bb92a652ecaeb40fa587fbd48ecc22fdbfc8"
+    },
+    {
+      "path": "best_metrics.json",
+      "bytes": 15998,
+      "sha256": "bb4dc663d859705c1e91c7d1c095023f72574f29bb3edc6ca7b8247e61578b28"
+    },
+    {
+      "path": "confusion_matrix_validation.png",
+      "bytes": 32977,
+      "sha256": "fa038b2a41411d1340731134fb48088206e43e809d42202d4e35ff567148c62e"
+    },
+    {
+      "path": "curves.png",
+      "bytes": 72049,
+      "sha256": "c707581c910325b575368d45022a964f025a948b60d0ce6e54561a63d6d41a9c"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 534,
+      "sha256": "c20bb001263fb1f4cf7144e5add1c5062b40123eba3237d4f576990d5364d4a7"
+    },
+    {
+      "path": "epochs.jsonl",
+      "bytes": 5024391,
+      "sha256": "255c9b10a3106c6191227b292f4c583278003e8541d7e2c38973cc78c91d0f06"
+    },
+    {
+      "path": "final_checkpoint.pt",
+      "bytes": 49937163,
+      "sha256": "34976cf3bbcbe68845f152d01e86704a2126bd8d173958eea85af7c04e03c09a"
+    },
+    {
+      "path": "final_metrics.json",
+      "bytes": 16077,
+      "sha256": "8b60fbb556b622c0bd372aea7a96b57ff9d47361e38bf05d87fc49b658e40dfd"
+    },
+    {
+      "path": "last_training_state.pt",
+      "bytes": 201194603,
+      "sha256": "c053ed94bee3c5beb047474d6cd1be623d690ae317b5d83415ee1a83c226454f"
+    },
+    {
+      "path": "per_class_metrics.csv",
+      "bytes": 2405,
+      "sha256": "2e3c9617ac1e40e05d3a1d810dba14dc4fa2b479f81b8f81a38f90cf935a0967"
+    },
+    {
+      "path": "result.json",
+      "bytes": 9526007,
+      "sha256": "6bcb24f9a954e755ba3cb7dda2c2a60a9c33ed870e992b90a2e4379957128b75"
+    },
+    {
+      "path": "run_config.json",
+      "bytes": 7779,
+      "sha256": "b71a117644ee90db8980eb2ecb2ba97ef8bd462762ba53c29ed7540451669d88"
+    },
+    {
+      "path": "visualizations/contact_sheet.png",
+      "bytes": 997528,
+      "sha256": "fecf6267f0bcd05eedae8337b87b77094525ef59f8ba4ae55e61371bc1b7698e"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/class_probability_6.npy",
+      "bytes": 262272,
+      "sha256": "bd3aa761ab75fd3e951553fdb6709a2e76254b88dde85feaf0b067a40bdf44f6"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/class_probability_6.png",
+      "bytes": 261,
+      "sha256": "fc72a0046fad81a8eb6c5985ff9220ecae975ad3aac5b44b4a74fc68bd6921ac"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/error_map.png",
+      "bytes": 343,
+      "sha256": "79c9a4f9bd1cb606a409c3970e0e8fedae5f539e3d8e4b16dac89acd7ebeee98"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/example.json",
+      "bytes": 617,
+      "sha256": "66484b37e7dc73323feb201f70065cca06daee6df2d787059d117e1ffcba4b29"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/foreground_probability_sum.png",
+      "bytes": 548,
+      "sha256": "6c04bfdb75d3d0c0514a5336cbd317b5ac91c3bfbaff4d1ab47206e6447dd566"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/gt_color.png",
+      "bytes": 484,
+      "sha256": "8b1fffe2c344b210768e40faec2f0a0ef516312b966ba09096d18447eaa0f844"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/gt_mask.png",
+      "bytes": 209,
+      "sha256": "92c683df83175ad1c7977e210166b05190f80badbf10d231f2335f0b94139de9"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/input.png",
+      "bytes": 64784,
+      "sha256": "949ab0bc08bc4570fb5ba8229df68a0c8597d60bd679dda1f3712ffaf47e9753"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/overlay.png",
+      "bytes": 64861,
+      "sha256": "233e7c9866094da93fd037a510f1a42667364b6eb328cc59127de6149fc8da32"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/predicted_color.png",
+      "bytes": 406,
+      "sha256": "d9654bfb143a40db947ea35b01da47259003f31c643f532166884cec6ec295b6"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/predicted_mask.png",
+      "bytes": 141,
+      "sha256": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "573d9e8f003fc664cb3db5f5a0f1c9a7a0773e5c1f82ec7c195a9879314a41f3"
+    },
+    {
+      "path": "visualizations/fabric_001_0316d7c0c554c66a5e36/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/class_probability_7.npy",
+      "bytes": 262272,
+      "sha256": "d6f11a3f83f14208dd314e8e78c2aeee71f39eaf136943bfffe353ab437077e8"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/class_probability_7.png",
+      "bytes": 261,
+      "sha256": "fc72a0046fad81a8eb6c5985ff9220ecae975ad3aac5b44b4a74fc68bd6921ac"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/error_map.png",
+      "bytes": 388,
+      "sha256": "bf953e340a54422b07224136963cf9acadf9f45af113fc7f5b877be830b75dbd"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/example.json",
+      "bytes": 617,
+      "sha256": "931a1b453fbbc4c611137e295e302ff4e50b83af2fa9fc2081033b3719aa654a"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/foreground_probability_sum.png",
+      "bytes": 383,
+      "sha256": "4801dfa912a113b3fe19351b2447fd6cb034abfe75e2459718a15187181c350f"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/gt_color.png",
+      "bytes": 536,
+      "sha256": "0fac92d8e3c53ccdf08daebb6d88b8ad368019fd44e511ec7def888f26913aec"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/gt_mask.png",
+      "bytes": 250,
+      "sha256": "1bde55b7044791bc863689fc60c3b49b6f494dcd2ad1abbfe90054f4c6c84492"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/input.png",
+      "bytes": 61115,
+      "sha256": "8314f979379dbe6bc07bb31ba32223f885eee43a7223eebb6d80b160ce187112"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/overlay.png",
+      "bytes": 61382,
+      "sha256": "15615dbb66d3bbb5aed531668bf720f83237d3243f4d94a6ee102c437e5a6eb1"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/predicted_color.png",
+      "bytes": 406,
+      "sha256": "d9654bfb143a40db947ea35b01da47259003f31c643f532166884cec6ec295b6"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/predicted_mask.png",
+      "bytes": 141,
+      "sha256": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "347f2bedadead89046c24b0605afa535809593f10a73f26fb037424f18646f92"
+    },
+    {
+      "path": "visualizations/fabric_001_26f21f0ca094861574c5/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/class_probability_4.npy",
+      "bytes": 262272,
+      "sha256": "74d52e86cd15ac40661659e7ea2f0457d45a837474a0e85f4bda1eb08bd6047b"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/class_probability_4.png",
+      "bytes": 477,
+      "sha256": "6af427194ad490a741d5642a21210582ab2e72b779c17459c626a5f0a000a3e1"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/error_map.png",
+      "bytes": 429,
+      "sha256": "ffe516f1f1a48c5092382b8a67924fc80a57951b0d034eaf4c76d8563c09b17c"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/example.json",
+      "bytes": 619,
+      "sha256": "2651f1475d811e015e4773ac3fec47b4d23e04fcbc81dbefe4e3af5a5dac3775"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/foreground_probability_sum.png",
+      "bytes": 1186,
+      "sha256": "5b5c850a184fe56bc0b1961078671ab749b8175162b39958abad47f8438d6561"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/gt_color.png",
+      "bytes": 494,
+      "sha256": "81514f8708951d1bb570103bd05948e7b5fb86eada950aae2f9a44489313b5c0"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/gt_mask.png",
+      "bytes": 218,
+      "sha256": "5a23df58cb4cea5ff07fbacb1b5ecb06d3220f86a5c827979e366780ee958163"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/input.png",
+      "bytes": 64713,
+      "sha256": "6d827594488de3c5d737a7a8ea5acb78792882300c8b49728c01b0bbbbdc30d7"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/overlay.png",
+      "bytes": 65109,
+      "sha256": "01f03f444171a89d8e08be545c56189e374dddfd79dde05de1ed9855db64299b"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/predicted_color.png",
+      "bytes": 634,
+      "sha256": "02564db5b7d92c781fc63fe86d3d472623e1a6187e746e4f7c9b890cbcad69bd"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/predicted_mask.png",
+      "bytes": 325,
+      "sha256": "703175ec5193d465242218a15a5f0a64cb3e9358c23ff7dc9396f6812f60a100"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "4fdec569774cf99bc774682d81378b4eed65f4def24d6f872d00815bf51d791d"
+    },
+    {
+      "path": "visualizations/fabric_001_29d624b13bb6124a7d3d/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/error_map.png",
+      "bytes": 347,
+      "sha256": "fd38f7d6a745c4e4aa304567790e80ed3b630a31e079e0451dc47e2b59cfd250"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/example.json",
+      "bytes": 580,
+      "sha256": "50f450083642544439690b9a1dc0f7d48827e8410ba9c086d98d8f27bdce84e4"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/foreground_probability_sum.png",
+      "bytes": 715,
+      "sha256": "810097e15b10de4ee3a466487941924ebfede4aa5cb68e0bfb8abaea803370fe"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/gt_color.png",
+      "bytes": 406,
+      "sha256": "d9654bfb143a40db947ea35b01da47259003f31c643f532166884cec6ec295b6"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/gt_mask.png",
+      "bytes": 141,
+      "sha256": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/input.png",
+      "bytes": 64685,
+      "sha256": "52957b9f4a11aaf021747970971717c1f9458733b305396e439f01058c91315c"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/overlay.png",
+      "bytes": 64805,
+      "sha256": "562553dcc19e473cf14e3aac80249dd82c3f793d45d3f31590d22efa51994b70"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/predicted_color.png",
+      "bytes": 490,
+      "sha256": "ccbfdf1bc9bbda9ca57033bb4c14bde8f9e3e3e4dcc5a108fe05ec51fe7ba230"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/predicted_mask.png",
+      "bytes": 211,
+      "sha256": "b583deed759337ad78bc8a7e245b2017777f0ccd4da9cb36befcd60846fb0712"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "6351285a5b6f612b5213c86d73aabd99e6a11461e9fbce1e0838cb9e010fff67"
+    },
+    {
+      "path": "visualizations/fabric_001_306b5b7dfdf22556bba2/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/class_probability_2.npy",
+      "bytes": 262272,
+      "sha256": "5020013421833975d81a0223a573f4b3b965fc2ae8cdf77578351850ccc6d946"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/class_probability_2.png",
+      "bytes": 1318,
+      "sha256": "4738263a2abe98f0f903075c533c8583db9c78cb292fea66eaba7dc23df36c2f"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/error_map.png",
+      "bytes": 692,
+      "sha256": "e5a2dd24272be1672dc08517864eebd6e572ef967c6dd73c2a6840bf1c068fbc"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/example.json",
+      "bytes": 593,
+      "sha256": "d5258f44c9104f6bec6825282ca758cdd666ae7bd79902bcf339a70a1bc85b36"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/foreground_probability_sum.png",
+      "bytes": 1348,
+      "sha256": "1f146b390a7ccbef44d4a028ea37a73c1a1d9a4bf01033bc2746df65efe0b88e"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/gt_color.png",
+      "bytes": 785,
+      "sha256": "a61f7286a8135477ca88f62b987ddc75510e43803b58c778bacf3efaf83e8dad"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/gt_mask.png",
+      "bytes": 491,
+      "sha256": "b1f5e8eb71eaa6727e0c9787912f5833009934f2091911b00c1efd063d48af12"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/input.png",
+      "bytes": 59056,
+      "sha256": "055170f0a9436315e506c3013c4e482baf51f6809c6a54b6d08dbf8867506f38"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/overlay.png",
+      "bytes": 59315,
+      "sha256": "33f622a6597cd842f3fb52d470189fa55ed22ee2f0a3574282ed9919f39b92be"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/predicted_color.png",
+      "bytes": 583,
+      "sha256": "b94b03f3e55ce8470b59c0d8a0e3fa342c416989338dfdc65714193115d1c2ac"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/predicted_mask.png",
+      "bytes": 298,
+      "sha256": "21075c4148e3ed0c3fa8d806ec765e9c734a47940a36119ef5ef01752e4e23ab"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "350d15307f310edef6b075e4740837a8c30970a71a669608d167a2a8442d542f"
+    },
+    {
+      "path": "visualizations/fabric_001_3a3eed722eaa71e35c37/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/class_probability_8.npy",
+      "bytes": 262272,
+      "sha256": "f64ae480f5e417e1efe05c3e519147618a26d989844f486879daebd97aa71b7b"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/class_probability_8.png",
+      "bytes": 1194,
+      "sha256": "d07638310c18333a69c8c547f2cefa651de56ccd7d38cb50f8647c27057493d5"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/error_map.png",
+      "bytes": 510,
+      "sha256": "87902edbb364d0f49033447e08f523038a6931431f145d9561e8abe1566e3582"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/example.json",
+      "bytes": 593,
+      "sha256": "63f67d3d00713bfed07e6270219120563bb240441e3622744d5051c3daa3ce62"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/foreground_probability_sum.png",
+      "bytes": 1611,
+      "sha256": "9c034742d01a5abb2c3b6164861345dbc7eb6a194a2af793574ff42698a7528b"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/gt_color.png",
+      "bytes": 485,
+      "sha256": "2049a06a28dfc83669ed0ee58ef4681cd1f1dd813fedb8175b9a31b93bc28c93"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/gt_mask.png",
+      "bytes": 220,
+      "sha256": "0ea9c4e420963d0b41d9f008f8f559d24c3c77193fd60980d1b44b435189b080"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/input.png",
+      "bytes": 66050,
+      "sha256": "e7a39518c2d785d1737606325e2b2f9bbb9af393caddffd820b9bc293017d255"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/overlay.png",
+      "bytes": 66751,
+      "sha256": "71bd9ac68d8554779de3709ed808d17f550800a109c432547e8eac9efa8d07e5"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/predicted_color.png",
+      "bytes": 714,
+      "sha256": "a8c4c07b265dc75b9b850f6cf15dda8ad03bb222b62eac2dc8f8a7d7712f84b5"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/predicted_mask.png",
+      "bytes": 379,
+      "sha256": "be1bb75103f127e5b023713037e9b953536566ce5b3622950bda2d837d8b3f39"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "8edb24e9a5f9ceb0f20c91f51f5b2a4b4029739ae738fd9301ba63a78285459c"
+    },
+    {
+      "path": "visualizations/fabric_001_3b59c3d5f6ef58da6000/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/error_map.png",
+      "bytes": 310,
+      "sha256": "041f1f5881094bfd202a205b9aeff03292fd955aca092b0da7dda4eff87bd985"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/example.json",
+      "bytes": 580,
+      "sha256": "32fa50e10123bc6af829434cfade1c1d500f70edc3f42604a766d5ec461dbae2"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/foreground_probability_sum.png",
+      "bytes": 609,
+      "sha256": "b6c2f05372b033d19f231a3faf561cdbc24a8b7db8b5ab70b8308988e56909ea"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/gt_color.png",
+      "bytes": 406,
+      "sha256": "d9654bfb143a40db947ea35b01da47259003f31c643f532166884cec6ec295b6"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/gt_mask.png",
+      "bytes": 141,
+      "sha256": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/input.png",
+      "bytes": 66245,
+      "sha256": "878ffdbba55722b4dd1a55f50906b4f86fb093c07f07464fd9fac1df4c6a6e6b"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/overlay.png",
+      "bytes": 66319,
+      "sha256": "a5192b44e4aac5e3172d774adc4c1cb4d622481be576baecbbc5a5781d5cd3e8"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/predicted_color.png",
+      "bytes": 450,
+      "sha256": "7a3381a9f7a9c029c99ab28469c87129c3e6de31a50e3b08176ffdc238ad0ee7"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/predicted_mask.png",
+      "bytes": 179,
+      "sha256": "76c37cc94af949761051169d8655050d7c9eba42404b293ea6253aae86c1742c"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "3b6344c608d0cc270ef47b51b2fbc5fabd37ce0b6168d0c54c580ccb11d249a5"
+    },
+    {
+      "path": "visualizations/fabric_001_5488e8db57a6fb25eaf5/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/error_map.png",
+      "bytes": 270,
+      "sha256": "3b93f26267630963185ee67d8020972faee108a7bca80db725817e4680c9955c"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/example.json",
+      "bytes": 578,
+      "sha256": "814390a993eb1efaa0d050c95816a72ea5dbed1300585021fd1b7389cdf4de4c"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/foreground_probability_sum.png",
+      "bytes": 282,
+      "sha256": "c881ec33aa8ac69c9f8124ab45b9a6edf22c9e894385a01aca670c22e6f6c4c0"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/gt_color.png",
+      "bytes": 406,
+      "sha256": "d9654bfb143a40db947ea35b01da47259003f31c643f532166884cec6ec295b6"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/gt_mask.png",
+      "bytes": 141,
+      "sha256": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/input.png",
+      "bytes": 61103,
+      "sha256": "a4a954d75191eb92adc99f4139bf84b8efce789759464289db29cc660ed05d95"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/overlay.png",
+      "bytes": 61103,
+      "sha256": "a4a954d75191eb92adc99f4139bf84b8efce789759464289db29cc660ed05d95"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/predicted_color.png",
+      "bytes": 406,
+      "sha256": "d9654bfb143a40db947ea35b01da47259003f31c643f532166884cec6ec295b6"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/predicted_mask.png",
+      "bytes": 141,
+      "sha256": "39962cd5bc9f4f0446341d3e6e0c6c37336ddeb2e026a17a3d06bb6cb3266daf"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "6e7d7bd4755a41407a6d7027268874e8a44db618bb253b96aeeea194d9e5bd0d"
+    },
+    {
+      "path": "visualizations/fabric_001_60613438899b4befb3e6/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/class_probability_3.npy",
+      "bytes": 262272,
+      "sha256": "2798e200429049f6d2b3e8b7a283edddc3e2c312bece433dd80138cb16eb091f"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/class_probability_3.png",
+      "bytes": 261,
+      "sha256": "fc72a0046fad81a8eb6c5985ff9220ecae975ad3aac5b44b4a74fc68bd6921ac"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/error_map.png",
+      "bytes": 385,
+      "sha256": "c47801d9347e2ac33af4b15e67e3d37e49e13ca4c799aebba2718a583ce73502"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/example.json",
+      "bytes": 592,
+      "sha256": "a74a5cf8f14f975efb7dae7015f93897da12ed4cfd69b885d4fbd50cac20a8c8"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/foreground_probability_sum.png",
+      "bytes": 720,
+      "sha256": "eed0e034f1c2c6a84a907e9d7ed3e796473c8bd61d514fb38ddc197c78516f1e"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/gt_color.png",
+      "bytes": 467,
+      "sha256": "44d52296666f9cc67d564c38c013e6065d87ce22b72e29c72c8ca90338cc9b01"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/gt_mask.png",
+      "bytes": 191,
+      "sha256": "1622fa198d48aacf34d7efd6582613a1a12de0c1596b44aca41aa574eed0ef40"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/input.png",
+      "bytes": 64714,
+      "sha256": "7aa8aab6ef4789e3da956e6d1995c164dd699c6583bc2eb20996334a8ef06533"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/overlay.png",
+      "bytes": 64851,
+      "sha256": "3ecaba14ace3e6e8703f0affa1b413fef8db1c926cd158928d714a4c8b215f3a"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/predicted_color.png",
+      "bytes": 490,
+      "sha256": "1d621c704777486fdc5be262f4eb571bf6484a51ebaa15bfec7b8b167d92aecb"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/predicted_mask.png",
+      "bytes": 215,
+      "sha256": "6f8b04c4975c3e4053c5ee0577ddb546ed3ef10d56a834bff9a20456c4997dd6"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "d9b1a0489dd3e240c52f204016eb957c88f3ccaba3b3ee6331acc4b631238b43"
+    },
+    {
+      "path": "visualizations/fabric_001_688c12ea21b85b5a8ae3/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/class_probability_1.npy",
+      "bytes": 262272,
+      "sha256": "7fcc470e1d5bcf9fda271ed387ba30702d362fd61f2e8615790941e7cccd30a6"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/class_probability_1.png",
+      "bytes": 261,
+      "sha256": "fc72a0046fad81a8eb6c5985ff9220ecae975ad3aac5b44b4a74fc68bd6921ac"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/error_map.png",
+      "bytes": 363,
+      "sha256": "1755eac91b949a59bb741033092cf4180b0aeb7cee59502976740a2132193591"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/example.json",
+      "bytes": 591,
+      "sha256": "853ca0d969292c7d5b40ea8c9b8fd04eb4a6836960e07299319872d8edef719b"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/foreground_probability_sum.png",
+      "bytes": 612,
+      "sha256": "acef56b1494968f1aabb9c486877cd5846fb571816a8ff96ed4d5122ba3b5628"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/gt_color.png",
+      "bytes": 474,
+      "sha256": "93edd807ab40059b52e206842d8eacdab3f46e0bba71eaf4225a31857241d760"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/gt_mask.png",
+      "bytes": 209,
+      "sha256": "87df965904afe5d65f8c39ba6823aba1d81fa6301e11035bc13c22b2cfff38a6"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/input.png",
+      "bytes": 66248,
+      "sha256": "aafa83913e11a09088e59f2563f2bfa52d8e15ea035ca72550d74c0135733534"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/overlay.png",
+      "bytes": 66494,
+      "sha256": "1fc0076498028cb0d9cf1441d9141960f0ff6e213ad8627e5ada1bf67679415f"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/predicted_color.png",
+      "bytes": 440,
+      "sha256": "da726ab91ad1b905d9880ed605c95302404d37e6921bccc4c364d43255e1ae97"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/predicted_mask.png",
+      "bytes": 176,
+      "sha256": "77e82fb9bc1dd955ebdbfa0eb08b1a55c562da10d5dbf949818ae2a90ae97023"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "fd3a51dd2ee667bf1911a97d8b704834f95137798221e8cf240f0dc585547ac5"
+    },
+    {
+      "path": "visualizations/fabric_001_9f1efc3be9dcb6eb3808/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/class_probability_5.npy",
+      "bytes": 262272,
+      "sha256": "76d70a5b4405b1930526ec093f8c5e686350c610ce69d3a70104b75912452d79"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/class_probability_5.png",
+      "bytes": 380,
+      "sha256": "062d1c625159f5e80db008d5b4353223614fc621628da72c2248a3ebfffaef07"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/error_map.png",
+      "bytes": 426,
+      "sha256": "ce994865f7e1b8ed64d3d6e421307ed0369ebee8e2784db61a800aff68193079"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/example.json",
+      "bytes": 592,
+      "sha256": "91cc635d307706fb29f240daada50a17d5acc25a64db8ec547334f8c6791492c"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/foreground_probability_sum.png",
+      "bytes": 708,
+      "sha256": "beebefc5ab4cbe1e7123126dca45e258b6d620f5e5c49d59d8b800879ec4fdfe"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/gt_color.png",
+      "bytes": 575,
+      "sha256": "054c8f15f926d506de433c7dae0aa5b13422cf0674f97cae0266612c90a5eba1"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/gt_mask.png",
+      "bytes": 292,
+      "sha256": "3a8404b77b2550acf00b39000fe79d2db0c34e708acec55e88fadc5939b37043"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/input.png",
+      "bytes": 63840,
+      "sha256": "61bc5dc73305e0a0003013a2aa21e011abe500864497a5a244b3d163268b11f7"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/overlay.png",
+      "bytes": 64226,
+      "sha256": "b6e6d4866350aa11f2336fa2d32600f23b949b239943a1e5dd7634035e73eead"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/predicted_color.png",
+      "bytes": 464,
+      "sha256": "409ffe0cc01190f63efd750ed9b44cbf7bdaea978e144c0bc59ebdccede3969d"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/predicted_mask.png",
+      "bytes": 186,
+      "sha256": "ccd15fe184f11aaf3678ea5e16e68037b179ba3d6c6b593ac1d6f1a1165122b0"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/probabilities.npy",
+      "bytes": 2359424,
+      "sha256": "f2442adcb87530270ca0f8a7cbfe45393ac93951c508e800e1e391b70598320a"
+    },
+    {
+      "path": "visualizations/fabric_001_ba30fbd53e98ad17e9bd/valid_pixels.png",
+      "bytes": 472,
+      "sha256": "42273c0d96e59caac91114b14916520f04d71fb02aff5d1e47db5dd2787e7042"
+    },
+    {
+      "path": "visualizations/representative_examples.json",
+      "bytes": 8073,
+      "sha256": "de44e08d449ff958e6b80cc3dc2c7b565c27ab31e959712575df59e2e1471a95"
+    }
+  ],
+  "self_excluded": true,
+  "self_exclusion_reason": "A SHA256 manifest cannot include its own checksum without recursion; closure report hashes this manifest separately.",
+  "mock_only": true,
+  "production_eligible": false
+}

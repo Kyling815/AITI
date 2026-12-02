@@ -1,0 +1,10 @@
+{
+  "threshold": 0.0,
+  "procedure": "Default signed linear SVM decision boundary, fixed in protocol; no calibration/search",
+  "validation_used": false,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

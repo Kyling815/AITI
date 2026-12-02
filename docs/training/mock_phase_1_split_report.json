@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "phase": 1,
+  "algorithm_version": "mock_grouped_split_v1",
+  "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+  "disclaimer": "NOT PRODUCTION EVIDENCE",
+  "status": "SPLIT_READY_FOR_REVIEW_NOT_TRAINING_APPROVAL",
+  "scope": "Data/Mock_Data ONLY",
+  "path_base": "Data/Mock_Data",
+  "mock_data": true,
+  "manifest": {
+    "path": "metadata/mock_supervised_manifest_v1.csv",
+    "sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+    "samples": 250
+  },
+  "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+  "taxonomy": {
+    "0": "background",
+    "1": "broken_or_loose_yarn",
+    "2": "crease_or_pressure_line",
+    "3": "foreign_fiber",
+    "4": "hole_or_cut",
+    "5": "missing_structure_or_loop",
+    "6": "scratch_or_abrasion",
+    "7": "stain_or_oil",
+    "8": "texture_distortion"
+  },
+  "seed": 42,
+  "requested_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "grouping_policy": {
+    "hard": [
+      "source_group",
+      "source_sha256",
+      "image_sha256",
+      "mask_sha256",
+      "transitive_content_overlap_across_roles"
+    ],
+    "lot_group": "DIAGNOSTIC_ONLY_LEGACY_ROLE_NAMES_NOT_ACQUISITION_IDS",
+    "real_capture_provenance_verified": false
+  },
+  "optimization": {
+    "method": "bounded_exhaustive_metadata_only",
+    "max_components": 10,
+    "examined": 6561,
+    "feasible": 5294,
+    "objective_order": [
+      "missing_fabric_class_pairs_all_partitions",
+      "missing_validation_test_classes",
+      "sample_ratio_squared_error",
+      "class_ratio_squared_error",
+      "seeded_tie_break"
+    ],
+    "selected_objective_without_seed_tie": [
+      0,
+      0,
+      0.000248,
+      0.08586346701731
+    ],
+    "uses_model_metrics": false
+  },
+  "source_groups": 62,
+  "connected_components": 8,
+  "partitions": {
+    "train": {
+      "images": 172,
+      "good": 95,
+      "defect": 77,
+      "source_groups": 42,
+      "class_counts": {
+        "background": 95,
+        "broken_or_loose_yarn": 12,
+        "crease_or_pressure_line": 8,
+        "foreign_fiber": 8,
+        "hole_or_cut": 10,
+        "missing_structure_or_loop": 7,
+        "scratch_or_abrasion": 12,
+        "stain_or_oil": 12,
+        "texture_distortion": 8
+      },
+      "missing_classes": [],
+      "per_fabric": {
+        "fabric_001": {
+          "images": 83,
+          "class_counts": {
+            "background": 44,
+            "broken_or_loose_yarn": 6,
+            "crease_or_pressure_line": 4,
+            "foreign_fiber": 4,
+            "hole_or_cut": 5,
+            "missing_structure_or_loop": 4,
+            "scratch_or_abrasion": 6,
+            "stain_or_oil": 6,
+            "texture_distortion": 4
+          },
+          "missing_classes": []
+        },
+        "fabric_002": {
+          "images": 89,
+          "class_counts": {
+            "background": 51,
+            "broken_or_loose_yarn": 6,
+            "crease_or_pressure_line": 4,
+            "foreign_fiber": 4,
+            "hole_or_cut": 5,
+            "missing_structure_or_loop": 3,
+            "scratch_or_abrasion": 6,
+            "stain_or_oil": 6,
+            "texture_distortion": 4
+          },
+          "missing_classes": []
+        }
+      },
+      "ratio": 0.688,
+      "component_ids": [
+        "component_170fce87b7db81e7e69a4d33",
+        "component_1af16c023c2f7e82b28f68fe",
+        "component_4dcf06be3596332e7bb61c3b",
+        "component_c5887199e91f5245aad4f02c",
+        "component_c6a7b27883ad35ba99b816d9",
+        "component_ecf3f5afc7b515ab4d700e49"
+      ]
+    },
+    "validation": {
+      "images": 38,
+      "good": 15,
+      "defect": 23,
+      "source_groups": 11,
+      "class_counts": {
+        "background": 15,
+        "broken_or_loose_yarn": 4,
+        "crease_or_pressure_line": 2,
+        "foreign_fiber": 2,
+        "hole_or_cut": 4,
+        "missing_structure_or_loop": 3,
+        "scratch_or_abrasion": 2,
+        "stain_or_oil": 4,
+        "texture_distortion": 2
+      },
+      "missing_classes": [],
+      "per_fabric": {
+        "fabric_001": {
+          "images": 18,
+          "class_counts": {
+            "background": 7,
+            "broken_or_loose_yarn": 2,
+            "crease_or_pressure_line": 1,
+            "foreign_fiber": 1,
+            "hole_or_cut": 2,
+            "missing_structure_or_loop": 1,
+            "scratch_or_abrasion": 1,
+            "stain_or_oil": 2,
+            "texture_distortion": 1
+          },
+          "missing_classes": []
+        },
+        "fabric_002": {
+          "images": 20,
+          "class_counts": {
+            "background": 8,
+            "broken_or_loose_yarn": 2,
+            "crease_or_pressure_line": 1,
+            "foreign_fiber": 1,
+            "hole_or_cut": 2,
+            "missing_structure_or_loop": 2,
+            "scratch_or_abrasion": 1,
+            "stain_or_oil": 2,
+            "texture_distortion": 1
+          },
+          "missing_classes": []
+        }
+      },
+      "ratio": 0.152,
+      "component_ids": [
+        "component_5076f64e9d10b2a56f24c07f"
+      ]
+    },
+    "test": {
+      "images": 40,
+      "good": 20,
+      "defect": 20,
+      "source_groups": 9,
+      "class_counts": {
+        "background": 20,
+        "broken_or_loose_yarn": 2,
+        "crease_or_pressure_line": 2,
+        "foreign_fiber": 2,
+        "hole_or_cut": 4,
+        "missing_structure_or_loop": 2,
+        "scratch_or_abrasion": 4,
+        "stain_or_oil": 2,
+        "texture_distortion": 2
+      },
+      "missing_classes": [],
+      "per_fabric": {
+        "fabric_001": {
+          "images": 20,
+          "class_counts": {
+            "background": 10,
+            "broken_or_loose_yarn": 1,
+            "crease_or_pressure_line": 1,
+            "foreign_fiber": 1,
+            "hole_or_cut": 2,
+            "missing_structure_or_loop": 1,
+            "scratch_or_abrasion": 2,
+            "stain_or_oil": 1,
+            "texture_distortion": 1
+          },
+          "missing_classes": []
+        },
+        "fabric_002": {
+          "images": 20,
+          "class_counts": {
+            "background": 10,
+            "broken_or_loose_yarn": 1,
+            "crease_or_pressure_line": 1,
+            "foreign_fiber": 1,
+            "hole_or_cut": 2,
+            "missing_structure_or_loop": 1,
+            "scratch_or_abrasion": 2,
+            "stain_or_oil": 1,
+            "texture_distortion": 1
+          },
+          "missing_classes": []
+        }
+      },
+      "ratio": 0.16,
+      "component_ids": [
+        "component_47477ec2f0a9663f6dd73409"
+      ]
+    }
+  },
+  "checks": {
+    "all_samples_assigned_exactly_once": true,
+    "connected_components_disjoint": true,
+    "cross_split_overlaps": {
+      "source_group": {
+        "train/validation": [],
+        "train/test": [],
+        "validation/test": []
+      },
+      "image_sha256": {
+        "train/validation": [],
+        "train/test": [],
+        "validation/test": []
+      },
+      "mask_sha256": {
+        "train/validation": [],
+        "train/test": [],
+        "validation/test": []
+      },
+      "source_sha256": {
+        "train/validation": [],
+        "train/test": [],
+        "validation/test": []
+      }
+    },
+    "train_all_nine_classes": true
+  },
+  "legacy_lot_role_overlap": {
+    "train/validation": [
+      "lot_002"
+    ],
+    "train/test": [
+      "lot_003"
+    ],
+    "validation/test": []
+  },
+  "warnings": [
+    "MOCK held-out development test only; NOT fresh production locked-test evidence.",
+    "Legacy lot_group values are role-like folder names, not verified acquisition lots; no roll/lot/camera independence claimed.",
+    "Ratios are approximate because entire source/content/mask components are indivisible.",
+    "Identical binary mask templates are grouped, but near-duplicate morphology/generator-family reuse is not ruled out.",
+    "Test labels/counts were used only for split coverage, never checkpoint/threshold selection or model quality scoring.",
+    "Full class coverage does not imply enough independent samples for reliable statistical quality estimates."
+  ],
+  "augmentation_applied": false,
+  "masks_written": false,
+  "training_started": false,
+  "thresholds_tuned": false,
+  "production_approved": false,
+  "fresh_locked_test": false,
+  "next_phase_started": false,
+  "model_metrics": {
+    "recall": null,
+    "precision": null,
+    "f1": null,
+    "iou": null,
+    "dice": null
+  },
+  "input_audit": {
+    "source_files": 563,
+    "canonical_images": 250,
+    "canonical_defect_pairs": 120,
+    "all_mock_valid_binary_pairs": 140,
+    "mask_pairing_geometry_checks": "PASS_SCOPED_PHASE0_REAUDIT",
+    "good_masks_generated": false
+  },
+  "report_date": "2026-10-18",
+  "timezone": "Asia/Bangkok",
+  "phase_name": "DEFINE TRAIN/VAL/TEST SPLITS",
+  "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+  "files_created": [
+    "backend/app/services/mock_dataset_split.py",
+    "scripts/prepare_mock_split.py",
+    "tests/mock_dataset_split_fixtures.py",
+    "tests/test_mock_dataset_split.py",
+    "tests/test_mock_dataset_split_integration.py",
+    "Data/Mock_Data/metadata/mock_split_v1.json",
+    "docs/training/mock_phase_1_split_report.md",
+    "docs/training/mock_phase_1_split_report.json"
+  ],
+  "files_modified": [],
+  "source_files_modified": [],
+  "production_registry_modified": false,
+  "registry_fabric_statuses": {
+    "fabric_001": "INACTIVE",
+    "fabric_002": "INACTIVE"
+  },
+  "fp16_status": "REJECTED_NO_FALLBACK",
+  "release_status": "BLOCKED BY DATA / TRAINED CANDIDATE",
+  "review_status": "WAITING_FOR_USER_REVIEW",
+  "excluded_from_split": [
+    "Data outside Data/Mock_Data",
+    "contact sheets",
+    "original copies as additional training samples",
+    "legacy synthetic_good/synthetic_defect/masks as additional training samples",
+    "historical/postmortem data as fresh production locked-test evidence"
+  ],
+  "assumptions": [
+    "Known original-source SHA/manifest lineage defines source_group; acquisition provenance is not invented.",
+    "Legacy lot_group names encode prior roles, not verified capture lots, and are diagnostic only.",
+    "Full fabric/class coverage takes precedence over exact 70/15/15 proportions.",
+    "All byte-identical masks join components, even across fabric/class/roles.",
+    "The split is mock development only, never production acceptance evidence."
+  ],
+  "limitations": [
+    "MOCK held-out development test only; NOT fresh production locked-test evidence.",
+    "Legacy lot_group values are role-like folder names, not verified acquisition lots; no roll/lot/camera independence claimed.",
+    "Ratios are approximate because entire source/content/mask components are indivisible.",
+    "Identical binary mask templates are grouped, but near-duplicate morphology/generator-family reuse is not ruled out.",
+    "Test labels/counts were used only for split coverage, never checkpoint/threshold selection or model quality scoring.",
+    "Full class coverage does not imply enough independent samples for reliable statistical quality estimates.",
+    "Validation and test each have exactly one connected component.",
+    "No pixel prevalence/class weights, loader, augmentation or training in Phase 1.",
+    "Exact solver is deliberately limited to at most 10 components; larger corpus requires a reviewed version."
+  ],
+  "metrics_scope": {
+    "MOCK_SYNTHETIC": "Dataset inventory and metadata-only split statistics/checks",
+    "REAL": "NOT EVALUATED",
+    "NOT_MEASURED": [
+      "trained_model_quality",
+      "pixel_class_prevalence",
+      "latency",
+      "throughput",
+      "vram",
+      "production_acceptance"
+    ]
+  },
+  "tests": {
+    "unit": {
+      "passed": 32,
+      "failed": 0,
+      "seconds": 0.32
+    },
+    "integration": {
+      "passed": 8,
+      "failed": 0,
+      "seconds": 34.35
+    },
+    "published_split_verification": "PASS_READONLY_BYTE_EQUALITY",
+    "initial_focused_run": {
+      "passed": 37,
+      "failed": 3,
+      "resolved": "Fixture/assertion corrections; no production dataset changed or guard disabled"
+    },
+    "full_regression": {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/check_phase0_baseline.py --regression --frontend",
+      "passed": 2015,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 399.78,
+      "exit_code": 0,
+      "warning": "FAISS loader imports deprecated numpy.core._multiarray_umath"
+    },
+    "frontend_build": {
+      "status": "PASS",
+      "modules": 22,
+      "vite_build_ms": 132
+    },
+    "api_faiss_existing_runtime_smoke": "PASS_TEMP_DB_STORAGE_FIXTURES"
+  },
+  "integrity_verification": {
+    "mock": {
+      "files": 564,
+      "missing": [],
+      "modified": []
+    },
+    "outside": {
+      "files": 435,
+      "missing": [],
+      "modified": []
+    },
+    "new_files_in_audited_roots": [
+      "Data/Mock_Data/metadata/mock_split_v1.json"
+    ],
+    "current_files": 1000,
+    "scope": "SHA-256 integrity only for outside datasets/storage; never split or quality evidence",
+    "pass": true
+  },
+  "code_frozen_before_final_tests": true
+}

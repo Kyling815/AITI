@@ -1,0 +1,16 @@
+{
+  "python": "3.11.9",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "cuda_runtime": "12.9",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "capability": [
+    8,
+    6
+  ],
+  "cpu_threads": 2,
+  "eval_only": true,
+  "no_grad": true,
+  "tf32": false,
+  "amp": false
+}

@@ -1,0 +1,1559 @@
+{
+  "schema_version": 1,
+  "phase": "5C",
+  "phase_name": "BINARY DEFECT-VS-BACKGROUND OVERFIT DIAGNOSTIC",
+  "report_date": "2026-10-19",
+  "timezone": "Asia/Bangkok",
+  "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+  "disclaimer": "NOT PRODUCTION EVIDENCE",
+  "review_status": "WAITING_FOR_USER_REVIEW",
+  "implementation_complete": true,
+  "recommendation": "BINARY OVERFIT FAILED — DEEPER TRAINING ISSUE",
+  "scientific_overfit_gate": "FAILED",
+  "phase6_status": "BLOCKED — NOT STARTED",
+  "release_status": "BLOCKED BY DATA / TRAINED CANDIDATE",
+  "production_candidate_created": false,
+  "registered": false,
+  "checkpoint_saved": false,
+  "full_training_started": false,
+  "phase6_started": false,
+  "configuration": {
+    "phase": "5C",
+    "version": "20261019_binary_v1",
+    "seed": 42,
+    "input_size": 256,
+    "batch_size": 1,
+    "precision": "FP32",
+    "task": "DIAGNOSTIC BINARY LOCALIZATION ONLY",
+    "taxonomy": [
+      "background",
+      "any_defect"
+    ],
+    "output_channels": 2,
+    "label_mapping": "0->0; original classes 1..8->1 in RAM ONLY after unchanged loader preprocessing/seal",
+    "source_masks_modified": false,
+    "remapped_training_masks_serialized": false,
+    "encoder": "Independent ResNet18 ImageNet1K_V1",
+    "decoder_channels": [
+      128,
+      64,
+      32,
+      16,
+      16
+    ],
+    "optimizer": "AdamW",
+    "encoder_lr": 0.00003,
+    "decoder_lr": 0.0003,
+    "weight_decay": 0.01,
+    "loss": "0.5 unweighted two-class CrossEntropy + 0.5 GT-present foreground soft Dice",
+    "class_weights": null,
+    "augmentation": false,
+    "scheduler": null,
+    "focal_loss": false,
+    "amp": false,
+    "fp16": false,
+    "tf32": false,
+    "criteria_declared_before_training": {
+      "max_epochs": 100,
+      "foreground_dice": 0.9,
+      "foreground_iou": 0.8,
+      "each_ng_dice": 0.85,
+      "maximum_good_foreground_fraction": 0.002,
+      "consecutive_epochs": 3
+    },
+    "decision_rule": "Argmax raw two-class logits; ties choose background; no threshold tuning",
+    "metric_aggregation": "Pooled valid-pixel foreground Dice/IoU over four TRAIN images + each NG Dice guard",
+    "good_policy": "Good-only soft Dice loss=graph-connected zero; absent-in-both hard FG Dice/IoU=null, never one",
+    "normalization": "RGB float32 [0,1]; ImageNet mean/std exactly once inside unchanged model forward",
+    "selected_samples": [
+      {
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "fabric_id": "fabric_001",
+        "class_id": 0,
+        "class_name": "background",
+        "partition": "train",
+        "image_sha256": "62ad6344c5160ba9edcce8a084b69a3fe3d373abf601e936cb4d4a2f9ec4b4ea",
+        "mask_sha256": null,
+        "source_id": "source_sha256:9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b",
+        "source_sha256": "9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b"
+      },
+      {
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "fabric_id": "fabric_001",
+        "class_id": 1,
+        "class_name": "broken_or_loose_yarn",
+        "partition": "train",
+        "image_sha256": "50c91e6ed54bf914a3f5951776183b8227efba6fcbea9bfd65a93f356ccb3f72",
+        "mask_sha256": "498f11b59afb534316e2eec34041c52ad68883728b2d365ec14fccd1e644dbce",
+        "source_id": "source_sha256:5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e",
+        "source_sha256": "5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e"
+      },
+      {
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "fabric_id": "fabric_002",
+        "class_id": 2,
+        "class_name": "crease_or_pressure_line",
+        "partition": "train",
+        "image_sha256": "1c40ae64fca5fbaaaae3548980f0a29256804c18a1f5d19eb770b7ecf4084704",
+        "mask_sha256": "2cf4d3d32bf04c126a37c0fc099a7903e87921cf4c6e29af58eec7b456a19bf3",
+        "source_id": "source_sha256:5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1",
+        "source_sha256": "5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1"
+      },
+      {
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "fabric_id": "fabric_001",
+        "class_id": 3,
+        "class_name": "foreign_fiber",
+        "partition": "train",
+        "image_sha256": "5a2b3277a77788d8bcb96460549e805e4a2ac77509db5b9859f2ec3e77958823",
+        "mask_sha256": "935bb0e7b93e5d6aa09fbdbb0a69d278cfa64fe366bc67ac0dde6fa1fd2cf097",
+        "source_id": "source_sha256:9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286",
+        "source_sha256": "9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286"
+      }
+    ],
+    "manifest_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+    "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+    "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+    "original_result_sha256": "7f78017b747c6901e7413cbd0abd14047ef49613613833e61fa42e9b5569d10e",
+    "original_approved_source_sha256": {
+      "backend/app/ai/mock_tiny_overfit.py": "6a3778a37d13cc51fae01de6368f2ad5aa8bc105f279ebca501697666df4b5c4",
+      "scripts/run_mock_tiny_overfit.py": "b23e42b752f0315d4d58d5b5685ffa0fa8ef420ec33acc7680a357b9c29e00d0",
+      "backend/app/ai/mock_training_loop.py": "e8b0e1d3dcaa3042b88d56fbe78b8e45313c8185601b5a1828091b9c59e223b8",
+      "backend/app/ai/segmentation_model.py": "2070ec151678fc71fe1cac7b42ac69b92737944cd816333c1ffa7254bfde8e43"
+    },
+    "new_code_sha256": {
+      "backend/app/ai/mock_binary_diagnostic.py": "667ad09b4600b84f706971ba09d7a58df43957639124c6257090d5f200ba5f10",
+      "scripts/run_mock_binary_diagnostic.py": "b3426e7fbb7dcc4956dedb87a53a524a5f45e036238d59b013eb5bfadc191058"
+    },
+    "snapshot_epochs": [
+      0,
+      10,
+      25,
+      50,
+      75,
+      100
+    ],
+    "early_stop_snapshot": true,
+    "torch": "2.8.0+cu129",
+    "torchvision": "0.23.0+cu129",
+    "cuda_runtime": "12.9",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "production_candidate_created": false,
+    "registered": false,
+    "phase6_started": false
+  },
+  "experiment": {
+    "phase": "5C",
+    "version": "20261019_binary_v1",
+    "label": "MOCK / SYNTHETIC DEVELOPMENT — NOT PRODUCTION EVIDENCE",
+    "config": {
+      "phase": "5C",
+      "version": "20261019_binary_v1",
+      "seed": 42,
+      "input_size": 256,
+      "batch_size": 1,
+      "precision": "FP32",
+      "task": "DIAGNOSTIC BINARY LOCALIZATION ONLY",
+      "taxonomy": [
+        "background",
+        "any_defect"
+      ],
+      "output_channels": 2,
+      "label_mapping": "0->0; original classes 1..8->1 in RAM ONLY after unchanged loader preprocessing/seal",
+      "source_masks_modified": false,
+      "remapped_training_masks_serialized": false,
+      "encoder": "Independent ResNet18 ImageNet1K_V1",
+      "decoder_channels": [
+        128,
+        64,
+        32,
+        16,
+        16
+      ],
+      "optimizer": "AdamW",
+      "encoder_lr": 0.00003,
+      "decoder_lr": 0.0003,
+      "weight_decay": 0.01,
+      "loss": "0.5 unweighted two-class CrossEntropy + 0.5 GT-present foreground soft Dice",
+      "class_weights": null,
+      "augmentation": false,
+      "scheduler": null,
+      "focal_loss": false,
+      "amp": false,
+      "fp16": false,
+      "tf32": false,
+      "criteria_declared_before_training": {
+        "max_epochs": 100,
+        "foreground_dice": 0.9,
+        "foreground_iou": 0.8,
+        "each_ng_dice": 0.85,
+        "maximum_good_foreground_fraction": 0.002,
+        "consecutive_epochs": 3
+      },
+      "decision_rule": "Argmax raw two-class logits; ties choose background; no threshold tuning",
+      "metric_aggregation": "Pooled valid-pixel foreground Dice/IoU over four TRAIN images + each NG Dice guard",
+      "good_policy": "Good-only soft Dice loss=graph-connected zero; absent-in-both hard FG Dice/IoU=null, never one",
+      "normalization": "RGB float32 [0,1]; ImageNet mean/std exactly once inside unchanged model forward",
+      "selected_samples": [
+        {
+          "sample_id": "fabric_001_01c8405588fe8435ecc0",
+          "fabric_id": "fabric_001",
+          "class_id": 0,
+          "class_name": "background",
+          "partition": "train",
+          "image_sha256": "62ad6344c5160ba9edcce8a084b69a3fe3d373abf601e936cb4d4a2f9ec4b4ea",
+          "mask_sha256": null,
+          "source_id": "source_sha256:9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b",
+          "source_sha256": "9ff7a1724333c7e8dd88d9922e8df82d4acb49bfa3a0ed082250ac139ffa3a4b"
+        },
+        {
+          "sample_id": "fabric_001_0ca688aa0f42449a856c",
+          "fabric_id": "fabric_001",
+          "class_id": 1,
+          "class_name": "broken_or_loose_yarn",
+          "partition": "train",
+          "image_sha256": "50c91e6ed54bf914a3f5951776183b8227efba6fcbea9bfd65a93f356ccb3f72",
+          "mask_sha256": "498f11b59afb534316e2eec34041c52ad68883728b2d365ec14fccd1e644dbce",
+          "source_id": "source_sha256:5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e",
+          "source_sha256": "5a815106fc02f359140b0a660c99e026820ca0611eac13bbe42b04f727c48c5e"
+        },
+        {
+          "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+          "fabric_id": "fabric_002",
+          "class_id": 2,
+          "class_name": "crease_or_pressure_line",
+          "partition": "train",
+          "image_sha256": "1c40ae64fca5fbaaaae3548980f0a29256804c18a1f5d19eb770b7ecf4084704",
+          "mask_sha256": "2cf4d3d32bf04c126a37c0fc099a7903e87921cf4c6e29af58eec7b456a19bf3",
+          "source_id": "source_sha256:5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1",
+          "source_sha256": "5396a498b0d9defb88d158f1b4548900afd11046601eaeb28c2c19b45a0c56c1"
+        },
+        {
+          "sample_id": "fabric_001_53791037d53d03429a13",
+          "fabric_id": "fabric_001",
+          "class_id": 3,
+          "class_name": "foreign_fiber",
+          "partition": "train",
+          "image_sha256": "5a2b3277a77788d8bcb96460549e805e4a2ac77509db5b9859f2ec3e77958823",
+          "mask_sha256": "935bb0e7b93e5d6aa09fbdbb0a69d278cfa64fe366bc67ac0dde6fa1fd2cf097",
+          "source_id": "source_sha256:9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286",
+          "source_sha256": "9be0903f72b2720b62fe726552f3f8ea3f1eae892c7bf7e5d46bc354ab543286"
+        }
+      ],
+      "manifest_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+      "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+      "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+      "original_result_sha256": "7f78017b747c6901e7413cbd0abd14047ef49613613833e61fa42e9b5569d10e",
+      "original_approved_source_sha256": {
+        "backend/app/ai/mock_tiny_overfit.py": "6a3778a37d13cc51fae01de6368f2ad5aa8bc105f279ebca501697666df4b5c4",
+        "scripts/run_mock_tiny_overfit.py": "b23e42b752f0315d4d58d5b5685ffa0fa8ef420ec33acc7680a357b9c29e00d0",
+        "backend/app/ai/mock_training_loop.py": "e8b0e1d3dcaa3042b88d56fbe78b8e45313c8185601b5a1828091b9c59e223b8",
+        "backend/app/ai/segmentation_model.py": "2070ec151678fc71fe1cac7b42ac69b92737944cd816333c1ffa7254bfde8e43"
+      },
+      "new_code_sha256": {
+        "backend/app/ai/mock_binary_diagnostic.py": "667ad09b4600b84f706971ba09d7a58df43957639124c6257090d5f200ba5f10",
+        "scripts/run_mock_binary_diagnostic.py": "b3426e7fbb7dcc4956dedb87a53a524a5f45e036238d59b013eb5bfadc191058"
+      },
+      "snapshot_epochs": [
+        0,
+        10,
+        25,
+        50,
+        75,
+        100
+      ],
+      "early_stop_snapshot": true,
+      "torch": "2.8.0+cu129",
+      "torchvision": "0.23.0+cu129",
+      "cuda_runtime": "12.9",
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "production_candidate_created": false,
+      "registered": false,
+      "phase6_started": false
+    },
+    "initial": {
+      "total": 0.4838461931794882,
+      "cross_entropy": 0.226119015365839,
+      "foreground_dice_loss": 0.7415733933448792,
+      "metrics": {
+        "confusion_matrix": [
+          [
+            195446,
+            0
+          ],
+          [
+            1162,
+            0
+          ]
+        ],
+        "valid_pixels": 196608,
+        "foreground_dice": 0,
+        "foreground_iou": 0,
+        "foreground_recall": 0,
+        "per_class": {
+          "background": {
+            "target_pixels": 195446,
+            "predicted_pixels": 196608,
+            "precision": 0.9940897623697916,
+            "recall": 1,
+            "dice": 0.9970361225749514,
+            "iou": 0.9940897623697916
+          },
+          "defect": {
+            "target_pixels": 1162,
+            "predicted_pixels": 0,
+            "precision": null,
+            "recall": 0,
+            "dice": 0,
+            "iou": 0
+          }
+        },
+        "aggregation": "Pooled binary foreground counts over valid pixels; NOT background average or mean image Dice",
+        "absent_policy": "Absent in GT AND prediction: null, never perfect; FP-only Dice/IoU=0, recall=null"
+      },
+      "per_image": [
+        {
+          "epoch": 0,
+          "sample_id": "fabric_001_01c8405588fe8435ecc0",
+          "fabric_id": "fabric_001",
+          "source_class_id": 0,
+          "is_good": true,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 0,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": null,
+          "iou": null,
+          "recall": null,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              49152,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "total": 0.10608025640249252,
+          "cross_entropy": 0.21216051280498505,
+          "foreground_dice_loss": 0,
+          "foreground_probability_inside_gt": null,
+          "foreground_probability_outside_gt": 0.188893124461174,
+          "finite_logits": true
+        },
+        {
+          "epoch": 0,
+          "sample_id": "fabric_001_0ca688aa0f42449a856c",
+          "fabric_id": "fabric_001",
+          "source_class_id": 1,
+          "is_good": false,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 85,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": 0,
+          "iou": 0,
+          "recall": 0,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              49067,
+              0
+            ],
+            [
+              85,
+              0
+            ]
+          ],
+          "total": 0.6061652302742004,
+          "cross_entropy": 0.2154732197523117,
+          "foreground_dice_loss": 0.9968572854995728,
+          "foreground_probability_inside_gt": 0.17364560067653656,
+          "foreground_probability_outside_gt": 0.1894008070230484,
+          "finite_logits": true
+        },
+        {
+          "epoch": 0,
+          "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+          "fabric_id": "fabric_002",
+          "source_class_id": 2,
+          "is_good": false,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 1024,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": 0,
+          "iou": 0,
+          "recall": 0,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              48128,
+              0
+            ],
+            [
+              1024,
+              0
+            ]
+          ],
+          "total": 0.6158903241157532,
+          "cross_entropy": 0.26006707549095154,
+          "foreground_dice_loss": 0.9717136025428772,
+          "foreground_probability_inside_gt": 0.14731040596961975,
+          "foreground_probability_outside_gt": 0.1971985399723053,
+          "finite_logits": true
+        },
+        {
+          "epoch": 0,
+          "sample_id": "fabric_001_53791037d53d03429a13",
+          "fabric_id": "fabric_001",
+          "source_class_id": 3,
+          "is_good": false,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 53,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": 0,
+          "iou": 0,
+          "recall": 0,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              49099,
+              0
+            ],
+            [
+              53,
+              0
+            ]
+          ],
+          "total": 0.6072489619255066,
+          "cross_entropy": 0.21677525341510773,
+          "foreground_dice_loss": 0.9977226853370667,
+          "foreground_probability_inside_gt": 0.2031419426202774,
+          "foreground_probability_outside_gt": 0.19127894937992096,
+          "finite_logits": true
+        }
+      ]
+    },
+    "final": {
+      "total": 0.28201783198164776,
+      "cross_entropy": 0.011606282670982182,
+      "foreground_dice_loss": 0.5524293631315231,
+      "metrics": {
+        "confusion_matrix": [
+          [
+            195446,
+            0
+          ],
+          [
+            1162,
+            0
+          ]
+        ],
+        "valid_pixels": 196608,
+        "foreground_dice": 0,
+        "foreground_iou": 0,
+        "foreground_recall": 0,
+        "per_class": {
+          "background": {
+            "target_pixels": 195446,
+            "predicted_pixels": 196608,
+            "precision": 0.9940897623697916,
+            "recall": 1,
+            "dice": 0.9970361225749514,
+            "iou": 0.9940897623697916
+          },
+          "defect": {
+            "target_pixels": 1162,
+            "predicted_pixels": 0,
+            "precision": null,
+            "recall": 0,
+            "dice": 0,
+            "iou": 0
+          }
+        },
+        "aggregation": "Pooled binary foreground counts over valid pixels; NOT background average or mean image Dice",
+        "absent_policy": "Absent in GT AND prediction: null, never perfect; FP-only Dice/IoU=0, recall=null"
+      },
+      "per_image": [
+        {
+          "epoch": 100,
+          "sample_id": "fabric_001_01c8405588fe8435ecc0",
+          "fabric_id": "fabric_001",
+          "source_class_id": 0,
+          "is_good": true,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 0,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": null,
+          "iou": null,
+          "recall": null,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              49152,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "total": 0.0026475985068827868,
+          "cross_entropy": 0.0052951970137655735,
+          "foreground_dice_loss": 0,
+          "foreground_probability_inside_gt": null,
+          "foreground_probability_outside_gt": 0.0052703069522976875,
+          "finite_logits": true
+        },
+        {
+          "epoch": 100,
+          "sample_id": "fabric_001_0ca688aa0f42449a856c",
+          "fabric_id": "fabric_001",
+          "source_class_id": 1,
+          "is_good": false,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 85,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": 0,
+          "iou": 0,
+          "recall": 0,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              49067,
+              0
+            ],
+            [
+              85,
+              0
+            ]
+          ],
+          "total": 0.4182177484035492,
+          "cross_entropy": 0.008397018536925316,
+          "foreground_dice_loss": 0.8280384540557861,
+          "foreground_probability_inside_gt": 0.45122474431991577,
+          "foreground_probability_outside_gt": 0.0065772016532719135,
+          "finite_logits": true
+        },
+        {
+          "epoch": 100,
+          "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+          "fabric_id": "fabric_002",
+          "source_class_id": 2,
+          "is_good": false,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 1024,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": 0,
+          "iou": 0,
+          "recall": 0,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              48128,
+              0
+            ],
+            [
+              1024,
+              0
+            ]
+          ],
+          "total": 0.2533400058746338,
+          "cross_entropy": 0.02300129272043705,
+          "foreground_dice_loss": 0.4836786985397339,
+          "foreground_probability_inside_gt": 0.44816961884498596,
+          "foreground_probability_outside_gt": 0.006124276667833328,
+          "finite_logits": true
+        },
+        {
+          "epoch": 100,
+          "sample_id": "fabric_001_53791037d53d03429a13",
+          "fabric_id": "fabric_001",
+          "source_class_id": 3,
+          "is_good": false,
+          "valid_pixels": 49152,
+          "gt_foreground_pixels": 53,
+          "predicted_foreground_pixels": 0,
+          "predicted_foreground_fraction": 0,
+          "dice": 0,
+          "iou": 0,
+          "recall": 0,
+          "precision": null,
+          "confusion_matrix": [
+            [
+              49099,
+              0
+            ],
+            [
+              53,
+              0
+            ]
+          ],
+          "total": 0.45386597514152527,
+          "cross_entropy": 0.009731622412800789,
+          "foreground_dice_loss": 0.8980002999305725,
+          "foreground_probability_inside_gt": 0.4512247145175934,
+          "foreground_probability_outside_gt": 0.007983999326825142,
+          "finite_logits": true
+        }
+      ]
+    },
+    "epochs_used": 100,
+    "optimizer_steps": 400,
+    "overfit_succeeded": false,
+    "epochs_to_success": null,
+    "recommendation": "BINARY OVERFIT FAILED — DEEPER TRAINING ISSUE",
+    "last_checks": {
+      "loss_finite": true,
+      "logits_finite": true,
+      "gradients_finite": true,
+      "foreground_dice": false,
+      "foreground_iou": false,
+      "each_ng_dice": false,
+      "good_foreground_fraction": true,
+      "all_met": false
+    },
+    "probability_map_epochs": [
+      0,
+      10,
+      25,
+      50,
+      75,
+      100
+    ],
+    "parameter_summary": {
+      "total": 12460898,
+      "encoder": 11176512,
+      "decoder": 1284352,
+      "head": 34,
+      "requires_grad": 12460898,
+      "parameter_bytes": 49843592,
+      "buffer_bytes": 38584
+    },
+    "initial_encoder_decoder_equal_to_nine_class_seed42": true,
+    "independent_parameter_storage_from_nine_class": true,
+    "frozen_batchnorm_state_unchanged": true,
+    "deterministic_final_evaluation": true,
+    "duration_seconds_train_eval_logging_snapshots": 209.7717349000004,
+    "vram_warm_baseline": {
+      "allocated_bytes": 33554432,
+      "reserved_bytes": 33554432,
+      "peak_allocated_bytes": 33556480,
+      "peak_reserved_bytes": 35651584,
+      "device_free_bytes": 3386585908,
+      "device_total_bytes": 4294443008
+    },
+    "vram_training_window": {
+      "allocated_bytes": 185919488,
+      "reserved_bytes": 352321536,
+      "peak_allocated_bytes": 287102464,
+      "peak_reserved_bytes": 352321536,
+      "device_free_bytes": 3061527348,
+      "device_total_bytes": 4294443008
+    },
+    "checkpoint_saved": false,
+    "production_candidate_created": false,
+    "registered": false,
+    "validation_test_used_for_experiment": false,
+    "phase6_started": false,
+    "amp_enabled": false,
+    "fp16_enabled": false,
+    "failure": null,
+    "model_optimizer_references_released": true,
+    "vram_after_cleanup": {
+      "allocated_bytes": 33554432,
+      "reserved_bytes": 33554432,
+      "peak_allocated_bytes": 287102464,
+      "peak_reserved_bytes": 352321536,
+      "device_free_bytes": 3380294452,
+      "device_total_bytes": 4294443008
+    },
+    "cleanup_to_warm_baseline": true
+  },
+  "trace_validation": {
+    "status": "PASS",
+    "epoch_records": 101,
+    "sample_records": 404,
+    "optimizer_steps": 400,
+    "finite_gradient_steps": 400,
+    "maximum_criteria_streak": 0,
+    "maximum_foreground_dice": 0,
+    "maximum_good_fp_fraction": 0
+  },
+  "probability_maps": {
+    "snapshot_epochs": [
+      0,
+      10,
+      25,
+      50,
+      75,
+      100
+    ],
+    "map_count": 24,
+    "raw_npy": "FP32 256x256; valid region measured, padding stored as zero and ignored",
+    "png": "Fixed grayscale [0,1], padding gray=100; no adaptive rescaling",
+    "remapped_training_masks_serialized": false,
+    "statistics": [
+      {
+        "epoch": 0,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "source_class_id": 0,
+        "minimum_valid": 0.038253020495176315,
+        "maximum_valid": 0.4643378257751465,
+        "mean_valid": 0.188893124461174,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 0,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "source_class_id": 1,
+        "minimum_valid": 0.04527880996465683,
+        "maximum_valid": 0.48220571875572205,
+        "mean_valid": 0.18937355279922485,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 0,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "source_class_id": 2,
+        "minimum_valid": 0.04225834459066391,
+        "maximum_valid": 0.45524469017982483,
+        "mean_valid": 0.19615919888019562,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 0,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "source_class_id": 3,
+        "minimum_valid": 0.05809200555086136,
+        "maximum_valid": 0.47460415959358215,
+        "mean_valid": 0.19129173457622528,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 10,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "source_class_id": 0,
+        "minimum_valid": 0.010744879022240639,
+        "maximum_valid": 0.44082388281822205,
+        "mean_valid": 0.04954318329691887,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 10,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "source_class_id": 1,
+        "minimum_valid": 0.009363919496536255,
+        "maximum_valid": 0.4618355929851532,
+        "mean_valid": 0.049405891448259354,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 10,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "source_class_id": 2,
+        "minimum_valid": 0.009237920865416527,
+        "maximum_valid": 0.4618355929851532,
+        "mean_valid": 0.07184681296348572,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 10,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "source_class_id": 3,
+        "minimum_valid": 0.011592886410653591,
+        "maximum_valid": 0.441458135843277,
+        "mean_valid": 0.04910251498222351,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 25,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "source_class_id": 0,
+        "minimum_valid": 0.011027568019926548,
+        "maximum_valid": 0.16965743899345398,
+        "mean_valid": 0.03188012167811394,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 25,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "source_class_id": 1,
+        "minimum_valid": 0.009594021365046501,
+        "maximum_valid": 0.2007114738225937,
+        "mean_valid": 0.032211970537900925,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 25,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "source_class_id": 2,
+        "minimum_valid": 0.008153247646987438,
+        "maximum_valid": 0.4558352530002594,
+        "mean_valid": 0.043517377227544785,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 25,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "source_class_id": 3,
+        "minimum_valid": 0.011865301989018917,
+        "maximum_valid": 0.1869998425245285,
+        "mean_valid": 0.03172353655099869,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 50,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "source_class_id": 0,
+        "minimum_valid": 0.0046484689228236675,
+        "maximum_valid": 0.17235077917575836,
+        "mean_valid": 0.01689237728714943,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 50,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "source_class_id": 1,
+        "minimum_valid": 0.0045503368601202965,
+        "maximum_valid": 0.44883498549461365,
+        "mean_valid": 0.019603021442890167,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 50,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "source_class_id": 2,
+        "minimum_valid": 0.00497052539139986,
+        "maximum_valid": 0.44883498549461365,
+        "mean_valid": 0.025872573256492615,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 50,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "source_class_id": 3,
+        "minimum_valid": 0.0043390062637627125,
+        "maximum_valid": 0.44883498549461365,
+        "mean_valid": 0.01848267950117588,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 75,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "source_class_id": 0,
+        "minimum_valid": 0.004394177813082933,
+        "maximum_valid": 0.0679638609290123,
+        "mean_valid": 0.009417268447577953,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 75,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "source_class_id": 1,
+        "minimum_valid": 0.0038933262694627047,
+        "maximum_valid": 0.44763439893722534,
+        "mean_valid": 0.012849421240389347,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 75,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "source_class_id": 2,
+        "minimum_valid": 0.0029245938640087843,
+        "maximum_valid": 0.44763439893722534,
+        "mean_valid": 0.018560590222477913,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 75,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "source_class_id": 3,
+        "minimum_valid": 0.003164934925734997,
+        "maximum_valid": 0.44763439893722534,
+        "mean_valid": 0.013944998383522034,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 100,
+        "sample_id": "fabric_001_01c8405588fe8435ecc0",
+        "source_class_id": 0,
+        "minimum_valid": 0.0011317164171487093,
+        "maximum_valid": 0.188544362783432,
+        "mean_valid": 0.0052703064866364,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 100,
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "source_class_id": 1,
+        "minimum_valid": 0.0013414454879239202,
+        "maximum_valid": 0.4512247145175934,
+        "mean_valid": 0.007346143946051598,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 100,
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "source_class_id": 2,
+        "minimum_valid": 0.000958488613832742,
+        "maximum_valid": 0.4512247145175934,
+        "mean_valid": 0.015333556570112705,
+        "valid_pixels_above_half": 0
+      },
+      {
+        "epoch": 100,
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "source_class_id": 3,
+        "minimum_valid": 0.0014205228071659803,
+        "maximum_valid": 0.4512247145175934,
+        "mean_valid": 0.008461940102279186,
+        "valid_pixels_above_half": 0
+      }
+    ],
+    "foreground_enrichment_descriptive_only": [
+      {
+        "sample_id": "fabric_001_0ca688aa0f42449a856c",
+        "source_class_id": 1,
+        "soft_dice": 0.17196154594421387,
+        "mean_probability_inside_gt": 0.45122474431991577,
+        "mean_probability_outside_gt": 0.0065772016532719135,
+        "inside_over_outside": 68.60436521593469
+      },
+      {
+        "sample_id": "fabric_002_0ba5234adee2e8dfdbea",
+        "source_class_id": 2,
+        "soft_dice": 0.5163213014602661,
+        "mean_probability_inside_gt": 0.44816961884498596,
+        "mean_probability_outside_gt": 0.006124276667833328,
+        "inside_over_outside": 73.1791921156856
+      },
+      {
+        "sample_id": "fabric_001_53791037d53d03429a13",
+        "source_class_id": 3,
+        "soft_dice": 0.10199970006942749,
+        "mean_probability_inside_gt": 0.4512247145175934,
+        "mean_probability_outside_gt": 0.007983999326825142,
+        "inside_over_outside": 56.51612632299959
+      }
+    ]
+  },
+  "interpretation": {
+    "decision_rule": "Fixed raw-logit argmax; no post-hoc threshold search or alternative cutoff evaluation",
+    "required_failure_conclusion": "Binary hard overfit also failed. The issue is broader than multiclass competition; Phase6 remains blocked pending deeper model/loss/preprocessing investigation.",
+    "observed_soft_signal": "Foreground probability spatially increases near defect regions, but stays below the argmax crossing. This is not a hard overfit pass, nor proof that localization is intrinsically unlearnable.",
+    "root_cause_certainty": "No unique root cause established. Software contracts passed but do not prove the model/loss/preprocessing is optimal or eliminate all possible issues.",
+    "no_cross_objective_loss_claim": "Two-channel binary loss is not directly comparable to nine-class raw losses; binary pooled foreground Dice is not the old nine-class macro score."
+  },
+  "tests": {
+    "dedicated": {
+      "unit": 35,
+      "integration": 6,
+      "total": 41,
+      "passed": 41,
+      "failed": 0,
+      "duration_seconds": 81.04,
+      "command": ".venv/Scripts/python.exe -m pytest tests/test_mock_binary_diagnostic.py tests/test_mock_binary_diagnostic_integration.py -q",
+      "cpu_training": true,
+      "eager_cuda_training": true,
+      "nan_gradient_step_blocked": true
+    },
+    "full_regression": {
+      "status": "PASS",
+      "command": ".venv/Scripts/python.exe scripts/check_phase0_baseline.py --regression --frontend",
+      "pytest": {
+        "passed": 2298,
+        "failed": 0,
+        "warnings": 1,
+        "duration_seconds": 913.54,
+        "warning": "Existing FAISS NumPy private namespace DeprecationWarning"
+      },
+      "frontend": {
+        "status": "PASS",
+        "transformed_modules": 22,
+        "vite_build_milliseconds": 486
+      },
+      "registered_cpu_encoder_smoke": "PASS",
+      "existing_faiss_references_verified": 10,
+      "api_smoke": "PASS",
+      "inactive_fabrics_http_409": true,
+      "temporary_fixture_scope": "Regression temporary storage/database and legacy read-only data audits are not fresh locked-test quality evidence for this binary model."
+    }
+  },
+  "safety": {
+    "status": "PASS",
+    "protected_files": {
+      "before_count": 1213,
+      "after_count": 1213,
+      "changed_or_added": [],
+      "missing": [],
+      "all_unchanged": true
+    },
+    "protected_groups": {
+      "Data/Mock_Data": 565,
+      "storage": 357,
+      "original_phase5_artifacts": 33,
+      "phase5a_artifacts": 218,
+      "phase5b_artifacts": 34,
+      "old_phase5_reports": 6
+    },
+    "old_report_sha256": [
+      {
+        "path": "docs/training/mock_phase_5a_failure_diagnostics.json",
+        "sha256": "07e742b9fdc470c3cbbf36f277b28fa1ed4e06720e0d3fba9a5a6d91d02ddefc"
+      },
+      {
+        "path": "docs/training/mock_phase_5a_failure_diagnostics.md",
+        "sha256": "b79f87042b6c1cb0668c6500290caa7ab0db7a7cc7e1818a03d13296fee7f1ce"
+      },
+      {
+        "path": "docs/training/mock_phase_5b_weighted_retry_report.json",
+        "sha256": "be5afa30220f5bc36f7e37765d08b62c99d87a4acef17f71bc6e683e8cf0362a"
+      },
+      {
+        "path": "docs/training/mock_phase_5b_weighted_retry_report.md",
+        "sha256": "aa3e30e15f478f461657ba7eb8c115e4ff073e3c228d68106a9bbbfc21550b2f"
+      },
+      {
+        "path": "docs/training/mock_phase_5_tiny_overfit_report.json",
+        "sha256": "9de98a74f3b10848fdbc2bb9ac52ba3c525c81672a936d9e73d97a28ae36604f"
+      },
+      {
+        "path": "docs/training/mock_phase_5_tiny_overfit_report.md",
+        "sha256": "76c4a31a28a18e77ff764219c60d70dd8ebe7a4cd90d611b843a2c32f3c497f6"
+      }
+    ],
+    "existing_source_integrity": {
+      "old_python_files": 306,
+      "old_changed_or_missing": [],
+      "new_frozen_files": 4,
+      "new_changed": [],
+      "all_unchanged": true
+    },
+    "new_source_test_sha256": [
+      {
+        "path": "backend/app/ai/mock_binary_diagnostic.py",
+        "sha256": "667ad09b4600b84f706971ba09d7a58df43957639124c6257090d5f200ba5f10"
+      },
+      {
+        "path": "scripts/run_mock_binary_diagnostic.py",
+        "sha256": "b3426e7fbb7dcc4956dedb87a53a524a5f45e036238d59b013eb5bfadc191058"
+      },
+      {
+        "path": "tests/test_mock_binary_diagnostic.py",
+        "sha256": "79aecc6b47c1a9b15857fd473ca8d0e49b3215c5d34acacbdc103c7167b10116"
+      },
+      {
+        "path": "tests/test_mock_binary_diagnostic_integration.py",
+        "sha256": "f3e20800c51f7b4a2fe7c31b5664fb9f9215994e299cf2453fa1597b6e2a327e"
+      }
+    ],
+    "source_model_nine_class_unchanged": true,
+    "manifest_split_source_fingerprints_unchanged": true,
+    "source_masks_unchanged": true,
+    "remapped_training_masks_saved": false,
+    "environment_versions_and_RECORD_unchanged": true,
+    "distribution_counts": {
+      ".venv": 54,
+      ".venv-gpu": 17,
+      ".venv-tensorrt": 25
+    },
+    "pip_check": {
+      ".venv": "PASS",
+      ".venv-gpu": "PASS",
+      ".venv-tensorrt": "PASS"
+    },
+    "driver_modified": false,
+    "registry_faiss_thresholds_anomaly_artifacts_unchanged": true,
+    "fabrics": [
+      {
+        "fabric_id": "fabric_001",
+        "status": "INACTIVE",
+        "active_reference": null
+      },
+      {
+        "fabric_id": "fabric_002",
+        "status": "INACTIVE",
+        "active_reference": null
+      }
+    ],
+    "fp16_status": "REJECTED — NO FALLBACK",
+    "phase17_probe_promoted": false,
+    "real_wanek_used_for_training": false,
+    "historical_dataset_promoted_to_fresh_locked_test": false,
+    "production_acceptance_evidence_created": false,
+    "phase6_started": false
+  },
+  "artifacts": [
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/curves.png",
+      "bytes": 14513,
+      "sha256": "9f5ac95e321fec9e0afc7b2a28fe2d01ef7a32a93a2bc234dc638dff2a147b2a"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/contact_sheet.png",
+      "bytes": 486348,
+      "sha256": "3c18d4262cce198b606484ad24ad14afb099123346da23128d8ad89164a26e0a"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_01c8405588fe8435ecc0/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "5b0720f49fd00b9663a442472578e8ce4de8a93dae9049d0631d44508e1b2505"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_01c8405588fe8435ecc0/foreground_probability.png",
+      "bytes": 23566,
+      "sha256": "00a8c08217eb5ca0fc76637095fdf03b7c544aa2560d2d6a93f2c176f84cdfa5"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_01c8405588fe8435ecc0/prediction_overlay.png",
+      "bytes": 61275,
+      "sha256": "18992f595da5b6410192cf113613650f996b3968b95cfe66f4c880bbcf4c855c"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_0ca688aa0f42449a856c/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "3305c1325c0b65d313ebc8599ef553e4b976b8a66531c8ddac305bd1483bfc06"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_0ca688aa0f42449a856c/foreground_probability.png",
+      "bytes": 23998,
+      "sha256": "366a99c9e900683522edadc1be152b02ac4ba2319629d1717cd2533303e91154"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_0ca688aa0f42449a856c/prediction_overlay.png",
+      "bytes": 63376,
+      "sha256": "d6165276ba4c2c92fde168f0481fc3b792436bfcf169e1e58548ecf931cdef69"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_53791037d53d03429a13/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "4087590428d5580d9df3fcfc24c460ab2e5080663d5dfd3ac6f364d754452ad8"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_53791037d53d03429a13/foreground_probability.png",
+      "bytes": 22931,
+      "sha256": "8b77044286440be06551faa8f1cfb7fcacc337fbac84d34345782bf520e0859a"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_001_53791037d53d03429a13/prediction_overlay.png",
+      "bytes": 59428,
+      "sha256": "c43402dc299ab7800047ae5f1f1e739308998b0d352ad6eefdfcf54b7fd5736b"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "e0ff69923baeceed15100430e16696358b00c2b5d69b657b27e6313ee89ae165"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.png",
+      "bytes": 20134,
+      "sha256": "063003eb74fbb4d2dba20a36ad84bdbb74afd6eeb7e3487de4105370723e94be"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/fabric_002_0ba5234adee2e8dfdbea/prediction_overlay.png",
+      "bytes": 51307,
+      "sha256": "fa2932089bb9c6a925b02621b30210904827557a6cb7742955af08b6aecb9f16"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_000/samples.json",
+      "bytes": 3118,
+      "sha256": "2718eb9cbdcf6c454facc5abeee0d0fc997da4055dabe5d827f4de06642b72e9"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/contact_sheet.png",
+      "bytes": 407544,
+      "sha256": "56365d952e293a3674f9af86efe08edafafb29c5e9655b3a1ed360ee1da46bee"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_01c8405588fe8435ecc0/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "8a00947845700141f8a21bd17cd1a7f739a1d5d803f797158d5de459588d0ed7"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_01c8405588fe8435ecc0/foreground_probability.png",
+      "bytes": 12001,
+      "sha256": "4388b303eaef040acf604a0c57f42411cd21b7c36918183dcf73e6f7ac8448d0"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_01c8405588fe8435ecc0/prediction_overlay.png",
+      "bytes": 61275,
+      "sha256": "18992f595da5b6410192cf113613650f996b3968b95cfe66f4c880bbcf4c855c"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_0ca688aa0f42449a856c/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "3144a866bd5e183a75618a8d4d1492a14cbb5ff03366a4d872afabbb22ac69e0"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_0ca688aa0f42449a856c/foreground_probability.png",
+      "bytes": 12231,
+      "sha256": "ae2b4a8922b335316ab1fbb84f463266dcc89e1984831fe5f6c8f1b9a92c916e"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_0ca688aa0f42449a856c/prediction_overlay.png",
+      "bytes": 63376,
+      "sha256": "d6165276ba4c2c92fde168f0481fc3b792436bfcf169e1e58548ecf931cdef69"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_53791037d53d03429a13/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "948bf6e81ee190897ced8ad39199666c81e440a844f0972a9667030cd404f872"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_53791037d53d03429a13/foreground_probability.png",
+      "bytes": 11702,
+      "sha256": "efe6fbcd1c17b1af40eb6ebc167ac91d733e1693440dfa3df38969bee9d27549"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_001_53791037d53d03429a13/prediction_overlay.png",
+      "bytes": 59428,
+      "sha256": "c43402dc299ab7800047ae5f1f1e739308998b0d352ad6eefdfcf54b7fd5736b"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "c69317d2ad35b74cf629d1738c5b717c84f75ab9bd1e6c0ba2f5b3acdd5bec9c"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.png",
+      "bytes": 10727,
+      "sha256": "51c6e308d09e70ee0d57f90212788370fb9a0dfb880650c2f59a50624f1f92b4"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/fabric_002_0ba5234adee2e8dfdbea/prediction_overlay.png",
+      "bytes": 51307,
+      "sha256": "fa2932089bb9c6a925b02621b30210904827557a6cb7742955af08b6aecb9f16"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_010/samples.json",
+      "bytes": 3127,
+      "sha256": "ed88ace766f8d51850100e44c9f5f6bd61e6cdfaa7721edfe53b3e3b9c029cc1"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/contact_sheet.png",
+      "bytes": 399038,
+      "sha256": "926068c9aec05038792a79f449ddd04714a8cde674fe27978dd8d41233615420"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_01c8405588fe8435ecc0/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "b143fb4c3cd9f9aba5fd869d1ca708dafd02549ed1846c03f251a2e2ab6e5d45"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_01c8405588fe8435ecc0/foreground_probability.png",
+      "bytes": 10886,
+      "sha256": "8734996e0b243d06ef9684acc461a290a70d6b57082089fa4f444651354629bc"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_01c8405588fe8435ecc0/prediction_overlay.png",
+      "bytes": 61275,
+      "sha256": "18992f595da5b6410192cf113613650f996b3968b95cfe66f4c880bbcf4c855c"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_0ca688aa0f42449a856c/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "5dc8cfe20bcc5de169ad8a6a46312a006740866671cfaced0b0b13c546d52ea2"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_0ca688aa0f42449a856c/foreground_probability.png",
+      "bytes": 11204,
+      "sha256": "06231779120ee0f0290c6bfaac315a53f64d07a849dfebddd3ad4187e1b00a67"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_0ca688aa0f42449a856c/prediction_overlay.png",
+      "bytes": 63376,
+      "sha256": "d6165276ba4c2c92fde168f0481fc3b792436bfcf169e1e58548ecf931cdef69"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_53791037d53d03429a13/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "11ebff0e04e5b1eec2c3c6817402210e0315608af4d1285ea2427011b905260f"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_53791037d53d03429a13/foreground_probability.png",
+      "bytes": 10556,
+      "sha256": "4ac8f36da90a1ce4b7072dd12ccd1902ca6470dc66d1c3aea2cb5872cacb862d"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_001_53791037d53d03429a13/prediction_overlay.png",
+      "bytes": 59428,
+      "sha256": "c43402dc299ab7800047ae5f1f1e739308998b0d352ad6eefdfcf54b7fd5736b"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "2691b2e0f9020ca4baf93514e0ad0a47af77bf42fbaae3fd3cf6795b90492592"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.png",
+      "bytes": 9233,
+      "sha256": "17547612797ec2cc417c7b9e8701d5fce52d75a8f1cb734f0d9251032fc66c24"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/fabric_002_0ba5234adee2e8dfdbea/prediction_overlay.png",
+      "bytes": 51307,
+      "sha256": "fa2932089bb9c6a925b02621b30210904827557a6cb7742955af08b6aecb9f16"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_025/samples.json",
+      "bytes": 3128,
+      "sha256": "ec5154d06ce4e802a2394702adcb340cdfd84bf2650b5d421b2494d186b51efd"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/contact_sheet.png",
+      "bytes": 375496,
+      "sha256": "4851fbc7c99e4b811b0f4c8c8448da732f672f0a5d835758843c91dcd6d0c856"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_01c8405588fe8435ecc0/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "6b6a681ef83c6deae6e94c6db45544540e48354b76366a77b588e5ea8d25f899"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_01c8405588fe8435ecc0/foreground_probability.png",
+      "bytes": 7645,
+      "sha256": "d8eafa045ae6c277ec7bd23d55be1563a5234bbc1b8523526369441b38def6c9"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_01c8405588fe8435ecc0/prediction_overlay.png",
+      "bytes": 61275,
+      "sha256": "18992f595da5b6410192cf113613650f996b3968b95cfe66f4c880bbcf4c855c"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_0ca688aa0f42449a856c/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "1766d74fb85301e78b08f40248f8c509946208ec928f2e846daaf02de5a999c0"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_0ca688aa0f42449a856c/foreground_probability.png",
+      "bytes": 8426,
+      "sha256": "59d08be2a66b1f2f705fb0d08d42ea288242056076496df53d2bc2c131d982e3"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_0ca688aa0f42449a856c/prediction_overlay.png",
+      "bytes": 63376,
+      "sha256": "d6165276ba4c2c92fde168f0481fc3b792436bfcf169e1e58548ecf931cdef69"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_53791037d53d03429a13/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "7baad6cdd70860d8bffa9a47dc535981974476a4d016fa9ac27de843745f9df4"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_53791037d53d03429a13/foreground_probability.png",
+      "bytes": 7838,
+      "sha256": "5bcbcfbae9eacc0f93b0e148d226bc75265d446809a2746330d188dbbe8a2dc2"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_001_53791037d53d03429a13/prediction_overlay.png",
+      "bytes": 59428,
+      "sha256": "c43402dc299ab7800047ae5f1f1e739308998b0d352ad6eefdfcf54b7fd5736b"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "dbe94c73b59ab20a9e5e2052a93e3f4a90e64ea216e9ffab2d3ed35dc4440747"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.png",
+      "bytes": 5798,
+      "sha256": "0726a2d781864916f1aa6cc964bfff7bffa07e92bdfcfbc89ddb0704c55550db"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/fabric_002_0ba5234adee2e8dfdbea/prediction_overlay.png",
+      "bytes": 51307,
+      "sha256": "fa2932089bb9c6a925b02621b30210904827557a6cb7742955af08b6aecb9f16"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_050/samples.json",
+      "bytes": 3134,
+      "sha256": "9adfe02c3265b9a923c406ebd6ae11b98c4d1937f8efa77004cfb866112cece2"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/contact_sheet.png",
+      "bytes": 359917,
+      "sha256": "080dfd2b89b487274bed4fca6a9d1529f5cd51eefad1786a5ee9ab4f3a1b2964"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_01c8405588fe8435ecc0/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "dd7930b9096da9028f9bb8fdcab5f1ea8a93447f28aa9a72b37a7a666eb2d1cc"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_01c8405588fe8435ecc0/foreground_probability.png",
+      "bytes": 6156,
+      "sha256": "6a41f4fea4ba7656185b57cb35e11dd9377d7678d24e5854cf2e674487c88ea8"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_01c8405588fe8435ecc0/prediction_overlay.png",
+      "bytes": 61275,
+      "sha256": "18992f595da5b6410192cf113613650f996b3968b95cfe66f4c880bbcf4c855c"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_0ca688aa0f42449a856c/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "0f231358def3906542ca793de66bebeb14f4ba7fd23758b5c7e949f665160dd8"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_0ca688aa0f42449a856c/foreground_probability.png",
+      "bytes": 6193,
+      "sha256": "3f1cf60c0823e4959d642701b89b9e527cc4d8ae7eee186b73d30e83caabc92e"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_0ca688aa0f42449a856c/prediction_overlay.png",
+      "bytes": 63376,
+      "sha256": "d6165276ba4c2c92fde168f0481fc3b792436bfcf169e1e58548ecf931cdef69"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_53791037d53d03429a13/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "130c5175cabe6863fc08fa9b198852a8e3b016b3d604e42dc059211656677aee"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_53791037d53d03429a13/foreground_probability.png",
+      "bytes": 6098,
+      "sha256": "b63e6c4a7558d602180610a3773d33466805a0f737e6de63e83173250002fc8f"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_001_53791037d53d03429a13/prediction_overlay.png",
+      "bytes": 59428,
+      "sha256": "c43402dc299ab7800047ae5f1f1e739308998b0d352ad6eefdfcf54b7fd5736b"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "0397ab5ee659572ede1c875133ba129f7cfc44ebccb5f42f7dac57ee388b9987"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.png",
+      "bytes": 2897,
+      "sha256": "b7d598f4f91c121ce438de8d6a0596028f517e8a15624329af24ec7aafdf167b"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/fabric_002_0ba5234adee2e8dfdbea/prediction_overlay.png",
+      "bytes": 51307,
+      "sha256": "fa2932089bb9c6a925b02621b30210904827557a6cb7742955af08b6aecb9f16"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_075/samples.json",
+      "bytes": 3135,
+      "sha256": "b8f6f97cd518046d1ec565e998b16b13dbbad2e2fd55f2fc0cf740fed7355292"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/contact_sheet.png",
+      "bytes": 347887,
+      "sha256": "df34cdaa3f5b2015135aa54b34ac33b253a47a81344d5cf82d626457b55252dd"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_01c8405588fe8435ecc0/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "45739afd48dc0e31711c9c72fde2b4ec8f52520edfbcb49f1248fb7b768f23dc"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_01c8405588fe8435ecc0/foreground_probability.png",
+      "bytes": 4016,
+      "sha256": "837ba687922c2e4b08910674c407920860cf564f00b652c3a6f79b9f9025fd46"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_01c8405588fe8435ecc0/prediction_overlay.png",
+      "bytes": 61275,
+      "sha256": "18992f595da5b6410192cf113613650f996b3968b95cfe66f4c880bbcf4c855c"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_0ca688aa0f42449a856c/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "dd7cb3dbb3e8c6c6cb53daa810428f8589f7b265818c82bc0de085e28b9f2376"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_0ca688aa0f42449a856c/foreground_probability.png",
+      "bytes": 4500,
+      "sha256": "6d35a90bb99b65d8b0fbc36cb03650bc85c27caacf2d9a7e854028591e6e8eff"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_0ca688aa0f42449a856c/prediction_overlay.png",
+      "bytes": 63376,
+      "sha256": "d6165276ba4c2c92fde168f0481fc3b792436bfcf169e1e58548ecf931cdef69"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_53791037d53d03429a13/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "90066015c9019eaf957faca245f02aa8ab8f7fd05f13e2abbaac13c391fed86a"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_53791037d53d03429a13/foreground_probability.png",
+      "bytes": 4046,
+      "sha256": "1aba4ed48df48808a3e21bcd1a6eb3abe35f05866c9fcaa9aef9bcf815f6e9b5"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_001_53791037d53d03429a13/prediction_overlay.png",
+      "bytes": 59428,
+      "sha256": "c43402dc299ab7800047ae5f1f1e739308998b0d352ad6eefdfcf54b7fd5736b"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.npy",
+      "bytes": 262272,
+      "sha256": "e15bc5d3cedd8cf6fcf124d38c1099b54eefa58979e77fa73e72f96e46eef4c9"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_002_0ba5234adee2e8dfdbea/foreground_probability.png",
+      "bytes": 1495,
+      "sha256": "924d3eae130a40d784832566be59c2503196d1c5a71fc77dfb4a7e04834bd7dd"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/fabric_002_0ba5234adee2e8dfdbea/prediction_overlay.png",
+      "bytes": 51307,
+      "sha256": "fa2932089bb9c6a925b02621b30210904827557a6cb7742955af08b6aecb9f16"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epoch_100/samples.json",
+      "bytes": 3144,
+      "sha256": "299c849c5a07916aa4c5654f38a9ac669ef6c8f433085ef7d58ce46e4814916e"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/epochs.jsonl",
+      "bytes": 316456,
+      "sha256": "29d07c1f1d4d878e9a8d8e28be506acc291fef0c91935dc004573e1d26ca05c2"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/result.json",
+      "bytes": 518153,
+      "sha256": "725ece94d82e3f417d04b33bf35b951dee0f88b858f14337d4acb6a5c0deefb4"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/run_config.json",
+      "bytes": 5313,
+      "sha256": "2a603a199a2cadbb0e5032e17ffe4c1bebf4e7bd550ed947abdfa649dc3373e3"
+    },
+    {
+      "path": "docs/training/development/mock_phase_5c/20261019_binary_v1/sample_diagnostics.jsonl",
+      "bytes": 241906,
+      "sha256": "17a718af2c234d09dcebb0ea19a449c65ee2959e927a8f9595d5d13a3ad5c82f"
+    }
+  ],
+  "next_action": "STOP. Wait for user review. No automatic training fix, new experiment, threshold tuning or Phase6.",
+  "limitations": [
+    "Four fixed synthetic/mock TRAIN images only; three NG source classes, no unseen-defect/generalization claims.",
+    "No validation/test model scoring, tuning or epoch selection. Immutable inventory audits and legacy full-regression loader/forward contracts are not fresh held-out evaluation for this binary model.",
+    "Same seed and identical encoder/decoder initialization do not make 2-channel and 9-channel heads identical; this is an isolated task/head diagnostic, not a trained production architecture replacement.",
+    "Finite loss/gradients and passing software contracts do not guarantee successful optimization or uniquely identify why the hard gate failed.",
+    "No threshold sweep, best-epoch selection, second bounded attempt, changed loss/LR, full dataset training or Phase6."
+  ],
+  "reproducibility": {
+    "bounded_experiment_attempts": 1,
+    "hyperparameters_changed_after_predeclaration": false,
+    "threshold_search_performed": false,
+    "alternative_cutoff_evaluation_performed": false,
+    "source_and_tests_frozen_before_training_and_full_regression": true,
+    "development_weights_saved": false,
+    "extra_training_in_tests": "Disposable actual four-TRAIN CPU/CUDA one-epoch software smokes, not additional bounded attempts or model selection."
+  }
+}
+

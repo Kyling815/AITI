@@ -1,0 +1,92 @@
+{
+  "regression": {
+    "command": ".venv/Scripts/python.exe scripts/check_phase0_baseline.py --regression --frontend",
+    "pytest": {
+      "passed": 2534,
+      "failed": 0,
+      "warnings": 1,
+      "duration_seconds": 733.63,
+      "warning": "Existing FAISS loader uses deprecated NumPy private numpy.core._multiarray_umath import"
+    },
+    "frontend_build": "PASS",
+    "api_smoke": "PASS",
+    "anomaly_faiss_smoke": "PASS",
+    "existing_faiss_references_verified": 10,
+    "inactive_fabric_api_409": [
+      "fabric_001",
+      "fabric_002"
+    ],
+    "isolated_temporary_storage_and_database": true,
+    "exit_code": 0,
+    "finished_utc": "2026-10-20T14:01:05.498463+00:00",
+    "finished_asia_bangkok": "2026-10-20 21:01:05 UTC+07:00",
+    "software_evidence_only": true,
+    "log": "docs/training/development/mock_phase_6_job_logs/20261020_full_9class_mvp_recovery_v3.stdout.log"
+  },
+  "integrity": {
+    "protected": {
+      "protected_file_count": 1872,
+      "changed": []
+    },
+    "protected_categories": {
+      "mock_data_files": 565,
+      "storage_files": 357,
+      "closed_phase5_development_files": 916,
+      "closed_phase5_reports": 18
+    },
+    "source": {
+      "count": 11,
+      "changed": []
+    },
+    "environments": {
+      "environments_unchanged": true,
+      "changed": [],
+      "counts": {
+        ".venv": 54,
+        ".venv-gpu": 17,
+        ".venv-tensorrt": 25
+      }
+    },
+    "pip_check": {
+      ".venv": "PASS",
+      ".venv-gpu": "PASS",
+      ".venv-tensorrt": "PASS"
+    },
+    "artifacts": {
+      "artifact_hash_mismatches": [],
+      "total_files": 152,
+      "manifest_files": 151,
+      "best_sha256": "d3c72c8f7219642cdb8265c33eb5bb92a652ecaeb40fa587fbd48ecc22fdbfc8",
+      "final_sha256": "34976cf3bbcbe68845f152d01e86704a2126bd8d173958eea85af7c04e03c09a"
+    },
+    "artifact_manifest_sha256": "6d41e6dcfa8f91a55df6e05210a5fdf0ddbfbc2e2b7641d54032c8c541c38863",
+    "trajectory": {
+      "compared_epochs": "0..45",
+      "train_validation_records_exactly_equal_original_run": true
+    },
+    "history_rows": 101,
+    "optimizer_steps": 17200,
+    "partition_errors": [],
+    "test_prediction_count": 0,
+    "checkpoint_io_retries_during_completed_run": 0,
+    "registry": {
+      "fabric_001": {
+        "status": "INACTIVE",
+        "active_reference": null,
+        "references": 5
+      },
+      "fabric_002": {
+        "status": "INACTIVE",
+        "active_reference": null,
+        "references": 5
+      }
+    },
+    "checks_after_regression": true
+  },
+  "classification": "B. PARTIAL MOCK MVP LEARNING EVIDENCE",
+  "best_checkpoint": "docs/training/development/mock_phase_6/20261020_full_9class_mvp_recovery_v3/best_checkpoint.pt",
+  "best_checkpoint_sha256": "d3c72c8f7219642cdb8265c33eb5bb92a652ecaeb40fa587fbd48ecc22fdbfc8",
+  "test_evaluated": false,
+  "phase7_started": false,
+  "production_eligible": false
+}

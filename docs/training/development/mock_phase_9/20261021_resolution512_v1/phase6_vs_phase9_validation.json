@@ -1,0 +1,530 @@
+{
+  "scope": "Phase6 BEST256 vs Phase9 BEST512 native VALIDATION; same source IDs; no TEST",
+  "phase6_epoch": 74,
+  "phase9_epoch": 100,
+  "aggregate": {
+    "macro_foreground_dice": {
+      "phase6": 0.43346002563574837,
+      "phase9": 0.7226143436551354,
+      "delta": 0.28915431801938707
+    },
+    "macro_foreground_iou": {
+      "phase6": 0.31693499886884013,
+      "phase9": 0.5963445329688118,
+      "delta": 0.2794095340999717
+    },
+    "macro_foreground_recall": {
+      "phase6": 0.4094630365504821,
+      "phase9": 0.7197666763397697,
+      "delta": 0.31030363978928754
+    },
+    "macro_foreground_precision": {
+      "phase6": 0.7578036377638635,
+      "phase9": 0.7583562132368284,
+      "delta": 0.0005525754729649446
+    },
+    "macro_foreground_f1": {
+      "phase6": 0.43346002563574837,
+      "phase9": 0.7226143436551354,
+      "delta": 0.28915431801938707
+    },
+    "micro_foreground_dice": {
+      "phase6": 0.6351990239438767,
+      "phase9": 0.8249068477270846,
+      "delta": 0.18970782378320783
+    },
+    "micro_foreground_iou": {
+      "phase6": 0.46541513018214326,
+      "phase9": 0.7019927280926745,
+      "delta": 0.2365775979105313
+    }
+  },
+  "per_class": {
+    "broken_or_loose_yarn": {
+      "dice": {
+        "phase6": 0.0,
+        "phase9": 0.5776487663280117,
+        "delta": 0.5776487663280117
+      },
+      "iou": {
+        "phase6": 0.0,
+        "phase9": 0.4061224489795918,
+        "delta": 0.4061224489795918
+      },
+      "recall": {
+        "phase6": 0.0,
+        "phase9": 0.6180124223602484,
+        "delta": 0.6180124223602484
+      },
+      "precision": {
+        "phase6": null,
+        "phase9": 0.5422343324250681,
+        "delta": null
+      },
+      "f1": {
+        "phase6": 0.0,
+        "phase9": 0.5776487663280117,
+        "delta": 0.5776487663280117
+      },
+      "predicted_pixels": {
+        "phase6": 0,
+        "phase9": 734,
+        "delta": 734
+      },
+      "support": {
+        "phase6": 160,
+        "phase9": 644,
+        "delta": 484
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.0,
+        "phase9": 9.824518571820175e-05,
+        "delta": 9.824518571820175e-05
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 8.566337719298245e-05,
+        "phase9": 8.61987733004386e-05,
+        "delta": 5.35396107456142e-07
+      }
+    },
+    "crease_or_pressure_line": {
+      "dice": {
+        "phase6": 0.5969615728328865,
+        "phase9": 0.7498273480662984,
+        "delta": 0.15286577523341183
+      },
+      "iou": {
+        "phase6": 0.42547770700636944,
+        "phase9": 0.5997790360447453,
+        "delta": 0.1743013290383758
+      },
+      "recall": {
+        "phase6": 0.5798611111111112,
+        "phase9": 0.9424913194444444,
+        "delta": 0.36263020833333326
+      },
+      "precision": {
+        "phase6": 0.6151012891344383,
+        "phase9": 0.6225630733944955,
+        "delta": 0.007461784260057169
+      },
+      "f1": {
+        "phase6": 0.5969615728328865,
+        "phase9": 0.7498273480662984,
+        "delta": 0.15286577523341183
+      },
+      "predicted_pixels": {
+        "phase6": 1086,
+        "phase9": 6976,
+        "delta": 5890
+      },
+      "support": {
+        "phase6": 1152,
+        "phase9": 4608,
+        "delta": 3456
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.0005814401726973685,
+        "phase9": 0.0009337308114035087,
+        "delta": 0.0003522906387061403
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 0.0006167763157894736,
+        "phase9": 0.0006167763157894736,
+        "delta": 0.0
+      }
+    },
+    "foreign_fiber": {
+      "dice": {
+        "phase6": 0.0,
+        "phase9": 0.40112464854732893,
+        "delta": 0.40112464854732893
+      },
+      "iou": {
+        "phase6": 0.0,
+        "phase9": 0.2508792497069168,
+        "delta": 0.2508792497069168
+      },
+      "recall": {
+        "phase6": 0.0,
+        "phase9": 0.33860759493670883,
+        "delta": 0.33860759493670883
+      },
+      "precision": {
+        "phase6": null,
+        "phase9": 0.49195402298850577,
+        "delta": null
+      },
+      "f1": {
+        "phase6": 0.0,
+        "phase9": 0.40112464854732893,
+        "delta": 0.40112464854732893
+      },
+      "predicted_pixels": {
+        "phase6": 0,
+        "phase9": 435,
+        "delta": 435
+      },
+      "support": {
+        "phase6": 154,
+        "phase9": 632,
+        "delta": 478
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.0,
+        "phase9": 5.8224326685855265e-05,
+        "delta": 5.8224326685855265e-05
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 8.245100054824561e-05,
+        "phase9": 8.459258497807018e-05,
+        "delta": 2.141584429824568e-06
+      }
+    },
+    "hole_or_cut": {
+      "dice": {
+        "phase6": 0.6300417246175244,
+        "phase9": 0.9051344743276284,
+        "delta": 0.275092749710104
+      },
+      "iou": {
+        "phase6": 0.45989847715736043,
+        "phase9": 0.8267083519428317,
+        "delta": 0.3668098747854712
+      },
+      "recall": {
+        "phase6": 0.9721030042918455,
+        "phase9": 0.9772967265047519,
+        "delta": 0.005193722212906371
+      },
+      "precision": {
+        "phase6": 0.4660493827160494,
+        "phase9": 0.842896174863388,
+        "delta": 0.37684679214733857
+      },
+      "f1": {
+        "phase6": 0.6300417246175244,
+        "phase9": 0.9051344743276284,
+        "delta": 0.275092749710104
+      },
+      "predicted_pixels": {
+        "phase6": 972,
+        "phase9": 2196,
+        "delta": 1224
+      },
+      "support": {
+        "phase6": 466,
+        "phase9": 1894,
+        "delta": 1428
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.0005204050164473685,
+        "phase9": 0.00029393246299342106,
+        "delta": -0.0002264725534539474
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 0.0002494945860745614,
+        "phase9": 0.00025351005688048245,
+        "delta": 4.015470805921058e-06
+      }
+    },
+    "missing_structure_or_loop": {
+      "dice": {
+        "phase6": 0.44644750795334043,
+        "phase9": 0.8986381322957199,
+        "delta": 0.45219062434237944
+      },
+      "iou": {
+        "phase6": 0.28737201365187715,
+        "phase9": 0.815933580639463,
+        "delta": 0.5285615669875858
+      },
+      "recall": {
+        "phase6": 0.3118518518518518,
+        "phase9": 0.8569573283858998,
+        "delta": 0.545105476534048
+      },
+      "precision": {
+        "phase6": 0.7854477611940298,
+        "phase9": 0.9445807770961145,
+        "delta": 0.15913301590208473
+      },
+      "f1": {
+        "phase6": 0.44644750795334043,
+        "phase9": 0.8986381322957199,
+        "delta": 0.45219062434237944
+      },
+      "predicted_pixels": {
+        "phase6": 536,
+        "phase9": 4890,
+        "delta": 4354
+      },
+      "support": {
+        "phase6": 1350,
+        "phase9": 5390,
+        "delta": 4040
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.00028697231359649125,
+        "phase9": 0.0006545217413651315,
+        "delta": 0.0003675494277686403
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 0.0007227847450657895,
+        "phase9": 0.0007214462547971491,
+        "delta": -1.338490268640389e-06
+      }
+    },
+    "scratch_or_abrasion": {
+      "dice": {
+        "phase6": 0.5034013605442177,
+        "phase9": 0.6321076233183857,
+        "delta": 0.12870626277416797
+      },
+      "iou": {
+        "phase6": 0.33636363636363636,
+        "phase9": 0.46210333071072646,
+        "delta": 0.1257396943470901
+      },
+      "recall": {
+        "phase6": 0.34329896907216495,
+        "phase9": 0.47932535364526657,
+        "delta": 0.13602638457310162
+      },
+      "precision": {
+        "phase6": 0.943342776203966,
+        "phase9": 0.9278567667193259,
+        "delta": -0.015486009484640073
+      },
+      "f1": {
+        "phase6": 0.5034013605442177,
+        "phase9": 0.6321076233183857,
+        "delta": 0.12870626277416797
+      },
+      "predicted_pixels": {
+        "phase6": 353,
+        "phase9": 1899,
+        "delta": 1546
+      },
+      "support": {
+        "phase6": 970,
+        "phase9": 3676,
+        "delta": 2706
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.00018899482593201755,
+        "phase9": 0.00025417930201480265,
+        "delta": 6.51844760827851e-05
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 0.0005193342242324562,
+        "phase9": 0.000492029022752193,
+        "delta": -2.7305201480263175e-05
+      }
+    },
+    "stain_or_oil": {
+      "dice": {
+        "phase6": 0.43440486533449174,
+        "phase9": 0.6597402597402597,
+        "delta": 0.225335394405768
+      },
+      "iou": {
+        "phase6": 0.27746947835738067,
+        "phase9": 0.49224806201550386,
+        "delta": 0.2147785836581232
+      },
+      "recall": {
+        "phase6": 0.30339805825242716,
+        "phase9": 0.6221677893447642,
+        "delta": 0.3187697310923371
+      },
+      "precision": {
+        "phase6": 0.764525993883792,
+        "phase9": 0.7021423635107118,
+        "delta": -0.06238363037308026
+      },
+      "f1": {
+        "phase6": 0.43440486533449174,
+        "phase9": 0.6597402597402597,
+        "delta": 0.225335394405768
+      },
+      "predicted_pixels": {
+        "phase6": 327,
+        "phase9": 2894,
+        "delta": 2567
+      },
+      "support": {
+        "phase6": 824,
+        "phase9": 3266,
+        "delta": 2442
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.00017507452713815788,
+        "phase9": 0.00038735908374451755,
+        "delta": 0.00021228455660635967
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 0.00044116639254385967,
+        "phase9": 0.0004371509217379386,
+        "delta": -4.015470805921058e-06
+      }
+    },
+    "texture_distortion": {
+      "dice": {
+        "phase6": 0.8564231738035264,
+        "phase9": 0.956693496617451,
+        "delta": 0.10027032281392456
+      },
+      "iou": {
+        "phase6": 0.748898678414097,
+        "phase9": 0.9169822037107156,
+        "delta": 0.16808352529661863
+      },
+      "recall": {
+        "phase6": 0.7651912978244562,
+        "phase9": 0.9232748760960732,
+        "delta": 0.158083578271617
+      },
+      "precision": {
+        "phase6": 0.9723546234509056,
+        "phase9": 0.9926221948970181,
+        "delta": 0.020267571446112465
+      },
+      "f1": {
+        "phase6": 0.8564231738035264,
+        "phase9": 0.956693496617451,
+        "delta": 0.10027032281392456
+      },
+      "predicted_pixels": {
+        "phase6": 2098,
+        "phase9": 9759,
+        "delta": 7661
+      },
+      "support": {
+        "phase6": 2666,
+        "phase9": 10492,
+        "delta": 7826
+      },
+      "predicted_valid_pixel_fraction": {
+        "phase6": 0.0011232610334429825,
+        "phase9": 0.0013062326531661185,
+        "delta": 0.00018297161972313596
+      },
+      "gt_valid_pixel_fraction": {
+        "phase6": 0.0014273660224780702,
+        "phase9": 0.0014043439898574562,
+        "delta": -2.302203262061404e-05
+      }
+    }
+  },
+  "valid_pixels": {
+    "phase6": 1867776,
+    "phase9": 7471104
+  },
+  "raw_count_caution": "512 raster has4x valid pixel area. Raw predicted/support count deltas are NOT error-rate deltas. Normalized fractions included; nearest GT aliasing also changes targets.",
+  "good_false_foreground": {
+    "mean": {
+      "phase6": 0.00013699001736111114,
+      "phase9": 1.6276041666666666e-05,
+      "delta": -0.00012071397569444448
+    },
+    "median": {
+      "phase6": 0.0,
+      "phase9": 0.0,
+      "delta": 0.0
+    },
+    "p95": {
+      "phase6": 0.0007466634114583327,
+      "phase9": 9.00268554687499e-05,
+      "delta": -0.0006566365559895829
+    },
+    "maximum": {
+      "phase6": 0.00115966796875,
+      "phase9": 0.00015767415364583334,
+      "delta": -0.0010019938151041667
+    }
+  },
+  "coverage": {
+    "phase6": {
+      "predicted_class_histogram": [
+        1862404,
+        0,
+        1086,
+        0,
+        972,
+        536,
+        353,
+        327,
+        2098
+      ],
+      "foreground_classes_predicted": 6,
+      "predicted_foreground_class_ids": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_foreground_class_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_classes_recall_gt0": 6,
+      "gt_present_classes_dice_gt0": 6,
+      "flags": [
+        "PARTIAL_CLASS_COLLAPSE"
+      ],
+      "policy": "Coverage flags only: zero predictedFG, exactly1 predictedFG, or any GT class not recovered. No invented fraction/production threshold; full histogram and per-class metrics retained."
+    },
+    "phase9": {
+      "predicted_class_histogram": [
+        7441321,
+        734,
+        6976,
+        435,
+        2196,
+        4890,
+        1899,
+        2894,
+        9759
+      ],
+      "foreground_classes_predicted": 8,
+      "predicted_foreground_class_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_foreground_class_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt_present_classes_recall_gt0": 8,
+      "gt_present_classes_dice_gt0": 8,
+      "flags": [],
+      "policy": "Coverage flags only: zero predictedFG, exactly1 predictedFG, or any GT class not recovered. No invented fraction/production threshold; full histogram and per-class metrics retained."
+    }
+  },
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

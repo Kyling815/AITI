@@ -1,0 +1,19 @@
+{
+  "first_attempt_path": "docs/training/development/mock_phase_11/comparison/regression_no_test_20261021_v1",
+  "first_attempt_counts": {
+    "PASSED": 2611,
+    "SKIPPED": 73,
+    "FAILED": 1,
+    "ERROR": 0,
+    "NOT_RUN": 0
+  },
+  "first_attempt_exitstatus": 1,
+  "blocked_before_payload_io": 1,
+  "failed_nodeids": [
+    "tests/test_release_governance_integration.py::test_explicit_manual_cli_uses_only_temp_fixture_registry"
+  ],
+  "explanation": "Initial attempt FAILED because the legacy manual governance CLI hashes Company exposure images in a child process where the TEMP ROOT monkeypatch is absent. The I/O guard blocked the forbidden open BEFORE file contents were read. Original failure/log/guard evidence retained. Retry adds a precollection SKIP with this explicit transitive reason; no original tests or model/runtime code changed. Path canonicalization in the diagnostic guard additionally collapses redundant Windows separators.",
+  "canonical_test_payloads_read": 0,
+  "original_failure_hidden": false,
+  "observed_data_opens_outside_permitted_scope": []
+}

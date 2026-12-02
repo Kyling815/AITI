@@ -1,0 +1,1593 @@
+{
+  "schema_version": 1,
+  "phase": 4,
+  "phase_name": "LOSS, METRICS, OPTIMIZER AND TRAINING LOOP",
+  "report_date": "2026-10-18",
+  "timezone": "Asia/Bangkok",
+  "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+  "disclaimer": "NOT PRODUCTION EVIDENCE",
+  "review_status": "WAITING_FOR_USER_REVIEW",
+  "recommendation": "SAFE TO APPROVE",
+  "scope": "OFFLINE SOFTWARE INFRASTRUCTURE + DISPOSABLE ONE-BATCH TRAINING SMOKE ONLY",
+  "implementation_complete": true,
+  "full_training_run_started": false,
+  "phase5_started": false,
+  "one_batch_backward_optimizer_smoke_executed": true,
+  "trained_candidate_created": false,
+  "checkpoint_saved": false,
+  "production_approved": false,
+  "release_status": "BLOCKED BY DATA / TRAINED CANDIDATE",
+  "fp16_status": "REJECTED_NO_FALLBACK",
+  "fp16_enabled": false,
+  "amp_enabled": false,
+  "candidate_version": null,
+  "reference_version": null,
+  "production_registry_modified": false,
+  "faiss_modified": false,
+  "architecture": {
+    "version": "independent_resnet18_unet_v1",
+    "encoder": "ResNet18 ImageNet1K_V1",
+    "decoder_channels": [
+      128,
+      64,
+      32,
+      16,
+      16
+    ],
+    "output_classes": 9,
+    "parameter_summary": {
+      "total": 12461017,
+      "encoder": 11176512,
+      "decoder": 1284352,
+      "head": 153,
+      "requires_grad": 12461017,
+      "parameter_bytes": 49844068,
+      "buffer_bytes": 38584
+    },
+    "pretrained_encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "anomaly_parameter_storage_independent": true,
+    "encoder_batchnorm_running_stats_frozen": true,
+    "raw_logits": true,
+    "model_source_modified": false
+  },
+  "data_contract": {
+    "manifest": "Data/Mock_Data/metadata/mock_supervised_manifest_v1.csv",
+    "manifest_sha256": "4067248520731158542d0cbb37672feee0dcd2b7be79fd9aacf856507947860b",
+    "split": "Data/Mock_Data/metadata/mock_split_v1.json",
+    "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+    "source_inventory_sha256": "8f0cefb924b18d05b4e1cf2a419b6f1560d0ed30a0c27ecc03b8443baebb47c7",
+    "train_images": 172,
+    "validation_images": 38,
+    "phase4_scoring_partitions": [
+      "train",
+      "validation"
+    ],
+    "test_used_for_phase4_loss_metrics_optimizer_or_selection": false,
+    "existing_full_regression_includes_prior_phase3_test_partition_readonly_loader_forward_contract_checks": true,
+    "no_claim_entire_regression_never_reads_test_bytes": true,
+    "validation_lineage_components": 1,
+    "test_lineage_components": 1,
+    "independent_production_generalization_evidence": false,
+    "real_data_used_for_training": false,
+    "historical_dataset_reused_as_fresh_locked_test": false
+  },
+  "preprocessing": {
+    "input": [
+      1,
+      3,
+      256,
+      256
+    ],
+    "output_logits": [
+      1,
+      9,
+      256,
+      256
+    ],
+    "dtype": "float32",
+    "input_range": [
+      0,
+      1
+    ],
+    "imagenet_normalizations_in_loader": 0,
+    "imagenet_normalizations_in_model": 1,
+    "valid_pixels_preserved": true,
+    "padding_excluded_from_all_loss_metrics": true,
+    "trusted_loader_handoff_checksums": true,
+    "normalization_at_conv1_checked": true
+  },
+  "loss": {
+    "formula": "0.5 * CrossEntropy + 0.5 * foreground-aware Dice loss",
+    "foreground_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "background_in_mean_dice": false,
+    "soft_dice_active_classes": "GT-present foreground classes only, batch aggregated on valid pixels",
+    "soft_dice_empty_foreground": "graph-connected zero loss term, NOT Dice score=1; CE penalizes false positives",
+    "absent_foreground_rewarded_as_perfect": false,
+    "default_class_weights": null,
+    "class_weights_configurable": true,
+    "weights_affect_ce_only": true
+  },
+  "metric_policy": {
+    "per_class": [
+      "recall",
+      "precision",
+      "f1",
+      "iou",
+      "dice",
+      "target_pixels",
+      "predicted_pixels"
+    ],
+    "headline_metrics": [
+      "macro_recall",
+      "macro_precision",
+      "macro_f1",
+      "mean_iou",
+      "mean_dice"
+    ],
+    "macro_scope": "foreground only, skip undefined denominators per metric",
+    "absent_target_and_prediction": "null",
+    "absent_target_but_predicted": "IoU/Dice/F1/precision=0, recall=null",
+    "target_present_never_predicted": "recall/IoU/Dice/F1=0, precision=null",
+    "legacy_all_class_means_retained_but_not_headline": true
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "groups": [
+      {
+        "name": "encoder",
+        "lr": 0.00003,
+        "weight_decay": 0.01
+      },
+      {
+        "name": "decoder_head",
+        "lr": 0.0003,
+        "weight_decay": 0.01
+      }
+    ],
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-8,
+    "initial_not_optimal_values": true,
+    "configurable": true
+  },
+  "fail_closed_checks": [
+    "NaN/Inf logits including padding",
+    "NaN/Inf loss",
+    "NaN/Inf or missing gradients",
+    "nonfinite model/optimizer state",
+    "incorrect parameter-group coverage",
+    "wrong partition/shape/dtype/valid region",
+    "active AMP",
+    "double normalization"
+  ],
+  "train_only_prevalence": {
+    "partition": "train",
+    "images": 172,
+    "good_images": 95,
+    "defect_images": 77,
+    "image_size": 256,
+    "augmentation": false,
+    "policy": "valid letterbox pixels, before augmentation; padding excluded",
+    "valid_pixels": 8454144,
+    "foreground_pixels": 24898,
+    "classes": [
+      {
+        "class_id": 0,
+        "name": "background",
+        "valid_pixels": 8429246,
+        "frequency": 0.997054935425751
+      },
+      {
+        "class_id": 1,
+        "name": "broken_or_loose_yarn",
+        "valid_pixels": 718,
+        "frequency": 0.00008492876392926357
+      },
+      {
+        "class_id": 2,
+        "name": "crease_or_pressure_line",
+        "valid_pixels": 6272,
+        "frequency": 0.0007418846899224806
+      },
+      {
+        "class_id": 3,
+        "name": "foreign_fiber",
+        "valid_pixels": 612,
+        "frequency": 0.00007239053415697675
+      },
+      {
+        "class_id": 4,
+        "name": "hole_or_cut",
+        "valid_pixels": 2046,
+        "frequency": 0.00024201149164244186
+      },
+      {
+        "class_id": 5,
+        "name": "missing_structure_or_loop",
+        "valid_pixels": 2692,
+        "frequency": 0.0003184237221414729
+      },
+      {
+        "class_id": 6,
+        "name": "scratch_or_abrasion",
+        "valid_pixels": 3936,
+        "frequency": 0.0004655704941860465
+      },
+      {
+        "class_id": 7,
+        "name": "stain_or_oil",
+        "valid_pixels": 3272,
+        "frequency": 0.00038702913032945735
+      },
+      {
+        "class_id": 8,
+        "name": "texture_distortion",
+        "valid_pixels": 5350,
+        "frequency": 0.0006328257479408915
+      }
+    ],
+    "class_weighting_enabled": false,
+    "selected_ce_weights": null,
+    "candidate_schemes_not_enabled": {
+      "uniform": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "inverse_frequency_mean_normalized": [
+        0.00022275836991604732,
+        2.6151603044308662,
+        0.2993758129115692,
+        3.0681129061786954,
+        0.9177346522880556,
+        0.6975056086854984,
+        0.4770541408997363,
+        0.5738646389307341,
+        0.3509691773049275
+      ],
+      "inverse_sqrt_frequency_mean_normalized": [
+        0.01729969623427854,
+        1.8744360125837394,
+        0.6342052266370052,
+        2.030285582420303,
+        1.1104014672660407,
+        0.9680444823002233,
+        0.8005810330083503,
+        0.8780640453205766,
+        0.6866824542294838
+      ]
+    },
+    "weighting_caution": "Inverse frequency can amplify tiny mask noise; inverse sqrt is milder. No weights approved or selected."
+  },
+  "one_batch_software_checks_not_model_quality": {
+    "cpu": {
+      "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+      "disclaimer": "NOT PRODUCTION EVIDENCE",
+      "device": "cpu",
+      "backend": "eager_pytorch",
+      "torch_version": "2.5.1+cpu",
+      "torchvision_version": "0.20.1+cpu",
+      "cuda_runtime": null,
+      "batch_size": 1,
+      "dtype": "float32",
+      "amp_enabled": false,
+      "fp16_enabled": false,
+      "test_split_used": false,
+      "full_training_run_started": false,
+      "candidate_created": false,
+      "checkpoint_saved": false,
+      "phase5_started": false,
+      "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+      "train_prevalence": {
+        "partition": "train",
+        "images": 172,
+        "good_images": 95,
+        "defect_images": 77,
+        "image_size": 256,
+        "augmentation": false,
+        "policy": "valid letterbox pixels, before augmentation; padding excluded",
+        "valid_pixels": 8454144,
+        "foreground_pixels": 24898,
+        "classes": [
+          {
+            "class_id": 0,
+            "name": "background",
+            "valid_pixels": 8429246,
+            "frequency": 0.997054935425751
+          },
+          {
+            "class_id": 1,
+            "name": "broken_or_loose_yarn",
+            "valid_pixels": 718,
+            "frequency": 0.00008492876392926357
+          },
+          {
+            "class_id": 2,
+            "name": "crease_or_pressure_line",
+            "valid_pixels": 6272,
+            "frequency": 0.0007418846899224806
+          },
+          {
+            "class_id": 3,
+            "name": "foreign_fiber",
+            "valid_pixels": 612,
+            "frequency": 0.00007239053415697675
+          },
+          {
+            "class_id": 4,
+            "name": "hole_or_cut",
+            "valid_pixels": 2046,
+            "frequency": 0.00024201149164244186
+          },
+          {
+            "class_id": 5,
+            "name": "missing_structure_or_loop",
+            "valid_pixels": 2692,
+            "frequency": 0.0003184237221414729
+          },
+          {
+            "class_id": 6,
+            "name": "scratch_or_abrasion",
+            "valid_pixels": 3936,
+            "frequency": 0.0004655704941860465
+          },
+          {
+            "class_id": 7,
+            "name": "stain_or_oil",
+            "valid_pixels": 3272,
+            "frequency": 0.00038702913032945735
+          },
+          {
+            "class_id": 8,
+            "name": "texture_distortion",
+            "valid_pixels": 5350,
+            "frequency": 0.0006328257479408915
+          }
+        ],
+        "class_weighting_enabled": false,
+        "selected_ce_weights": null,
+        "candidate_schemes_not_enabled": {
+          "uniform": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "inverse_frequency_mean_normalized": [
+            0.00022275836991604732,
+            2.6151603044308662,
+            0.2993758129115692,
+            3.0681129061786954,
+            0.9177346522880556,
+            0.6975056086854984,
+            0.4770541408997363,
+            0.5738646389307341,
+            0.3509691773049275
+          ],
+          "inverse_sqrt_frequency_mean_normalized": [
+            0.01729969623427854,
+            1.8744360125837394,
+            0.6342052266370052,
+            2.030285582420303,
+            1.1104014672660407,
+            0.9680444823002233,
+            0.8005810330083503,
+            0.8780640453205766,
+            0.6866824542294838
+          ]
+        },
+        "weighting_caution": "Inverse frequency can amplify tiny mask noise; inverse sqrt is milder. No weights approved or selected."
+      },
+      "parameters": {
+        "total": 12461017,
+        "encoder": 11176512,
+        "decoder": 1284352,
+        "head": 153,
+        "requires_grad": 12461017,
+        "parameter_bytes": 49844068,
+        "buffer_bytes": 38584
+      },
+      "pretrained_encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "optimizer_groups": [
+        {
+          "name": "encoder",
+          "lr": 0.00003,
+          "weight_decay": 0.01
+        },
+        {
+          "name": "decoder_head",
+          "lr": 0.0003,
+          "weight_decay": 0.01
+        }
+      ],
+      "train": {
+        "loss": 1.2538317441940308,
+        "batches": 1,
+        "optimizer_steps": 1,
+        "finite_gradient_parameter_tensors": 92,
+        "metrics": {
+          "confusion_matrix": [
+            [
+              48362,
+              0,
+              336,
+              957,
+              57,
+              0,
+              183,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              194,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "valid_pixels": 50100,
+          "pixel_accuracy": 0.965309381237525,
+          "mean_iou_present": 0.16088489687292082,
+          "mean_dice_present": 0.16372475337355188,
+          "foreground_mean_iou_present": 0,
+          "foreground_mean_dice_present": 0,
+          "per_class": {
+            "background": {
+              "iou": 0.965309381237525,
+              "dice": 0.9823485202413114,
+              "precision": 0.9960046132300848,
+              "recall": 0.969061836252154,
+              "target_pixels": 49906,
+              "predicted_pixels": 48556,
+              "f1": 0.9823485202413114
+            },
+            "broken_or_loose_yarn": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "crease_or_pressure_line": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 336,
+              "f1": 0
+            },
+            "foreign_fiber": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 957,
+              "f1": 0
+            },
+            "hole_or_cut": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 57,
+              "f1": 0
+            },
+            "missing_structure_or_loop": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "scratch_or_abrasion": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": 0,
+              "target_pixels": 194,
+              "predicted_pixels": 183,
+              "f1": 0
+            },
+            "stain_or_oil": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 11,
+              "f1": 0
+            },
+            "texture_distortion": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            }
+          },
+          "absent_class_policy": "absent in target AND prediction: null; false-positive-only: Dice/IoU/F1=0, recall=null",
+          "macro_recall": 0,
+          "macro_precision": 0,
+          "macro_f1": 0,
+          "mean_iou": 0,
+          "mean_dice": 0,
+          "macro_scope": "foreground IDs 1..8; skip undefined denominators per metric; background reported separately"
+        },
+        "batch_size": 1,
+        "input_shape": [
+          1,
+          3,
+          256,
+          256
+        ],
+        "logits_shape": [
+          1,
+          9,
+          256,
+          256
+        ],
+        "normalization_count": 1,
+        "fp32": true,
+        "amp_enabled": false
+      },
+      "train_foreground_pixels": 194,
+      "encoder_and_head_updated": true,
+      "validation": {
+        "loss": 1.1624586582183838,
+        "batches": 1,
+        "optimizer_steps": 0,
+        "finite_gradient_parameter_tensors": 0,
+        "metrics": {
+          "confusion_matrix": [
+            [
+              48321,
+              0,
+              318,
+              28,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              485,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "valid_pixels": 49152,
+          "pixel_accuracy": 0.98309326171875,
+          "mean_iou_present": 0.2457733154296875,
+          "mean_dice_present": 0.2478686405466129,
+          "foreground_mean_iou_present": 0,
+          "foreground_mean_dice_present": 0,
+          "per_class": {
+            "background": {
+              "iou": 0.98309326171875,
+              "dice": 0.9914745621864516,
+              "precision": 0.9900626972093595,
+              "recall": 0.9928904596543859,
+              "target_pixels": 48667,
+              "predicted_pixels": 48806,
+              "f1": 0.9914745621864516
+            },
+            "broken_or_loose_yarn": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "crease_or_pressure_line": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 318,
+              "f1": 0
+            },
+            "foreign_fiber": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 28,
+              "f1": 0
+            },
+            "hole_or_cut": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "missing_structure_or_loop": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "scratch_or_abrasion": {
+              "iou": 0,
+              "dice": 0,
+              "precision": null,
+              "recall": 0,
+              "target_pixels": 485,
+              "predicted_pixels": 0,
+              "f1": 0
+            },
+            "stain_or_oil": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "texture_distortion": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            }
+          },
+          "absent_class_policy": "absent in target AND prediction: null; false-positive-only: Dice/IoU/F1=0, recall=null",
+          "macro_recall": 0,
+          "macro_precision": 0,
+          "macro_f1": 0,
+          "mean_iou": 0,
+          "mean_dice": 0,
+          "macro_scope": "foreground IDs 1..8; skip undefined denominators per metric; background reported separately"
+        },
+        "batch_size": 1,
+        "input_shape": [
+          1,
+          3,
+          256,
+          256
+        ],
+        "logits_shape": [
+          1,
+          9,
+          256,
+          256
+        ],
+        "normalization_count": 1,
+        "fp32": true,
+        "amp_enabled": false
+      },
+      "validation_state_unchanged": true,
+      "model_optimizer_references_released": true,
+      "passed": true
+    },
+    "cuda": {
+      "label": "MOCK / SYNTHETIC DEVELOPMENT EXPERIMENT",
+      "disclaimer": "NOT PRODUCTION EVIDENCE",
+      "device": "cuda",
+      "backend": "eager_pytorch",
+      "torch_version": "2.8.0+cu129",
+      "torchvision_version": "0.23.0+cu129",
+      "cuda_runtime": "12.9",
+      "batch_size": 1,
+      "dtype": "float32",
+      "amp_enabled": false,
+      "fp16_enabled": false,
+      "test_split_used": false,
+      "full_training_run_started": false,
+      "candidate_created": false,
+      "checkpoint_saved": false,
+      "phase5_started": false,
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "memory_cold": {
+        "allocated_bytes": 0,
+        "reserved_bytes": 0,
+        "peak_allocated_bytes": 0,
+        "peak_reserved_bytes": 0,
+        "device_free_bytes": 3466277684,
+        "device_total_bytes": 4294443008
+      },
+      "memory_warmed_baseline": {
+        "allocated_bytes": 33554432,
+        "reserved_bytes": 33554432,
+        "peak_allocated_bytes": 33556480,
+        "peak_reserved_bytes": 35651584,
+        "device_free_bytes": 3386585908,
+        "device_total_bytes": 4294443008
+      },
+      "split_sha256": "ed08c07c9fd3d38a38cdabab1b668d2f45622ca95cd1210ebaca39fe534a47cb",
+      "parameters": {
+        "total": 12461017,
+        "encoder": 11176512,
+        "decoder": 1284352,
+        "head": 153,
+        "requires_grad": 12461017,
+        "parameter_bytes": 49844068,
+        "buffer_bytes": 38584
+      },
+      "pretrained_encoder_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "optimizer_groups": [
+        {
+          "name": "encoder",
+          "lr": 0.00003,
+          "weight_decay": 0.01
+        },
+        {
+          "name": "decoder_head",
+          "lr": 0.0003,
+          "weight_decay": 0.01
+        }
+      ],
+      "train": {
+        "loss": 1.2538316249847412,
+        "batches": 1,
+        "optimizer_steps": 1,
+        "finite_gradient_parameter_tensors": 92,
+        "metrics": {
+          "confusion_matrix": [
+            [
+              48362,
+              0,
+              336,
+              957,
+              57,
+              0,
+              183,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              194,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "valid_pixels": 50100,
+          "pixel_accuracy": 0.965309381237525,
+          "mean_iou_present": 0.16088489687292082,
+          "mean_dice_present": 0.16372475337355188,
+          "foreground_mean_iou_present": 0,
+          "foreground_mean_dice_present": 0,
+          "per_class": {
+            "background": {
+              "iou": 0.965309381237525,
+              "dice": 0.9823485202413114,
+              "precision": 0.9960046132300848,
+              "recall": 0.969061836252154,
+              "target_pixels": 49906,
+              "predicted_pixels": 48556,
+              "f1": 0.9823485202413114
+            },
+            "broken_or_loose_yarn": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "crease_or_pressure_line": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 336,
+              "f1": 0
+            },
+            "foreign_fiber": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 957,
+              "f1": 0
+            },
+            "hole_or_cut": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 57,
+              "f1": 0
+            },
+            "missing_structure_or_loop": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "scratch_or_abrasion": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": 0,
+              "target_pixels": 194,
+              "predicted_pixels": 183,
+              "f1": 0
+            },
+            "stain_or_oil": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 11,
+              "f1": 0
+            },
+            "texture_distortion": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            }
+          },
+          "absent_class_policy": "absent in target AND prediction: null; false-positive-only: Dice/IoU/F1=0, recall=null",
+          "macro_recall": 0,
+          "macro_precision": 0,
+          "macro_f1": 0,
+          "mean_iou": 0,
+          "mean_dice": 0,
+          "macro_scope": "foreground IDs 1..8; skip undefined denominators per metric; background reported separately"
+        },
+        "batch_size": 1,
+        "input_shape": [
+          1,
+          3,
+          256,
+          256
+        ],
+        "logits_shape": [
+          1,
+          9,
+          256,
+          256
+        ],
+        "normalization_count": 1,
+        "fp32": true,
+        "amp_enabled": false
+      },
+      "train_foreground_pixels": 194,
+      "encoder_and_head_updated": true,
+      "memory_after_training_step": {
+        "allocated_bytes": 185527808,
+        "reserved_bytes": 312475648,
+        "peak_allocated_bytes": 274978304,
+        "peak_reserved_bytes": 312475648,
+        "device_free_bytes": 3101373236,
+        "device_total_bytes": 4294443008
+      },
+      "validation": {
+        "loss": 1.1624586582183838,
+        "batches": 1,
+        "optimizer_steps": 0,
+        "finite_gradient_parameter_tensors": 0,
+        "metrics": {
+          "confusion_matrix": [
+            [
+              48321,
+              0,
+              318,
+              28,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              485,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "valid_pixels": 49152,
+          "pixel_accuracy": 0.98309326171875,
+          "mean_iou_present": 0.2457733154296875,
+          "mean_dice_present": 0.2478686405466129,
+          "foreground_mean_iou_present": 0,
+          "foreground_mean_dice_present": 0,
+          "per_class": {
+            "background": {
+              "iou": 0.98309326171875,
+              "dice": 0.9914745621864516,
+              "precision": 0.9900626972093595,
+              "recall": 0.9928904596543859,
+              "target_pixels": 48667,
+              "predicted_pixels": 48806,
+              "f1": 0.9914745621864516
+            },
+            "broken_or_loose_yarn": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "crease_or_pressure_line": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 318,
+              "f1": 0
+            },
+            "foreign_fiber": {
+              "iou": 0,
+              "dice": 0,
+              "precision": 0,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 28,
+              "f1": 0
+            },
+            "hole_or_cut": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "missing_structure_or_loop": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "scratch_or_abrasion": {
+              "iou": 0,
+              "dice": 0,
+              "precision": null,
+              "recall": 0,
+              "target_pixels": 485,
+              "predicted_pixels": 0,
+              "f1": 0
+            },
+            "stain_or_oil": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            },
+            "texture_distortion": {
+              "iou": null,
+              "dice": null,
+              "precision": null,
+              "recall": null,
+              "target_pixels": 0,
+              "predicted_pixels": 0,
+              "f1": null
+            }
+          },
+          "absent_class_policy": "absent in target AND prediction: null; false-positive-only: Dice/IoU/F1=0, recall=null",
+          "macro_recall": 0,
+          "macro_precision": 0,
+          "macro_f1": 0,
+          "mean_iou": 0,
+          "mean_dice": 0,
+          "macro_scope": "foreground IDs 1..8; skip undefined denominators per metric; background reported separately"
+        },
+        "batch_size": 1,
+        "input_shape": [
+          1,
+          3,
+          256,
+          256
+        ],
+        "logits_shape": [
+          1,
+          9,
+          256,
+          256
+        ],
+        "normalization_count": 1,
+        "fp32": true,
+        "amp_enabled": false
+      },
+      "validation_state_unchanged": true,
+      "model_optimizer_references_released": true,
+      "memory_after_cleanup": {
+        "allocated_bytes": 33554432,
+        "reserved_bytes": 33554432,
+        "peak_allocated_bytes": 274978304,
+        "peak_reserved_bytes": 312475648,
+        "device_free_bytes": 3380294452,
+        "device_total_bytes": 4294443008
+      },
+      "cleanup_to_warmed_baseline": true,
+      "passed": true
+    },
+    "sample_selection": "first manifest-ordered NG TRAIN sample, NOT selected by model performance",
+    "epoch_metrics": null,
+    "trained_model_quality_metrics": null,
+    "note": "Each smoke invocation creates a new disposable model; never chains optimizer states between invocations."
+  },
+  "environment": {
+    "python_version": "3.11.9",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "nvidia_driver": "610.62",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "cuda_runtime": "12.9",
+    "dependencies_changed": false,
+    "driver_changed": false,
+    "pip_checks": [
+      {
+        "env": ".venv",
+        "exit_code": 0,
+        "output": "No broken requirements found."
+      },
+      {
+        "env": ".venv-gpu",
+        "exit_code": 0,
+        "output": "No broken requirements found."
+      },
+      {
+        "env": ".venv-tensorrt",
+        "exit_code": 0,
+        "output": "No broken requirements found."
+      }
+    ],
+    "inventory": [
+      {
+        "env": ".venv",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "distributions": 54,
+        "inventory_unchanged": true
+      },
+      {
+        "env": ".venv-gpu",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "distributions": 17,
+        "inventory_unchanged": true
+      },
+      {
+        "env": ".venv-tensorrt",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "distributions": 25,
+        "inventory_unchanged": true
+      }
+    ]
+  },
+  "tests": {
+    "dedicated_unit": {
+      "passed": 25,
+      "failed": 0,
+      "seconds": 3.82
+    },
+    "dedicated_integration": {
+      "passed": 15,
+      "failed": 0,
+      "seconds": 50.36,
+      "includes_required_eager_cuda_subprocess": true
+    },
+    "standalone_cpu_smoke": "PASS",
+    "standalone_eager_cuda_smoke": "PASS",
+    "full_regression": {
+      "passed": 2174,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 415.84,
+      "exit_code": 0,
+      "warning": "FAISS loader uses deprecated NumPy internal namespace; no dependencies changed",
+      "command": ".venv/Scripts/python.exe scripts/check_phase0_baseline.py --regression --frontend"
+    },
+    "frontend_build": {
+      "status": "PASS",
+      "modules": 22,
+      "milliseconds": 107
+    },
+    "existing_artifact_api_smoke": {
+      "status": "PASS",
+      "inactive_fabrics_return_http": 409
+    }
+  },
+  "integrity": {
+    "before_files": 1000,
+    "after_files": 1000,
+    "changed_or_removed": [],
+    "added": [],
+    "groups": [
+      {
+        "path": "Data/Mock_Data",
+        "files": 565
+      },
+      {
+        "path": "Data/Real_Wanek_Data",
+        "files": 78
+      },
+      {
+        "path": "storage",
+        "files": 357
+      }
+    ],
+    "passed": true,
+    "environments": [
+      {
+        "env": ".venv",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "distributions": 54,
+        "inventory_unchanged": true
+      },
+      {
+        "env": ".venv-gpu",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "distributions": 17,
+        "inventory_unchanged": true
+      },
+      {
+        "env": ".venv-tensorrt",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "distributions": 25,
+        "inventory_unchanged": true
+      }
+    ],
+    "code_hashes_unchanged": true,
+    "fabric_statuses": {
+      "fabric_001": "INACTIVE",
+      "fabric_002": "INACTIVE"
+    },
+    "active_references": {
+      "fabric_001": null,
+      "fabric_002": null
+    }
+  },
+  "production_acceptance_metrics": {
+    "defect_recall": null,
+    "false_negatives_underkill": null,
+    "false_positive_rate_overkill": null,
+    "precision": null,
+    "f1": null,
+    "segmentation_iou": null,
+    "segmentation_dice": null,
+    "unknown_defect_recall": null,
+    "false_alarms_per_100m": null,
+    "missed_defects_per_100m": null,
+    "latency_p50_ms": null,
+    "latency_p95_ms": null,
+    "throughput": null,
+    "customer_sla": null,
+    "acceptance_thresholds": null
+  },
+  "not_measured": [
+    "full training/validation epoch metrics",
+    "Mock held-out test quality",
+    "training curves/convergence",
+    "best epoch",
+    "long-run training memory",
+    "batch2/4 capacity",
+    "full-hybrid factory latency/throughput",
+    "real-data model quality",
+    "production acceptance"
+  ],
+  "files_created": [
+    "backend/app/ai/mock_training_loop.py",
+    "scripts/check_mock_training_loop.py",
+    "tests/test_mock_training_loop.py",
+    "tests/test_mock_training_loop_integration.py",
+    "docs/training/mock_phase_4_training_loop_report.md",
+    "docs/training/mock_phase_4_training_loop_report.json"
+  ],
+  "existing_files_modified_by_phase4": [],
+  "code_frozen_during_full_regression": [
+    {
+      "path": "backend/app/ai/mock_training_loop.py",
+      "sha256": "e8b0e1d3dcaa3042b88d56fbe78b8e45313c8185601b5a1828091b9c59e223b8"
+    },
+    {
+      "path": "scripts/check_mock_training_loop.py",
+      "sha256": "e2c87a6150d262400a36bea183197eba6f56613270ecba34614406751a396838"
+    },
+    {
+      "path": "tests/test_mock_training_loop.py",
+      "sha256": "322b8f7b18cf164d54f0c68c01befba673108630672b5b6664c58df78180aaa1"
+    },
+    {
+      "path": "tests/test_mock_training_loop_integration.py",
+      "sha256": "bd9618a1b28a31a0e08bc32e07449d6b00d1479e89e5fd3e9eed4e34ae70e610"
+    }
+  ],
+  "stop_marker": "MOCK TRAINING PHASE 4 IMPLEMENTATION COMPLETE",
+  "status": "WAITING FOR USER REVIEW",
+  "next_phase_has_not_been_started": true,
+  "batch2_tested": false,
+  "batch4_tested": false
+}
+

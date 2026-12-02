@@ -2,6 +2,8 @@
 
 Ngày soạn: 2026-10-17 — Asia/Bangkok.
 
+**Cập nhật nguồn Data:** `Data/Mock_Data/` chứa hai cây mock/research cũ; `Data/Real_Wanek_Data/` chứa cây real cũ. Xem [layout hiện hành](docs/data_layout.md). Đây chỉ là tổ chức lại nguồn, không tạo reviewed training set hoặc nhãn thật mới. Cấu trúc `Data/training/...` bên dưới vẫn là đề xuất cho phase tương lai được duyệt.
+
 **Phạm vi: tài liệu hướng dẫn, không phải lệnh bắt đầu training.** Project vẫn ở DATA PREPARATION. Chỉ bắt đầu Training Phase 1 sau khi có reviewed real annotation set và được người dùng phê duyệt rõ ràng. Training model thuộc phase tiếp theo, cần approval riêng; việc tạo tài liệu này không cấp approval đó.
 
 ## 1. Chọn đúng bài toán trước khi chuẩn bị dữ liệu

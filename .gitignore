@@ -1,5 +1,6 @@
 .venv/
 .venv-tensorrt/
+.venv-gpu/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -30,3 +31,9 @@ storage/app.db
 !storage/metadata/.gitkeep
 !storage/models/.gitkeep
 !storage/references/.gitkeep
+
+# Generated training arrays and checkpoints
+docs/training/**/*.pt
+docs/training/**/*.npz
+docs/training/**/*.npy
+docs/training/**/*.tmp

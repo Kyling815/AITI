@@ -1,0 +1,19 @@
+{
+  "run_version": "20261020_full_9class_mvp_recovery_v3",
+  "restart_of": "20261020_full_9class_mvp_v1",
+  "supervisor_pid": 19296,
+  "recover_from": "20261020_full_9class_mvp_restart_v2",
+  "started_utc": "2026-10-20T11:49:32.994425+00:00",
+  "mock_only": true,
+  "production_eligible": false,
+  "test_quality_evaluated": false,
+  "phase7_started": false,
+  "automatic_retries": 0,
+  "report_status": "COMPLETE_WAITING_FOR_USER_REVIEW; Phase6 report generated; Phase7 NOT STARTED",
+  "closure_report_markdown": "docs/training/mock_phase_6_full_training_validation_report.md",
+  "closure_report_json": "docs/training/mock_phase_6_full_training_validation_report.json",
+  "stage": "AWAITING_EVIDENCE_REVIEW",
+  "training_returncode": 0,
+  "regression_returncode": 0,
+  "finished_utc": "2026-10-20T14:01:05.498463+00:00"
+}

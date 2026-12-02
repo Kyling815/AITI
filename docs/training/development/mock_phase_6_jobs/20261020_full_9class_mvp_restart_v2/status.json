@@ -1,0 +1,14 @@
+{
+  "run_version": "20261020_full_9class_mvp_restart_v2",
+  "restart_of": "20261020_full_9class_mvp_v1",
+  "supervisor_pid": 27776,
+  "started_utc": "2026-10-20T11:36:59.140940+00:00",
+  "mock_only": true,
+  "production_eligible": false,
+  "test_quality_evaluated": false,
+  "phase7_started": false,
+  "automatic_retries": 0,
+  "report_status": "NOT COMPLETE; evidence review required after training and regression",
+  "stage": "TRAINING_FAILED",
+  "training_returncode": 1
+}

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "files": 148,
+  "manifest_self_excluded": true,
+  "manifest_sha256": "857017cfa6798b002a8dd2fa5961fe1fe7f0c10b19ae414debb50f4cea567702",
+  "counts": {
+    "json": 18,
+    "jsonl_rows": 101,
+    "png": 114,
+    "npz": 11,
+    "csv_rows": 18,
+    "pt": 3
+  },
+  "epochs": 100,
+  "optimizer_steps": 17200,
+  "all_epoch_membership_train_validation_only": true,
+  "phase8_test_prediction_count": 0,
+  "phase8_test_quality_metrics": null,
+  "visual_examples": 11,
+  "all_artifacts_post_test_development_flag_verified": true,
+  "checkpoint_metadata_and_finite_state_verified_no_inference": true,
+  "post_test_development": true,
+  "mock_only": true,
+  "production_eligible": false,
+  "registered": false,
+  "test_evaluated": false
+}

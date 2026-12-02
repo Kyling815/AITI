@@ -1,0 +1,7 @@
+post_test_development=true
+Software verification only; not model-quality or independent TEST evidence.
+Command: .venv/Scripts/python.exe -m pytest tests/test_mock_balanced_ce.py tests/test_mock_balanced_ce_integration.py -q
+Observed result (2026-10-20, BEFORE the full Phase8 run):
+40 passed in 35.36s
+Includes actual TRAIN/VALIDATION loader CPU update/eval, RTX3050 eager CUDA FP32 update/eval, formula/Good/padding/Dice/initialization/checkpoint tests and fail-before-update fault injection.
+No canonical TEST model inference.

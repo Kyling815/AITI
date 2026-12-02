@@ -1,0 +1,7 @@
+# Official matched Windows CPython 3.11 CUDA wheel pair.
+# Install only into .venv-gpu; do not apply to .venv or .venv-tensorrt.
+--index-url https://download.pytorch.org/whl/cu129
+torch==2.8.0+cu129
+torchvision==0.23.0+cu129
+numpy==2.2.1
+pillow==11.0.0

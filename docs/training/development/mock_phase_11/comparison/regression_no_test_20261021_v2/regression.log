@@ -1,0 +1,77 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 10%]
+........................................................................ [ 13%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 26%]
+......................................sssss............................. [ 29%]
+...............sssssss..............................sss................. [ 32%]
+................ss.................................ssss................. [ 34%]
+.....ssss..........................sss............s..................... [ 37%]
+........................................ssssssss........................ [ 40%]
+........................................................................ [ 42%]
+........................................................................ [ 45%]
+.............................ss......................................... [ 48%]
+......................sss.........................sssss................. [ 50%]
+.........ssss.........................sssssssssssssss................... [ 53%]
+........................................................................ [ 56%]
+........................................................................ [ 58%]
+........................................................................ [ 61%]
+........................................................................ [ 64%]
+........................................................................ [ 67%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+........................................................s............... [ 75%]
+........................................................................ [ 77%]
+........................................................................ [ 80%]
+........................................................................ [ 83%]
+........................................................................ [ 85%]
+........................................................................ [ 88%]
+........................................................................ [ 91%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 99%]
+.............sssssss.                                                    [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\faiss\loader.py:49
+  C:\Users\Admin\Desktop\AI Fabric Detect MVP\.venv\Lib\site-packages\faiss\loader.py:49: DeprecationWarning: numpy.core._multiarray_umath is deprecated and has been renamed to numpy._core._multiarray_umath. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core._multiarray_umath.__cpu_features__.
+    from numpy.core._multiarray_umath import __cpu_features__
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\Users\Admin\Desktop\AI Fabric Detect MVP\docs\training\development\mock_phase_11\comparison\regression_no_test_20261021_v2\junit.xml -
+=========================== short test summary info ===========================
+SKIPPED [4] tests\test_mock_binary_diagnostic_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_binary_diagnostic_integration.dataset
+SKIPPED [1] tests\test_mock_binary_diagnostic_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers.
+SKIPPED [6] tests\test_mock_binary_dice_retry_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_binary_dice_retry_integration.dataset
+SKIPPED [1] tests\test_mock_binary_dice_retry_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers.
+SKIPPED [3] tests\test_mock_dataset_audit_integration.py: PHASE11 STRICT NO CANONICAL TEST — Repository-wide dataset audit/split preparation scans canonical TEST images/masks/hashes; no re-audit/resplit permitted. Transitive fixture: tests.test_mock_dataset_audit_integration.report
+SKIPPED [2] tests\test_mock_dataset_split_integration.py: PHASE11 STRICT NO CANONICAL TEST — Repository-wide dataset audit/split preparation scans canonical TEST images/masks/hashes; no re-audit/resplit permitted. Transitive fixture: tests.test_mock_dataset_split_integration.repository_split
+SKIPPED [3] tests\test_mock_decoder_head_diagnostics_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_decoder_head_diagnostics_integration.dataset
+SKIPPED [1] tests\test_mock_decoder_head_diagnostics_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers.
+SKIPPED [3] tests\test_mock_final_relu_ablation_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_final_relu_ablation_integration.dataset
+SKIPPED [1] tests\test_mock_final_relu_ablation_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers.
+SKIPPED [2] tests\test_mock_foreign_failure_diagnostics_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_foreign_failure_diagnostics_integration.dataset
+SKIPPED [1] tests\test_mock_foreign_failure_diagnostics_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers.
+SKIPPED [1] tests\test_mock_frozen_test.py: PHASE11 STRICT NO CANONICAL TEST — Canonical TEST40 source/record-set contract itself is excluded by strict Phase11 policy, although this historical test normally only inspects metadata.
+SKIPPED [3] tests\test_mock_model_baseline_integration.py:31: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_model_baseline_integration.repository_source
+SKIPPED [3] tests\test_mock_model_baseline_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_model_baseline_integration.repository_source
+SKIPPED [1] tests\test_mock_model_baseline_integration.py: PHASE11 STRICT NO CANONICAL TEST — Default-root subprocess check_mock_model_baseline.py constructs legacy full-corpus MockDatasetSource; indirectly touches canonical TEST before its smoke forward.
+SKIPPED [1] tests\test_mock_model_baseline_integration.py: PHASE11 STRICT NO CANONICAL TEST — Default-root subprocess mock_model_cuda_suite.py constructs legacy full-corpus MockDatasetSource; indirectly touches canonical TEST before its smoke forward.
+SKIPPED [2] tests\test_mock_segmentation_dataset_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_segmentation_dataset_integration.repository_source
+SKIPPED [3] tests\test_mock_tiny_diagnostics_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_tiny_diagnostics_integration.dataset
+SKIPPED [5] tests\test_mock_tiny_overfit_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_tiny_overfit_integration.source
+SKIPPED [3] tests\test_mock_tiny_weighted_retry_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_tiny_weighted_retry_integration.dataset
+SKIPPED [1] tests\test_mock_tiny_weighted_retry_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers.
+SKIPPED [5] tests\test_mock_training_loop_integration.py: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_training_loop_integration.source
+SKIPPED [6] tests\test_mock_training_loop_integration.py:79: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_training_loop_integration.source
+SKIPPED [3] tests\test_mock_training_loop_integration.py:132: PHASE11 STRICT NO CANONICAL TEST — Legacy MockDatasetSource calls verify_existing -> full250-image re-audit including canonical TEST payloads, even for TRAIN/VAL-only consumers. Transitive fixture: tests.test_mock_training_loop_integration.source
+SKIPPED [1] tests\test_mock_training_loop_integration.py: PHASE11 STRICT NO CANONICAL TEST — Default-root subprocess check_mock_training_loop.py constructs legacy full-corpus MockDatasetSource; indirectly touches canonical TEST before its smoke forward.
+SKIPPED [1] tests\test_release_governance_integration.py: PHASE11 STRICT NO CANONICAL TEST — Manual governance CLI subprocess restores the real release_governance.ROOT (the TEMP fixture monkeypatch does not propagate); legacy_exposure_tokens hashes Company images including canonical TEST before checking the TEMP-only activation bundle.
+SKIPPED [1] tests\test_training_data_audit_integration.py: PHASE11 STRICT NO CANONICAL TEST — Whole-repository data audit reads all Data payloads, including canonical TEST; also outside permitted synthetic/TRAIN/VAL regression scope.
+SKIPPED [5] tests\test_training_data_audit_integration.py: PHASE11 STRICT NO CANONICAL TEST — Whole-repository data audit reads all Data payloads, including canonical TEST; also outside permitted synthetic/TRAIN/VAL regression scope. Transitive fixture: tests.test_training_data_audit_integration.result
+SKIPPED [1] tests\test_training_data_audit_integration.py: PHASE11 STRICT NO CANONICAL TEST — Default-root audit_training_data.py subprocess scans all Data, including canonical TEST payloads.
+2611 passed, 74 skipped, 1 warning in 423.90s (0:07:03)
